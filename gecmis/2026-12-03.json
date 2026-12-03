@@ -1,0 +1,356 @@
+{
+ "grup_taranan": [
+  "Ardencaple",
+  "Wigtown"
+ ],
+ "gruplar": [
+  {
+   "id": "lider:elshar490",
+   "kasaba": "Ardencaple",
+   "katilim": "Kapatıldı",
+   "lider": "elshar490",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "4535144",
+   "kasaba": "Ardencaple",
+   "katilim": "Serbest Katılım",
+   "lider": "ken55",
+   "tur": "Silahlı Grup",
+   "uyeler": [
+    "elaine.m"
+   ]
+  },
+  {
+   "id": "6004075",
+   "kasaba": "Wigtown",
+   "katilim": "Serbest Katılım",
+   "lider": "al_lan",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6282595",
+   "kasaba": "Wigtown",
+   "katilim": "Serbest Katılım",
+   "lider": "cameliae",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6323950",
+   "kasaba": "Wigtown",
+   "katilim": "Yetki Dahilinde",
+   "lider": "kargath",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  }
+ ],
+ "kasabalar": {
+  "Ardencaple": {
+   "gelen": [],
+   "giden": [
+    [
+     "partal",
+     "?"
+    ]
+   ],
+   "resmi_nufus": 48,
+   "sakinler": [
+    [
+     "arous",
+     50
+    ],
+    [
+     "atreides",
+     77
+    ],
+    [
+     "aurora_beauclerc",
+     255
+    ],
+    [
+     "bainhalt",
+     17
+    ],
+    [
+     "braveman",
+     2
+    ],
+    [
+     "corlea",
+     255
+    ],
+    [
+     "deagle",
+     173
+    ],
+    [
+     "elaine.m",
+     255
+    ],
+    [
+     "elshar490",
+     255
+    ],
+    [
+     "eutherphe",
+     255
+    ],
+    [
+     "gaell",
+     35
+    ],
+    [
+     "gildamccoy",
+     255
+    ],
+    [
+     "grumpi",
+     255
+    ],
+    [
+     "icyol",
+     255
+    ],
+    [
+     "j34nny",
+     255
+    ],
+    [
+     "ken55",
+     255
+    ],
+    [
+     "larkcsever",
+     255
+    ],
+    [
+     "lukoki",
+     255
+    ],
+    [
+     "neromancer",
+     39
+    ],
+    [
+     "nessa_liah",
+     5
+    ],
+    [
+     "rhyse",
+     255
+    ],
+    [
+     "scipio_aemilianus",
+     8
+    ],
+    [
+     "seldomseen",
+     255
+    ],
+    [
+     "tedy_macalpine",
+     255
+    ],
+    [
+     "tim_brown",
+     0
+    ],
+    [
+     "trifail",
+     255
+    ],
+    [
+     "vickyd",
+     255
+    ],
+    [
+     "webber",
+     255
+    ]
+   ],
+   "sayi": 28
+  },
+  "Wigtown": {
+   "gelen": [
+    [
+     "fra_giocondo",
+     "Kirkcudbright"
+    ],
+    [
+     "lorelei",
+     null
+    ]
+   ],
+   "giden": [
+    [
+     "klosawer",
+     "?"
+    ],
+    [
+     "loren.zo.",
+     "?"
+    ]
+   ],
+   "resmi_nufus": 54,
+   "sakinler": [
+    [
+     "agaton",
+     255
+    ],
+    [
+     "allyn_tsuru",
+     255
+    ],
+    [
+     "ana_isabel",
+     255
+    ],
+    [
+     "antonio_condulmer",
+     255
+    ],
+    [
+     "calumdouglas",
+     255
+    ],
+    [
+     "cameliae",
+     255
+    ],
+    [
+     "charles.v",
+     255
+    ],
+    [
+     "deus_wult",
+     11
+    ],
+    [
+     "devon.",
+     9
+    ],
+    [
+     "elspeth_burnside",
+     1
+    ],
+    [
+     "emerald23",
+     255
+    ],
+    [
+     "fantina_polo",
+     255
+    ],
+    [
+     "fra_giocondo",
+     33
+    ],
+    [
+     "gracelynn",
+     255
+    ],
+    [
+     "istila",
+     9
+    ],
+    [
+     "jerryconnery",
+     255
+    ],
+    [
+     "john1988vic",
+     255
+    ],
+    [
+     "kyrian.dunbar",
+     255
+    ],
+    [
+     "lewist",
+     158
+    ],
+    [
+     "lorelei",
+     255
+    ],
+    [
+     "morgainne",
+     102
+    ],
+    [
+     "opus5.5",
+     5
+    ],
+    [
+     "parlan",
+     255
+    ],
+    [
+     "promethea",
+     255
+    ],
+    [
+     "rhys.blackwood",
+     0
+    ],
+    [
+     "serachin",
+     69
+    ],
+    [
+     "sirdoodle",
+     255
+    ],
+    [
+     "soulofanange",
+     255
+    ],
+    [
+     "sywardus",
+     255
+    ],
+    [
+     "telconta_r",
+     69
+    ],
+    [
+     "tenille",
+     205
+    ],
+    [
+     "typhoonn",
+     123
+    ],
+    [
+     "varcolac",
+     255
+    ]
+   ],
+   "sayi": 33
+  }
+ },
+ "nobet": [],
+ "onceki_taranmayan": [],
+ "onceki_tarih": "2026-12-02",
+ "ordular": [
+  {
+   "ad": "Wigtown",
+   "durum": "Şehir İçinde",
+   "kasaba": "Wigtown",
+   "komutan": "Kazasker: Catani"
+  }
+ ],
+ "raporlar": {
+  "hareket_edenler": "--- HAREKET EDENLER LİSTESİ (2026-12-03) ---\nKapsanan Kasabalar: Ardencaple, Glasgow, Wigtown, Girvan, Whithorn, Kirkcudbright, Stirling\n--------------------------------------------------\n🔄 fra_giocondo: Kirkcudbright -> Wigtown\n🔴 klosawer: Wigtown -> Şehir Dışı\n🔴 loren.zo.: Wigtown -> Şehir Dışı\n🔴 partal: Ardencaple -> Şehir Dışı\n🟢 lorelei: ÜLKE DIŞI -> Wigtown\n--------------------------------------------------\nOrdu Durumları\n🏴 Wigtown ; \"Wigtown\" ordusunu Kazasker: Catani komuta ediyor. Ordu şehirde\n--------------------------------------------------\nGrup Durumları (kim kiminle birlikte hareket etti)\nGruplarda bugün bir değişiklik yok.\n--------------------------------------------------\nYeni Hesaplar (son 60 günde doğmuş; doğduğu günkü güven puanı <= 1)\n  🆕 tim_brown            : doğduğu yer Ardencaple                         | 01.12 (2 gün önce) | doğumda 0 PR, bugün 0 PR\n\n  (Aynı gün doğan ya da sonradan aynı kasabada buluşan grup yok.)\n\nBugünkü grup listesi:\n  • Ardencaple | Silahlı Grup (lider: elshar490) | 1 kişi: elshar490  [ilk görülme 30.11, o gün 1 kişi]\n  • Ardencaple | Silahlı Grup (lider: ken55) | 2 kişi: ken55, elaine.m  [ilk görülme 30.11, o gün 2 kişi]\n  • Wigtown | Silahlı Grup (lider: al_lan) | 1 kişi: al_lan  [ilk görülme 30.11, o gün 1 kişi]\n  • Wigtown | Silahlı Grup (lider: cameliae) | 1 kişi: cameliae  [ilk görülme 30.11, o gün 1 kişi]\n  • Wigtown | Silahlı Grup (lider: kargath) | 1 kişi: kargath  [ilk görülme 30.11, o gün 1 kişi]",
+  "hareket_gecmisi": "--- 4 GÜNLÜK HAREKET GEÇMİŞİ (2026-11-30 → 2026-12-03) ---\nHareket eden oyuncu: 1\n----------------------------------------------------------------------\nfra_giocondo         : Kirkcudbright (02.12) > Wigtown (03.12)   (1 hareket)",
+  "inziva_cikislari": ""
+ },
+ "taranmayan": [
+  "Kirkcudbright"
+ ],
+ "tarih": "2026-12-03",
+ "toplam": 61
+}
