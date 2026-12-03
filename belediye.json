@@ -1,0 +1,47 @@
+{
+  "son_guncelleme": "2026-09-24 20:29",
+  "rapor_tarihi": "2026-09-24",
+  "belediyeler": [
+    {
+      "kasaba": "Ardencaple",
+      "sancak": "County of Glasgow",
+      "reis": "Toyga",
+      "akce": 2661.97,
+      "agirlik": 0,
+      "esyalar": [
+        {
+          "isim": "Kayık",
+          "adet": 1
+        },
+        {
+          "isim": "Külçe Demir",
+          "adet": 10
+        },
+        {
+          "isim": "Sebze",
+          "adet": 6
+        },
+        {
+          "isim": "Taş",
+          "adet": 10
+        },
+        {
+          "isim": "Tomruk Odun",
+          "adet": 48
+        },
+        {
+          "isim": "Yumak Yün",
+          "adet": 27
+        },
+        {
+          "isim": "Çuval Mısır",
+          "adet": 300
+        },
+        {
+          "isim": "Şişe Süt",
+          "adet": 38
+        }
+      ]
+    }
+  ]
+}
