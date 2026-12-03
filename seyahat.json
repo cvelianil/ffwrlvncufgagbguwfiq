@@ -1,0 +1,99 @@
+{
+  "son_guncelleme": "2026-12-04 00:09",
+  "adim_hakki_normal": 2,
+  "adim_hakki_jetonlu": 3,
+  "yolcular": [],
+  "kafileler": [],
+  "beklemede": [
+    {
+      "hesap": "Razielon",
+      "tur": "seyahat",
+      "hedef": "Saint Pol de Léon",
+      "nereden": "",
+      "sebep": "konum okunamadı (yolcu raporunda da yok)",
+      "kaynak": "ayar"
+    },
+    {
+      "hesap": "korhan",
+      "tur": "seyahat",
+      "hedef": "Saint Pol de Léon",
+      "nereden": "",
+      "sebep": "konum okunamadı (yolcu raporunda da yok)",
+      "kaynak": "ayar"
+    },
+    {
+      "hesap": "yellowsmith",
+      "tur": "seyahat",
+      "hedef": "Rennes",
+      "nereden": "",
+      "sebep": "konum okunamadı (yolcu raporunda da yok)",
+      "kaynak": "ayar"
+    },
+    {
+      "hesap": "cptcorsair",
+      "tur": "seyahat",
+      "hedef": "Rohan",
+      "nereden": "",
+      "sebep": "konum okunamadı (yolcu raporunda da yok)",
+      "kaynak": "ayar"
+    },
+    {
+      "hesap": "marchosias",
+      "tur": "seyahat",
+      "hedef": "Rennes",
+      "nereden": "",
+      "sebep": "konum okunamadı (yolcu raporunda da yok)",
+      "kaynak": "ayar"
+    },
+    {
+      "hesap": "akbaba",
+      "tur": "seyahat",
+      "hedef": "Tréguier",
+      "nereden": "",
+      "sebep": "konum okunamadı (yolcu raporunda da yok)",
+      "kaynak": "ayar"
+    },
+    {
+      "hesap": "drakania",
+      "tur": "seyahat",
+      "hedef": "Rohan",
+      "nereden": "",
+      "sebep": "konum okunamadı (yolcu raporunda da yok)",
+      "kaynak": "ayar"
+    },
+    {
+      "hesap": "nindalf",
+      "tur": "seyahat",
+      "hedef": "Saint Pol de Léon",
+      "nereden": "",
+      "sebep": "konum okunamadı (yolcu raporunda da yok)",
+      "kaynak": "ayar"
+    },
+    {
+      "hesap": "onlyblack",
+      "tur": "seyahat",
+      "hedef": "Saint Pol de Léon",
+      "nereden": "",
+      "sebep": "konum okunamadı (yolcu raporunda da yok)",
+      "kaynak": "ayar"
+    },
+    {
+      "hesap": "Fredyy",
+      "tur": "takip",
+      "hedef": "",
+      "nereden": "",
+      "ayar_grup_takip": true,
+      "takip_modu": "Ordu Takip",
+      "sebep": "ayarı 'Ordu Takip' ama lideri belirlenemedi (gruptan düşmüş de olabilir) — ayarda lider yazmıyor, oyun kaydında da yok, aynı noktada yolcu da yok"
+    },
+    {
+      "hesap": "Zaniolo",
+      "tur": "takip",
+      "hedef": "",
+      "nereden": "",
+      "ayar_grup_takip": true,
+      "takip_modu": "Ordu Takip",
+      "sebep": "ayarı 'Ordu Takip' ama lideri belirlenemedi (gruptan düşmüş de olabilir) — ayarda lider yazmıyor, oyun kaydında da yok, aynı noktada yolcu da yok"
+    }
+  ]
+}
