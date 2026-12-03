@@ -1,0 +1,105 @@
+{
+  "son_guncelleme": "2026-12-04 00:09",
+  "rapor_tarihi": "2026-12-02",
+  "onceki_tarih": "2026-12-01",
+  "taranan_kasabalar": [
+    "Ardencaple",
+    "Kirkcudbright",
+    "Wigtown"
+  ],
+  "gruplar": [
+    {
+      "id": "lider:elshar490",
+      "tur": "Silahlı Grup",
+      "kasaba": "Ardencaple",
+      "lider": "elshar490",
+      "uyeler": [
+        "elshar490"
+      ],
+      "kisi": 1,
+      "katilim": "Kapatıldı",
+      "yeni": false,
+      "ilk_gorulme": "2026-11-30",
+      "gun": 3,
+      "degisim": ""
+    },
+    {
+      "id": "4535144",
+      "tur": "Silahlı Grup",
+      "kasaba": "Ardencaple",
+      "lider": "ken55",
+      "uyeler": [
+        "ken55",
+        "elaine.m"
+      ],
+      "kisi": 2,
+      "katilim": "Serbest Katılım",
+      "yeni": false,
+      "ilk_gorulme": "2026-11-30",
+      "gun": 3,
+      "degisim": ""
+    },
+    {
+      "id": "6324004",
+      "tur": "Silahlı Grup",
+      "kasaba": "Kirkcudbright",
+      "lider": "bradley_richards",
+      "uyeler": [
+        "bradley_richards"
+      ],
+      "kisi": 1,
+      "katilim": "Yetki Dahilinde",
+      "yeni": false,
+      "ilk_gorulme": "2026-11-30",
+      "gun": 3,
+      "degisim": ""
+    },
+    {
+      "id": "6004075",
+      "tur": "Silahlı Grup",
+      "kasaba": "Wigtown",
+      "lider": "al_lan",
+      "uyeler": [
+        "al_lan"
+      ],
+      "kisi": 1,
+      "katilim": "Serbest Katılım",
+      "yeni": false,
+      "ilk_gorulme": "2026-11-30",
+      "gun": 3,
+      "degisim": ""
+    },
+    {
+      "id": "6282595",
+      "tur": "Silahlı Grup",
+      "kasaba": "Wigtown",
+      "lider": "cameliae",
+      "uyeler": [
+        "cameliae"
+      ],
+      "kisi": 1,
+      "katilim": "Serbest Katılım",
+      "yeni": false,
+      "ilk_gorulme": "2026-11-30",
+      "gun": 3,
+      "degisim": ""
+    },
+    {
+      "id": "6323950",
+      "tur": "Silahlı Grup",
+      "kasaba": "Wigtown",
+      "lider": "kargath",
+      "uyeler": [
+        "kargath"
+      ],
+      "kisi": 1,
+      "katilim": "Yetki Dahilinde",
+      "yeni": false,
+      "ilk_gorulme": "2026-11-30",
+      "gun": 3,
+      "degisim": ""
+    }
+  ],
+  "ayrilanlar": [],
+  "yeni_sayisi": 0
+}
