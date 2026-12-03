@@ -1,0 +1,1119 @@
+{
+  "son_guncelleme": "2026-12-04 00:09",
+  "sistem": {
+    "maden_kasabalari": [
+      "Glasgow",
+      "Stirling"
+    ],
+    "maden_oncelik": "demir",
+    "cami_ayricalikli": [],
+    "kuvvet_oncelikli": [
+      "semiramir",
+      "nindalf",
+      "esteros",
+      "scamender",
+      "razielon",
+      "drakania",
+      "akbaba",
+      "harudha",
+      "mihribann",
+      "cptcorsair",
+      "onlyblack",
+      "korhan",
+      "redbrand",
+      "mr.shadow",
+      "yellowsmith",
+      "erethea",
+      "helioson",
+      "marchosias",
+      "darkbringer"
+    ],
+    "odun_kasabalari": [
+      "Ardencaple"
+    ],
+    "hurda_ot_kasabalari": [
+      "Whithorn",
+      "Wigtown",
+      "Kirkcudbright",
+      "Girvan",
+      "Ardencaple"
+    ],
+    "ara_nokta_gozcu": [
+      "Flantastic",
+      "Rendavar",
+      "Fioreth",
+      "Zehneya"
+    ],
+    "kapanis_islemi": 1,
+    "yasli_garson": 0,
+    "telegram_isim": "Feyyaz",
+    "gemi_armatoru": "",
+    "molla_hesabi": "",
+    "ders_verebilir": [],
+    "kaptan_hedef_liman": "Calais",
+    "kaptan_devir_hedefi": "vehimicelebi",
+    "kaptan_hareket_aktif": true,
+    "kaptan_yelken": "",
+    "kaptan_kiyi_mesafesi": 2,
+    "gemiler": {},
+    "ot_alicilari": [
+      "Glasgow=Partal"
+    ],
+    "ot_satis_gunu": "pazartesi",
+    "ot_alici_otlari": [
+      "Mercanköşk Filizi",
+      "Öküzgözü Çiçeği",
+      "Ihlamur Yaprağı",
+      "Kereviz Sapı",
+      "Kereviz Dalı"
+    ],
+    "bulut_hesaplari": [
+      "Kealor",
+      "Cyberattack",
+      "Counstantino_mendes",
+      "Astonvilla",
+      "Opus5.5",
+      "Halual",
+      "Selina_iron",
+      "Gargantua",
+      "Pespaye",
+      "Eskici",
+      "Trinkor",
+      "Istila",
+      "Barry_allen",
+      "Tastam",
+      "Askos",
+      "Princescercie",
+      "Deus_wult",
+      "Mohikan01",
+      "queenanna",
+      "Torreira",
+      "Coni",
+      "spibas",
+      "Tugrul_",
+      "Greatmin",
+      "Alteredcarbon",
+      "Longboe",
+      "Leaoo",
+      "Icarusz",
+      "Casedy",
+      "Asslani",
+      "Dursun",
+      "Pimento",
+      "Catoly",
+      "dramar",
+      "Tilimsan",
+      "Spann",
+      "Angewin",
+      "Smithh",
+      "Ferrera",
+      "Koonrad",
+      "Baronn",
+      "Hermanos_",
+      "Watkins",
+      "Captain_scotland",
+      "Totumto",
+      "Tim_brown",
+      "Zedrin",
+      "Silverfork",
+      "Varry",
+      "Erwerb",
+      "Dogmeat",
+      "Marvethis",
+      "Braveman",
+      "eden_martin",
+      "Lastboy",
+      "Uywarka",
+      "Asakira",
+      "Ronaldoking",
+      "Fiyong",
+      "Estonian",
+      "Kalradyan",
+      "Awerta",
+      "Ertwar",
+      "Azirveth",
+      "Gundrel",
+      "Imref",
+      "ilsevar",
+      "Grangerr",
+      "Hestiana",
+      "Honkaa",
+      "Causal",
+      "Thehumanist",
+      "Caldrith",
+      "Dekhatis",
+      "Hasdur",
+      "Brannoch",
+      "Sumpon",
+      "Tavris",
+      "Solmaran",
+      "Merrisant",
+      "Beinns",
+      "Calwenor",
+      "Jaskerin",
+      "Falvoreth",
+      "Galdorin",
+      "Avelith",
+      "Binim",
+      "Penaldo",
+      "Gorgoyle",
+      "Millady",
+      "Oostervolde",
+      "Asensioo",
+      "Favore",
+      "Wolftrap",
+      "Gaell",
+      "Neromancer",
+      "Bainhalt",
+      "Arous",
+      "Telconta_r",
+      "Serachin"
+    ],
+    "alim_gozculeri": [
+      "Whithorn=Noumama",
+      "Wigtown=Kargath",
+      "Kirkcudbright=Bradley_Richards",
+      "Girvan=Whisperbane"
+    ],
+    "modem": "?"
+  },
+  "listeler": {
+    "dost": [],
+    "dusman": [
+      "alanclarks99"
+    ],
+    "izleme": []
+  },
+  "hesaplar": [
+    {
+      "ad": "Razielon",
+      "ayar": {
+        "seyahat_hedefi": "Saint Pol de Léon"
+      }
+    },
+    {
+      "ad": "Esteros",
+      "ayar": {}
+    },
+    {
+      "ad": "Mihribann",
+      "ayar": {}
+    },
+    {
+      "ad": "korhan",
+      "ayar": {
+        "seyahat_hedefi": "Saint Pol de Léon"
+      }
+    },
+    {
+      "ad": "yellowsmith",
+      "ayar": {
+        "seyahat_hedefi": "Rennes"
+      }
+    },
+    {
+      "ad": "harudha",
+      "ayar": {}
+    },
+    {
+      "ad": "cptcorsair",
+      "ayar": {
+        "seyahat_hedefi": "Rohan"
+      }
+    },
+    {
+      "ad": "marchosias",
+      "ayar": {
+        "seyahat_hedefi": "Rennes"
+      }
+    },
+    {
+      "ad": "akbaba",
+      "ayar": {
+        "seyahat_hedefi": "Tréguier"
+      }
+    },
+    {
+      "ad": "Mr.Shadow",
+      "ayar": {}
+    },
+    {
+      "ad": "Typhoonn",
+      "ayar": {}
+    },
+    {
+      "ad": "Jeday",
+      "ayar": {}
+    },
+    {
+      "ad": "Noumama",
+      "ayar": {}
+    },
+    {
+      "ad": "Tortugal",
+      "ayar": {}
+    },
+    {
+      "ad": "Tommytara",
+      "ayar": {}
+    },
+    {
+      "ad": "Wolfgangg",
+      "ayar": {}
+    },
+    {
+      "ad": "Catapult",
+      "ayar": {}
+    },
+    {
+      "ad": "Argaios",
+      "ayar": {}
+    },
+    {
+      "ad": "Sorchadusk",
+      "ayar": {}
+    },
+    {
+      "ad": "Kargath",
+      "ayar": {}
+    },
+    {
+      "ad": "Tantalos",
+      "ayar": {}
+    },
+    {
+      "ad": "Asagrim",
+      "ayar": {}
+    },
+    {
+      "ad": "Jarg",
+      "ayar": {}
+    },
+    {
+      "ad": "Grimwarden",
+      "ayar": {}
+    },
+    {
+      "ad": "Whisperbane",
+      "ayar": {}
+    },
+    {
+      "ad": "Bradley_Richards",
+      "ayar": {
+        "plan_is_sirasi": "cami"
+      }
+    },
+    {
+      "ad": "Ningauble",
+      "ayar": {}
+    },
+    {
+      "ad": "Fredyy",
+      "ayar": {
+        "takip": "Ordu Takip",
+        "isci_tut": true
+      }
+    },
+    {
+      "ad": "Duncan_Little",
+      "ayar": {}
+    },
+    {
+      "ad": "Nojiko",
+      "ayar": {}
+    },
+    {
+      "ad": "Adrah",
+      "ayar": {
+        "gorev": "seyahat:Wigtown"
+      }
+    },
+    {
+      "ad": "Serachin",
+      "ayar": {}
+    },
+    {
+      "ad": "Telconta_r",
+      "ayar": {}
+    },
+    {
+      "ad": "Davoss",
+      "ayar": {}
+    },
+    {
+      "ad": "Coptik",
+      "ayar": {}
+    },
+    {
+      "ad": "ranrok",
+      "ayar": {}
+    },
+    {
+      "ad": "Hiriluk",
+      "ayar": {
+        "ases": true
+      }
+    },
+    {
+      "ad": "Joyking",
+      "ayar": {
+        "divan_gorevi": "Liman Şefi"
+      }
+    },
+    {
+      "ad": "Betmen",
+      "ayar": {}
+    },
+    {
+      "ad": "Bafetimbi",
+      "ayar": {}
+    },
+    {
+      "ad": "Helsinkii",
+      "ayar": {
+        "ases": true,
+        "isci_tut": true
+      }
+    },
+    {
+      "ad": "dervorin",
+      "ayar": {}
+    },
+    {
+      "ad": "nightshader",
+      "ayar": {}
+    },
+    {
+      "ad": "Atreides",
+      "ayar": {
+        "divan_gorevi": "Belediye Reisi + Liman Şefi"
+      }
+    },
+    {
+      "ad": "Nihilant",
+      "ayar": {}
+    },
+    {
+      "ad": "Ironfoot",
+      "ayar": {}
+    },
+    {
+      "ad": "Freshh",
+      "ayar": {
+        "ases": true
+      }
+    },
+    {
+      "ad": "Arous",
+      "ayar": {}
+    },
+    {
+      "ad": "Neromancer",
+      "ayar": {}
+    },
+    {
+      "ad": "Gaell",
+      "ayar": {}
+    },
+    {
+      "ad": "Zaniolo",
+      "ayar": {
+        "takip": "Ordu Takip"
+      }
+    },
+    {
+      "ad": "Bainhalt",
+      "ayar": {}
+    },
+    {
+      "ad": "drakania",
+      "ayar": {
+        "seyahat_hedefi": "Rohan"
+      }
+    },
+    {
+      "ad": "nindalf",
+      "ayar": {
+        "seyahat_hedefi": "Saint Pol de Léon"
+      }
+    },
+    {
+      "ad": "Redbrand",
+      "ayar": {}
+    },
+    {
+      "ad": "semiramir",
+      "ayar": {}
+    },
+    {
+      "ad": "erethea",
+      "ayar": {}
+    },
+    {
+      "ad": "Scamender",
+      "ayar": {}
+    },
+    {
+      "ad": "onlyblack",
+      "ayar": {
+        "seyahat_hedefi": "Saint Pol de Léon"
+      }
+    },
+    {
+      "ad": "helioson",
+      "ayar": {}
+    },
+    {
+      "ad": "darkbringer",
+      "ayar": {}
+    },
+    {
+      "ad": "Wolftrap",
+      "ayar": {
+        "plan_yemek": "kuvvet",
+        "plan_kalan_enerji": "maden"
+      }
+    },
+    {
+      "ad": "Asensioo",
+      "ayar": {
+        "takip": "Hızlı Cami",
+        "plan_is_sirasi": "maden, eaü"
+      }
+    },
+    {
+      "ad": "Favore",
+      "ayar": {
+        "gorev": "ev_tasi_zorla:"
+      }
+    },
+    {
+      "ad": "Millady",
+      "ayar": {
+        "takip": "Hızlı Cami",
+        "plan_yemek": "kuvvet",
+        "plan_is_sirasi": "demir"
+      }
+    },
+    {
+      "ad": "Oostervolde",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Flantastic",
+      "ayar": {
+        "takip": "Hızlı Maden",
+        "oy_hazirla": true
+      }
+    },
+    {
+      "ad": "Penaldo",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Gorgoyle",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Avelith",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Calwenor",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Galdorin",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Falvoreth",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Binim",
+      "ayar": {
+        "takip": "Hızlı Ot",
+        "plan_is_sirasi": "ot"
+      }
+    },
+    {
+      "ad": "Jaskerin",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Fioreth",
+      "ayar": {
+        "takip": "Hızlı Maden",
+        "oy_hazirla": true
+      }
+    },
+    {
+      "ad": "Sumpon",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Honkaa",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Beinns",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Caldrith",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Azirveth",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Brannoch",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Solmaran",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Rendavar",
+      "ayar": {
+        "takip": "Hızlı Maden",
+        "oy_hazirla": true
+      }
+    },
+    {
+      "ad": "Tavris",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Gundrel",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Dekhatis",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Fiyong",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Merrisant",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Grangerr",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Marvethis",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Thehumanist",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      },
+      "bekleyen": [
+        "oy_hazirla"
+      ]
+    },
+    {
+      "ad": "Hasdur",
+      "ayar": {
+        "takip": "Hızlı Ot"
+      }
+    },
+    {
+      "ad": "Kealor",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Zedrin",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Causal",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Ertwar",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Awerta",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "ilsevar",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Hestiana",
+      "ayar": {
+        "takip": "Hızlı Cami",
+        "gorev": "ev_al:Sebze"
+      }
+    },
+    {
+      "ad": "Estonian",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Ronaldoking",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Zehneya",
+      "ayar": {
+        "takip": "Hızlı Maden",
+        "oy_hazirla": true
+      }
+    },
+    {
+      "ad": "Imref",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Uywarka",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Asakira",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Dogmeat",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Varry",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Cyberattack",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "eden_martin",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Kalradyan",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Erwerb",
+      "ayar": {
+        "takip": "Hızlı Ot"
+      }
+    },
+    {
+      "ad": "Silverfork",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Lastboy",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Braveman",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Totumto",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Tim_brown",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Captain_scotland",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      },
+      "bekleyen": [
+        "oy_hazirla"
+      ]
+    },
+    {
+      "ad": "Hermanos_",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Dursun",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Baronn",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      },
+      "bekleyen": [
+        "oy_hazirla"
+      ]
+    },
+    {
+      "ad": "Koonrad",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Ferrera",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Watkins",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Smithh",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Angewin",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Longboe",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Spann",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Asslani",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Tilimsan",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "dramar",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Pimento",
+      "ayar": {
+        "takip": "Hızlı Cami",
+        "gorev": "ev_al:Mısır"
+      }
+    },
+    {
+      "ad": "Catoly",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Leaoo",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Icarusz",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Alteredcarbon",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      },
+      "bekleyen": [
+        "oy_hazirla"
+      ]
+    },
+    {
+      "ad": "Casedy",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Greatmin",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Tugrul_",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Torreira",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "Coni",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "spibas",
+      "ayar": {
+        "takip": "Hızlı Maden"
+      }
+    },
+    {
+      "ad": "queenanna",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      },
+      "bekleyen": [
+        "oy_hazirla"
+      ]
+    },
+    {
+      "ad": "Askos",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Mohikan01",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Princescercie",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Deus_wult",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Istila",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Barry_allen",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Tastam",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Pespaye",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Eskici",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Trinkor",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Robiot",
+      "ayar": {}
+    },
+    {
+      "ad": "Elcamino",
+      "ayar": {
+        "gorev": "tarla_al:Sebze"
+      }
+    },
+    {
+      "ad": "Jameika",
+      "ayar": {}
+    },
+    {
+      "ad": "Robison",
+      "ayar": {}
+    },
+    {
+      "ad": "Rashford",
+      "ayar": {}
+    },
+    {
+      "ad": "OliverY",
+      "ayar": {}
+    },
+    {
+      "ad": "Xxavierr",
+      "ayar": {
+        "ases": true
+      }
+    },
+    {
+      "ad": "Counstantino_mendes",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Astonvilla",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Opus5.5",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Halual",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Selina_iron",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Gargantua",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    }
+  ],
+  "toplam_hesap": 166,
+  "sistem_gecmis": []
+}
