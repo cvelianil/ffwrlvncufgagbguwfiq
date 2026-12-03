@@ -1,0 +1,67 @@
+{
+ "son_guncelleme": "2026-12-04 00:09",
+ "azami_gun": 180,
+ "kasabalar": [
+  "Ardencaple",
+  "Kirkcudbright",
+  "Wigtown"
+ ],
+ "ilk": "2026-11-30",
+ "son": "2026-12-02",
+ "gunler": [
+  {
+   "tarih": "2026-11-30",
+   "toplam": 80,
+   "sayilar": {
+    "Ardencaple": 24,
+    "Kirkcudbright": 23,
+    "Wigtown": 33
+   },
+   "resmi": {
+    "Ardencaple": 48,
+    "Kirkcudbright": 37,
+    "Wigtown": 54
+   },
+   "ordu": 1,
+   "grup": 6,
+   "nobet": 0,
+   "rapor": false
+  },
+  {
+   "tarih": "2026-12-01",
+   "toplam": 86,
+   "sayilar": {
+    "Ardencaple": 29,
+    "Kirkcudbright": 24,
+    "Wigtown": 33
+   },
+   "resmi": {
+    "Ardencaple": 49,
+    "Kirkcudbright": 37,
+    "Wigtown": 55
+   },
+   "ordu": 1,
+   "grup": 6,
+   "nobet": 1,
+   "rapor": true
+  },
+  {
+   "tarih": "2026-12-02",
+   "toplam": 87,
+   "sayilar": {
+    "Ardencaple": 29,
+    "Kirkcudbright": 25,
+    "Wigtown": 33
+   },
+   "resmi": {
+    "Ardencaple": 49,
+    "Kirkcudbright": 37,
+    "Wigtown": 54
+   },
+   "ordu": 1,
+   "grup": 6,
+   "nobet": 0,
+   "rapor": true
+  }
+ ]
+}
