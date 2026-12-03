@@ -1,0 +1,424 @@
+{
+ "grup_taranan": [
+  "Ardencaple",
+  "Kirkcudbright",
+  "Wigtown"
+ ],
+ "gruplar": [
+  {
+   "id": "lider:elshar490",
+   "kasaba": "Ardencaple",
+   "katilim": "Kapatıldı",
+   "lider": "elshar490",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "4535144",
+   "kasaba": "Ardencaple",
+   "katilim": "Serbest Katılım",
+   "lider": "ken55",
+   "tur": "Silahlı Grup",
+   "uyeler": [
+    "elaine.m"
+   ]
+  },
+  {
+   "id": "6324004",
+   "kasaba": "Kirkcudbright",
+   "katilim": "Yetki Dahilinde",
+   "lider": "bradley_richards",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6004075",
+   "kasaba": "Wigtown",
+   "katilim": "Serbest Katılım",
+   "lider": "al_lan",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6282595",
+   "kasaba": "Wigtown",
+   "katilim": "Serbest Katılım",
+   "lider": "cameliae",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6323950",
+   "kasaba": "Wigtown",
+   "katilim": "Yetki Dahilinde",
+   "lider": "kargath",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  }
+ ],
+ "kasabalar": {
+  "Ardencaple": {
+   "gelen": [],
+   "giden": [],
+   "resmi_nufus": 48,
+   "sakinler": [
+    [
+     "atreides",
+     74
+    ],
+    [
+     "aurora_beauclerc",
+     255
+    ],
+    [
+     "corlea",
+     255
+    ],
+    [
+     "deagle",
+     173
+    ],
+    [
+     "elaine.m",
+     255
+    ],
+    [
+     "elshar490",
+     255
+    ],
+    [
+     "eutherphe",
+     255
+    ],
+    [
+     "gaell",
+     34
+    ],
+    [
+     "gildamccoy",
+     255
+    ],
+    [
+     "grumpi",
+     255
+    ],
+    [
+     "icyol",
+     255
+    ],
+    [
+     "j34nny",
+     255
+    ],
+    [
+     "jack.aubrey",
+     255
+    ],
+    [
+     "ken55",
+     255
+    ],
+    [
+     "larkcsever",
+     255
+    ],
+    [
+     "lukoki",
+     255
+    ],
+    [
+     "nessa_liah",
+     5
+    ],
+    [
+     "rhyse",
+     255
+    ],
+    [
+     "scipio_aemilianus",
+     8
+    ],
+    [
+     "seldomseen",
+     255
+    ],
+    [
+     "tedy_macalpine",
+     255
+    ],
+    [
+     "trifail",
+     255
+    ],
+    [
+     "vickyd",
+     255
+    ],
+    [
+     "webber",
+     255
+    ]
+   ],
+   "sayi": 24
+  },
+  "Kirkcudbright": {
+   "gelen": [],
+   "giden": [],
+   "resmi_nufus": 37,
+   "sakinler": [
+    [
+     "avelith",
+     45
+    ],
+    [
+     "bisdak",
+     255
+    ],
+    [
+     "bok",
+     255
+    ],
+    [
+     "casey_",
+     255
+    ],
+    [
+     "causal",
+     41
+    ],
+    [
+     "cinead",
+     255
+    ],
+    [
+     "earthqke",
+     255
+    ],
+    [
+     "favore",
+     19
+    ],
+    [
+     "gh0stsh3ll",
+     255
+    ],
+    [
+     "greatmin",
+     9
+    ],
+    [
+     "halual",
+     5
+    ],
+    [
+     "hestiana",
+     20
+    ],
+    [
+     "imref",
+     36
+    ],
+    [
+     "jamiefraser",
+     92
+    ],
+    [
+     "kangor",
+     22
+    ],
+    [
+     "kenshinx2",
+     255
+    ],
+    [
+     "mungojerry",
+     255
+    ],
+    [
+     "pespaye",
+     7
+    ],
+    [
+     "pimento",
+     19
+    ],
+    [
+     "plamgar",
+     4
+    ],
+    [
+     "rondrian",
+     255
+    ],
+    [
+     "sirrick",
+     255
+    ],
+    [
+     "watkins",
+     14
+    ]
+   ],
+   "sayi": 23
+  },
+  "Wigtown": {
+   "gelen": [],
+   "giden": [],
+   "resmi_nufus": 54,
+   "sakinler": [
+    [
+     "agaton",
+     255
+    ],
+    [
+     "allyn_tsuru",
+     255
+    ],
+    [
+     "ana_isabel",
+     255
+    ],
+    [
+     "antonio_condulmer",
+     255
+    ],
+    [
+     "calumdouglas",
+     255
+    ],
+    [
+     "cameliae",
+     255
+    ],
+    [
+     "charles.v",
+     255
+    ],
+    [
+     "deus_wult",
+     11
+    ],
+    [
+     "devon.",
+     9
+    ],
+    [
+     "elspeth_burnside",
+     1
+    ],
+    [
+     "emerald23",
+     255
+    ],
+    [
+     "fantina_polo",
+     255
+    ],
+    [
+     "gracelynn",
+     255
+    ],
+    [
+     "istila",
+     9
+    ],
+    [
+     "jerryconnery",
+     255
+    ],
+    [
+     "john1988vic",
+     255
+    ],
+    [
+     "kyrian.dunbar",
+     255
+    ],
+    [
+     "lewist",
+     157
+    ],
+    [
+     "loren.zo.",
+     255
+    ],
+    [
+     "morgainne",
+     100
+    ],
+    [
+     "opus5.5",
+     5
+    ],
+    [
+     "parlan",
+     255
+    ],
+    [
+     "promethea",
+     255
+    ],
+    [
+     "rhys.blackwood",
+     0
+    ],
+    [
+     "serachin",
+     69
+    ],
+    [
+     "sigismondo",
+     255
+    ],
+    [
+     "sirdoodle",
+     255
+    ],
+    [
+     "soulofanange",
+     255
+    ],
+    [
+     "sywardus",
+     255
+    ],
+    [
+     "tenille",
+     205
+    ],
+    [
+     "typhoonn",
+     123
+    ],
+    [
+     "varcolac",
+     255
+    ],
+    [
+     "victorbgs",
+     0
+    ]
+   ],
+   "sayi": 33
+  }
+ },
+ "nobet": [],
+ "onceki_taranmayan": [],
+ "onceki_tarih": null,
+ "ordular": [
+  {
+   "ad": "Wigtown",
+   "durum": "Şehir İçinde",
+   "kasaba": "Wigtown",
+   "komutan": "Kazasker: Catani"
+  }
+ ],
+ "raporlar": {
+  "hareket_edenler": "",
+  "hareket_gecmisi": "",
+  "inziva_cikislari": ""
+ },
+ "taranmayan": [],
+ "tarih": "2026-11-30",
+ "toplam": 80
+}
