@@ -1,0 +1,481 @@
+{
+  "son_guncelleme": "2026-12-04 00:09",
+  "gun_sayisi": 3,
+  "ilk_gun": "2026-11-30",
+  "son_gun": "2026-12-02",
+  "kayitlar": [],
+  "kayiplar": [],
+  "donusler": [],
+  "multi_ciftler": [],
+  "multi_kumeler": [],
+  "sakinler": [
+    {
+      "karakter": "arous",
+      "kasaba": "Ardencaple",
+      "pr": 50
+    },
+    {
+      "karakter": "atreides",
+      "kasaba": "Ardencaple",
+      "pr": 77
+    },
+    {
+      "karakter": "aurora_beauclerc",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "bainhalt",
+      "kasaba": "Ardencaple",
+      "pr": 17
+    },
+    {
+      "karakter": "braveman",
+      "kasaba": "Ardencaple",
+      "pr": 2
+    },
+    {
+      "karakter": "corlea",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "deagle",
+      "kasaba": "Ardencaple",
+      "pr": 173
+    },
+    {
+      "karakter": "elaine.m",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "elshar490",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "eutherphe",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "gaell",
+      "kasaba": "Ardencaple",
+      "pr": 35
+    },
+    {
+      "karakter": "gildamccoy",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "grumpi",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "icyol",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "j34nny",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "ken55",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "larkcsever",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "lukoki",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "neromancer",
+      "kasaba": "Ardencaple",
+      "pr": 38
+    },
+    {
+      "karakter": "nessa_liah",
+      "kasaba": "Ardencaple",
+      "pr": 5
+    },
+    {
+      "karakter": "partal",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "rhyse",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "scipio_aemilianus",
+      "kasaba": "Ardencaple",
+      "pr": 8
+    },
+    {
+      "karakter": "seldomseen",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "tedy_macalpine",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "tim_brown",
+      "kasaba": "Ardencaple",
+      "pr": 0
+    },
+    {
+      "karakter": "trifail",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "vickyd",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "webber",
+      "kasaba": "Ardencaple",
+      "pr": 255
+    },
+    {
+      "karakter": "avelith",
+      "kasaba": "Kirkcudbright",
+      "pr": 45
+    },
+    {
+      "karakter": "bisdak",
+      "kasaba": "Kirkcudbright",
+      "pr": 255
+    },
+    {
+      "karakter": "bok",
+      "kasaba": "Kirkcudbright",
+      "pr": 255
+    },
+    {
+      "karakter": "casey_",
+      "kasaba": "Kirkcudbright",
+      "pr": 255
+    },
+    {
+      "karakter": "causal",
+      "kasaba": "Kirkcudbright",
+      "pr": 41
+    },
+    {
+      "karakter": "cinead",
+      "kasaba": "Kirkcudbright",
+      "pr": 255
+    },
+    {
+      "karakter": "earthqke",
+      "kasaba": "Kirkcudbright",
+      "pr": 255
+    },
+    {
+      "karakter": "favore",
+      "kasaba": "Kirkcudbright",
+      "pr": 19
+    },
+    {
+      "karakter": "fra_giocondo",
+      "kasaba": "Kirkcudbright",
+      "pr": 33
+    },
+    {
+      "karakter": "gh0stsh3ll",
+      "kasaba": "Kirkcudbright",
+      "pr": 255
+    },
+    {
+      "karakter": "greatmin",
+      "kasaba": "Kirkcudbright",
+      "pr": 9
+    },
+    {
+      "karakter": "halual",
+      "kasaba": "Kirkcudbright",
+      "pr": 6
+    },
+    {
+      "karakter": "hestiana",
+      "kasaba": "Kirkcudbright",
+      "pr": 20
+    },
+    {
+      "karakter": "imref",
+      "kasaba": "Kirkcudbright",
+      "pr": 36
+    },
+    {
+      "karakter": "jamiefraser",
+      "kasaba": "Kirkcudbright",
+      "pr": 92
+    },
+    {
+      "karakter": "kangor",
+      "kasaba": "Kirkcudbright",
+      "pr": 22
+    },
+    {
+      "karakter": "kenshinx2",
+      "kasaba": "Kirkcudbright",
+      "pr": 255
+    },
+    {
+      "karakter": "mungojerry",
+      "kasaba": "Kirkcudbright",
+      "pr": 255
+    },
+    {
+      "karakter": "pespaye",
+      "kasaba": "Kirkcudbright",
+      "pr": 8
+    },
+    {
+      "karakter": "pimento",
+      "kasaba": "Kirkcudbright",
+      "pr": 19
+    },
+    {
+      "karakter": "plamgar",
+      "kasaba": "Kirkcudbright",
+      "pr": 4
+    },
+    {
+      "karakter": "rondrian",
+      "kasaba": "Kirkcudbright",
+      "pr": 255
+    },
+    {
+      "karakter": "seamus.dunbar",
+      "kasaba": "Kirkcudbright",
+      "pr": 255
+    },
+    {
+      "karakter": "sirrick",
+      "kasaba": "Kirkcudbright",
+      "pr": 255
+    },
+    {
+      "karakter": "watkins",
+      "kasaba": "Kirkcudbright",
+      "pr": 14
+    },
+    {
+      "karakter": "agaton",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "allyn_tsuru",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "ana_isabel",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "antonio_condulmer",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "calumdouglas",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "cameliae",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "charles.v",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "deus_wult",
+      "kasaba": "Wigtown",
+      "pr": 11
+    },
+    {
+      "karakter": "devon.",
+      "kasaba": "Wigtown",
+      "pr": 9
+    },
+    {
+      "karakter": "elspeth_burnside",
+      "kasaba": "Wigtown",
+      "pr": 1
+    },
+    {
+      "karakter": "emerald23",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "fantina_polo",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "gracelynn",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "istila",
+      "kasaba": "Wigtown",
+      "pr": 9
+    },
+    {
+      "karakter": "jerryconnery",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "john1988vic",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "klosawer",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "kyrian.dunbar",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "lewist",
+      "kasaba": "Wigtown",
+      "pr": 158
+    },
+    {
+      "karakter": "loren.zo.",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "morgainne",
+      "kasaba": "Wigtown",
+      "pr": 100
+    },
+    {
+      "karakter": "opus5.5",
+      "kasaba": "Wigtown",
+      "pr": 5
+    },
+    {
+      "karakter": "parlan",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "promethea",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "rhys.blackwood",
+      "kasaba": "Wigtown",
+      "pr": 0
+    },
+    {
+      "karakter": "serachin",
+      "kasaba": "Wigtown",
+      "pr": 69
+    },
+    {
+      "karakter": "sirdoodle",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "soulofanange",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "sywardus",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "telconta_r",
+      "kasaba": "Wigtown",
+      "pr": 69
+    },
+    {
+      "karakter": "tenille",
+      "kasaba": "Wigtown",
+      "pr": 205
+    },
+    {
+      "karakter": "typhoonn",
+      "kasaba": "Wigtown",
+      "pr": 123
+    },
+    {
+      "karakter": "varcolac",
+      "kasaba": "Wigtown",
+      "pr": 255
+    }
+  ],
+  "gozcu_sakinler": [],
+  "nufus": {
+    "Ardencaple": 49,
+    "Kirkcudbright": 37,
+    "Wigtown": 54
+  },
+  "sakin_tarihi": "2026-12-02",
+  "yeni_hesaplar": [
+    {
+      "ad": "tim_brown",
+      "pr": 0,
+      "dogum_pr": 0,
+      "ilk_gorulme": "2026-12-01",
+      "ilk_kasaba": "Ardencaple",
+      "kasaba": "Ardencaple",
+      "gun_yasi": 1,
+      "taze": true,
+      "yer_degistirdi": false
+    }
+  ],
+  "yeni_hesap_gruplari": [],
+  "yeni_hesap_esik": 1,
+  "bizim_sayilar": {
+    "Ardencaple": 7,
+    "Kirkcudbright": 10,
+    "Wigtown": 6
+  },
+  "bizim_toplam": 23,
+  "dilekce": "",
+  "dilekce_parcalari": {},
+  "dusmanlar": [
+    "alanclarks99"
+  ]
+}
