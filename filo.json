@@ -1,0 +1,73 @@
+{
+  "son_guncelleme": "2026-12-04 00:09",
+  "rapor_tarihi": "2026-12-02",
+  "limanlar": [
+    {
+      "liman": "Ardencaple",
+      "gemiler": [
+        {
+          "armator": "aurora_beauclerc",
+          "gemi": "Two Filthy Oars",
+          "tur": "Ceneviz Gemisi",
+          "taraf": "yabanci",
+          "durum": ""
+        },
+        {
+          "armator": "partal",
+          "gemi": "Red October",
+          "tur": "Korvet",
+          "taraf": "yabanci",
+          "durum": ""
+        },
+        {
+          "armator": "rhyse",
+          "gemi": "The Angels’ Share",
+          "tur": "Ceneviz Gemisi",
+          "taraf": "yabanci",
+          "durum": ""
+        },
+        {
+          "armator": "seldomseen",
+          "gemi": "Aurora mirage",
+          "tur": "Ceneviz Gemisi",
+          "taraf": "yabanci",
+          "durum": ""
+        },
+        {
+          "armator": "tedy_macalpine",
+          "gemi": "caledonia",
+          "tur": "Korvet",
+          "taraf": "yabanci",
+          "durum": ""
+        },
+        {
+          "armator": "trkr",
+          "gemi": "Triton´s Ventures // Zephyr",
+          "tur": "Ceneviz Gemisi",
+          "taraf": "yabanci",
+          "durum": ""
+        },
+        {
+          "armator": "vehimicelebi",
+          "gemi": "RSN Enterprise",
+          "tur": "Dişli",
+          "taraf": "yabanci",
+          "durum": ""
+        },
+        {
+          "armator": "webber",
+          "gemi": "The Jester",
+          "tur": "Mavna",
+          "taraf": "yabanci",
+          "durum": ""
+        }
+      ],
+      "sayim": {
+        "bizim": 0,
+        "dost": 0,
+        "yabanci": 8
+      }
+    }
+  ],
+  "bizim_sayisi": 0
+}
