@@ -1,0 +1,56 @@
+{
+  "son_guncelleme": "2026-09-24 20:29",
+  "rapor_tarihi": "2026-09-24",
+  "limanlar": [
+    {
+      "kasaba": "Ardencaple",
+      "sancak": "County of Glasgow",
+      "sef": "Toyga",
+      "akce": 808.08,
+      "agirlik": 0,
+      "esyalar": [
+        {
+          "isim": "Kova",
+          "adet": 1
+        },
+        {
+          "isim": "Külçe Demir",
+          "adet": 15
+        },
+        {
+          "isim": "Taş",
+          "adet": 5
+        },
+        {
+          "isim": "Tomruk Odun",
+          "adet": 57
+        },
+        {
+          "isim": "Çubuk Kil",
+          "adet": 1
+        }
+      ]
+    },
+    {
+      "kasaba": "Stirling",
+      "sancak": "County of Glasgow",
+      "sef": "Joyking",
+      "akce": 59.18,
+      "agirlik": 0,
+      "esyalar": [
+        {
+          "isim": "Balta Sapı (Sopa)",
+          "adet": 2
+        },
+        {
+          "isim": "Taş",
+          "adet": 1
+        },
+        {
+          "isim": "Çeki Taş",
+          "adet": 4
+        }
+      ]
+    }
+  ]
+}
