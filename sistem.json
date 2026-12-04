@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-04 03:46",
+  "son_guncelleme": "2026-12-04 12:25",
   "sistem": {
     "maden_kasabalari": [
       "Glasgow",
@@ -780,11 +780,9 @@
     {
       "ad": "Erwerb",
       "ayar": {
-        "takip": "Hızlı Ot"
-      },
-      "bekleyen": [
-        "oy_hazirla"
-      ]
+        "takip": "Hızlı Ot",
+        "oy_hazirla": true
+      }
     },
     {
       "ad": "Silverfork",
@@ -873,20 +871,16 @@
     {
       "ad": "Longboe",
       "ayar": {
-        "takip": "Hızlı Maden"
-      },
-      "bekleyen": [
-        "oy_hazirla"
-      ]
+        "takip": "Hızlı Maden",
+        "oy_hazirla": true
+      }
     },
     {
       "ad": "Spann",
       "ayar": {
-        "takip": "Hızlı Cami"
-      },
-      "bekleyen": [
-        "oy_hazirla"
-      ]
+        "takip": "Hızlı Cami",
+        "oy_hazirla": true
+      }
     },
     {
       "ad": "Asslani",
@@ -994,11 +988,9 @@
     {
       "ad": "Princescercie",
       "ayar": {
-        "takip": "Hızlı Cami"
-      },
-      "bekleyen": [
-        "oy_hazirla"
-      ]
+        "takip": "Hızlı Cami",
+        "oy_hazirla": true
+      }
     },
     {
       "ad": "Deus_wult",
@@ -1009,20 +1001,16 @@
     {
       "ad": "Istila",
       "ayar": {
-        "takip": "Hızlı Cami"
-      },
-      "bekleyen": [
-        "oy_hazirla"
-      ]
+        "takip": "Hızlı Cami",
+        "oy_hazirla": true
+      }
     },
     {
       "ad": "Barry_allen",
       "ayar": {
-        "takip": "Hızlı Cami"
-      },
-      "bekleyen": [
-        "oy_hazirla"
-      ]
+        "takip": "Hızlı Cami",
+        "oy_hazirla": true
+      }
     },
     {
       "ad": "Tastam",
@@ -1039,11 +1027,9 @@
     {
       "ad": "Eskici",
       "ayar": {
-        "takip": "Hızlı Cami"
-      },
-      "bekleyen": [
-        "oy_hazirla"
-      ]
+        "takip": "Hızlı Cami",
+        "oy_hazirla": true
+      }
     },
     {
       "ad": "Trinkor",
