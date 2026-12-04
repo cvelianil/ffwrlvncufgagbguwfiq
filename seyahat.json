@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-04 00:09",
+  "son_guncelleme": "2026-12-04 03:46",
   "adim_hakki_normal": 2,
   "adim_hakki_jetonlu": 3,
   "yolcular": [],
@@ -52,6 +52,14 @@
       "nereden": "",
       "sebep": "konum okunamadı (yolcu raporunda da yok)",
       "kaynak": "ayar"
+    },
+    {
+      "hesap": "Adrah",
+      "tur": "seyahat",
+      "hedef": "Wigtown",
+      "nereden": "",
+      "sebep": "konum okunamadı (yolcu raporunda da yok)",
+      "kaynak": "gorev"
     },
     {
       "hesap": "drakania",
