@@ -1,9 +1,127 @@
 {
-  "son_guncelleme": "2026-12-04 00:25",
+  "son_guncelleme": "2026-12-04 03:46",
   "azami_gun": 14,
   "azami_deneme": 7,
   "bekleyen": [],
   "gecmis": [],
-  "ayarlar": [],
+  "ayarlar": [
+    {
+      "hesap": "alteredcarbon",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "baronn",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "barry_allen",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "captain_scotland",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "erwerb",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "eskici",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "istila",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "longboe",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "princescercie",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "queenanna",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "spann",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "thehumanist",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "tilimsan",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    }
+  ],
   "ayar_guncelleme": "2026-12-03"
 }
