@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-04 00:21",
+  "son_guncelleme": "2026-12-04 03:46",
   "sistem": {
     "maden_kasabalari": [
       "Glasgow",
@@ -658,8 +658,7 @@
     {
       "ad": "Thehumanist",
       "ayar": {
-        "takip": "Hızlı Cami",
-        "oy_hazirla": true
+        "takip": "Hızlı Cami"
       }
     },
     {
@@ -782,7 +781,10 @@
       "ad": "Erwerb",
       "ayar": {
         "takip": "Hızlı Ot"
-      }
+      },
+      "bekleyen": [
+        "oy_hazirla"
+      ]
     },
     {
       "ad": "Silverfork",
@@ -817,8 +819,7 @@
     {
       "ad": "Captain_scotland",
       "ayar": {
-        "takip": "Hızlı Cami",
-        "oy_hazirla": true
+        "takip": "Hızlı Cami"
       }
     },
     {
@@ -836,8 +837,7 @@
     {
       "ad": "Baronn",
       "ayar": {
-        "takip": "Hızlı Maden",
-        "oy_hazirla": true
+        "takip": "Hızlı Maden"
       }
     },
     {
@@ -874,13 +874,19 @@
       "ad": "Longboe",
       "ayar": {
         "takip": "Hızlı Maden"
-      }
+      },
+      "bekleyen": [
+        "oy_hazirla"
+      ]
     },
     {
       "ad": "Spann",
       "ayar": {
         "takip": "Hızlı Cami"
-      }
+      },
+      "bekleyen": [
+        "oy_hazirla"
+      ]
     },
     {
       "ad": "Asslani",
@@ -928,8 +934,7 @@
     {
       "ad": "Alteredcarbon",
       "ayar": {
-        "takip": "Hızlı Cami",
-        "oy_hazirla": true
+        "takip": "Hızlı Cami"
       }
     },
     {
@@ -971,8 +976,7 @@
     {
       "ad": "queenanna",
       "ayar": {
-        "takip": "Hızlı Cami",
-        "oy_hazirla": true
+        "takip": "Hızlı Cami"
       }
     },
     {
@@ -991,7 +995,10 @@
       "ad": "Princescercie",
       "ayar": {
         "takip": "Hızlı Cami"
-      }
+      },
+      "bekleyen": [
+        "oy_hazirla"
+      ]
     },
     {
       "ad": "Deus_wult",
@@ -1003,13 +1010,19 @@
       "ad": "Istila",
       "ayar": {
         "takip": "Hızlı Cami"
-      }
+      },
+      "bekleyen": [
+        "oy_hazirla"
+      ]
     },
     {
       "ad": "Barry_allen",
       "ayar": {
         "takip": "Hızlı Cami"
-      }
+      },
+      "bekleyen": [
+        "oy_hazirla"
+      ]
     },
     {
       "ad": "Tastam",
@@ -1027,7 +1040,10 @@
       "ad": "Eskici",
       "ayar": {
         "takip": "Hızlı Cami"
-      }
+      },
+      "bekleyen": [
+        "oy_hazirla"
+      ]
     },
     {
       "ad": "Trinkor",
