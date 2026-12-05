@@ -1,9 +1,96 @@
 {
-  "son_guncelleme": "2026-12-05 13:50",
+  "son_guncelleme": "2026-12-05 14:10",
   "azami_gun": 14,
   "azami_deneme": 7,
-  "bekleyen": [],
+  "bekleyen": [
+    {
+      "kod": "E1",
+      "tur": "oy_ver",
+      "hesap": "",
+      "urun": "🗳️ belediye · Hastings → Ezmeralda",
+      "adet": null,
+      "fiyat": "1 güne yayılır",
+      "alici": "",
+      "hemen": false,
+      "eyalet": false,
+      "serbest": false,
+      "yazan": "VCkn1907",
+      "eklenme": "2026-12-05 14:08",
+      "gecen_gun": 0,
+      "kalan_gun": 14,
+      "deneme": 0,
+      "azami_deneme": 7,
+      "sonuc": "",
+      "kapanma": "",
+      "kategori": "",
+      "satilanlar": ""
+    }
+  ],
   "gecmis": [],
-  "ayarlar": [],
+  "ayarlar": [
+    {
+      "hesap": "askos",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "eskici",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "falvoreth",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "greatmin",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "oostervolde",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "silverfork",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "smithh",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    }
+  ],
   "ayar_guncelleme": "2026-12-05"
 }
