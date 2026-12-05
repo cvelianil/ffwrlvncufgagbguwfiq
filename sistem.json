@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-04 14:41",
+  "son_guncelleme": "2026-12-05 13:46",
   "sistem": {
     "maden_kasabalari": [
       "Glasgow",
@@ -541,11 +541,9 @@
     {
       "ad": "Falvoreth",
       "ayar": {
-        "takip": "Hızlı Cami"
-      },
-      "bekleyen": [
-        "oy_hazirla"
-      ]
+        "takip": "Hızlı Cami",
+        "oy_hazirla": true
+      }
     },
     {
       "ad": "Binim",
@@ -655,11 +653,9 @@
     {
       "ad": "Marvethis",
       "ayar": {
-        "takip": "Hızlı Cami"
-      },
-      "bekleyen": [
-        "oy_hazirla"
-      ]
+        "takip": "Hızlı Cami",
+        "oy_hazirla": true
+      }
     },
     {
       "ad": "Thehumanist",
@@ -986,11 +982,9 @@
     {
       "ad": "Mohikan01",
       "ayar": {
-        "takip": "Hızlı Cami"
-      },
-      "bekleyen": [
-        "oy_hazirla"
-      ]
+        "takip": "Hızlı Cami",
+        "oy_hazirla": true
+      }
     },
     {
       "ad": "Princescercie",
@@ -1038,11 +1032,9 @@
     {
       "ad": "Trinkor",
       "ayar": {
-        "takip": "Hızlı Cami"
-      },
-      "bekleyen": [
-        "oy_hazirla"
-      ]
+        "takip": "Hızlı Cami",
+        "oy_hazirla": true
+      }
     },
     {
       "ad": "Robiot",
