@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-05 14:10",
+  "son_guncelleme": "2026-12-05 15:52",
   "azami_gun": 14,
   "azami_deneme": 7,
   "bekleyen": [
@@ -29,11 +29,38 @@
   "gecmis": [],
   "ayarlar": [
     {
+      "hesap": "angewin",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
       "hesap": "askos",
       "alanlar": [
         {
           "ad": "oy_hazirla",
           "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "ertwar",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "erwerb",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
         }
       ]
     },
@@ -65,6 +92,15 @@
       ]
     },
     {
+      "hesap": "mohikan01",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
       "hesap": "oostervolde",
       "alanlar": [
         {
@@ -84,6 +120,24 @@
     },
     {
       "hesap": "smithh",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "spibas",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "trinkor",
       "alanlar": [
         {
           "ad": "oy_hazirla",
