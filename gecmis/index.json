@@ -1,5 +1,5 @@
 {
- "son_guncelleme": "2026-12-05 13:50",
+ "son_guncelleme": "2026-12-05 15:43",
  "azami_gun": 180,
  "kasabalar": [
   "Ardencaple",
@@ -112,7 +112,7 @@
    },
    "ordu": 1,
    "grup": 5,
-   "nobet": 0,
+   "nobet": 1,
    "rapor": true
   }
  ]
