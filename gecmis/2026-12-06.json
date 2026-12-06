@@ -324,7 +324,47 @@
    "sayi": 31
   }
  },
- "nobet": [],
+ "nobet": [
+  {
+   "farklar": [],
+   "gruplar": [
+    {
+     "id": "6004075",
+     "katilim": "Serbest Katılım",
+     "lider": "al_lan",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    },
+    {
+     "id": "6282595",
+     "katilim": "Serbest Katılım",
+     "lider": "cameliae",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    },
+    {
+     "id": "6323950",
+     "katilim": "Yetki Dahilinde",
+     "lider": "kargath",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    }
+   ],
+   "kasaba": "Wigtown",
+   "ordu_okundu": true,
+   "ordular": [
+    {
+     "ad": "Wigtown",
+     "durum": "Şehir İçinde",
+     "ham_durum": "Ordu şehirde",
+     "kasaba": "Wigtown",
+     "komutan": "Kazasker: Catani"
+    }
+   ],
+   "saat": "16:41",
+   "saat_tam": "2026-12-06T16:41:04"
+  }
+ ],
  "onceki_taranmayan": [],
  "onceki_tarih": "2026-12-05",
  "ordular": [
