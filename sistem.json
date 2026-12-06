@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-05 15:52",
+  "son_guncelleme": "2026-12-06 14:49",
   "sistem": {
     "maden_kasabalari": [
       "Glasgow",
@@ -962,11 +962,9 @@
     {
       "ad": "spibas",
       "ayar": {
-        "takip": "Hızlı Maden"
-      },
-      "bekleyen": [
-        "oy_hazirla"
-      ]
+        "takip": "Hızlı Maden",
+        "oy_hazirla": true
+      }
     },
     {
       "ad": "queenanna",
@@ -977,11 +975,9 @@
     {
       "ad": "Askos",
       "ayar": {
-        "takip": "Hızlı Cami"
-      },
-      "bekleyen": [
-        "oy_hazirla"
-      ]
+        "takip": "Hızlı Cami",
+        "oy_hazirla": true
+      }
     },
     {
       "ad": "Mohikan01",
