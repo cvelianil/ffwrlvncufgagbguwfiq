@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-05 15:52",
+  "son_guncelleme": "2026-12-06 14:49",
   "azami_gun": 14,
   "azami_deneme": 7,
   "bekleyen": [
@@ -16,8 +16,8 @@
       "serbest": false,
       "yazan": "VCkn1907",
       "eklenme": "2026-12-05 14:08",
-      "gecen_gun": 0,
-      "kalan_gun": 14,
+      "gecen_gun": 1,
+      "kalan_gun": 13,
       "deneme": 0,
       "azami_deneme": 7,
       "sonuc": "",
@@ -27,124 +27,6 @@
     }
   ],
   "gecmis": [],
-  "ayarlar": [
-    {
-      "hesap": "angewin",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    },
-    {
-      "hesap": "askos",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "açık"
-        }
-      ]
-    },
-    {
-      "hesap": "ertwar",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    },
-    {
-      "hesap": "erwerb",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    },
-    {
-      "hesap": "eskici",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    },
-    {
-      "hesap": "falvoreth",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    },
-    {
-      "hesap": "greatmin",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    },
-    {
-      "hesap": "mohikan01",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    },
-    {
-      "hesap": "oostervolde",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    },
-    {
-      "hesap": "silverfork",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    },
-    {
-      "hesap": "smithh",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    },
-    {
-      "hesap": "spibas",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "açık"
-        }
-      ]
-    },
-    {
-      "hesap": "trinkor",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    }
-  ],
-  "ayar_guncelleme": "2026-12-05"
+  "ayarlar": [],
+  "ayar_guncelleme": "2026-12-06"
 }
