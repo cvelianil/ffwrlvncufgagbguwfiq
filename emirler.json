@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-06 14:53",
+  "son_guncelleme": "2026-12-06 17:57",
   "azami_gun": 14,
   "azami_deneme": 7,
   "bekleyen": [
@@ -27,6 +27,106 @@
     }
   ],
   "gecmis": [],
-  "ayarlar": [],
+  "ayarlar": [
+    {
+      "hesap": "askos",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "binim",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "casedy",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "estonian",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "gargantua",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "halual",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "kealor",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "marvethis",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "spibas",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "tastam",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "tugrul_",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    }
+  ],
   "ayar_guncelleme": "2026-12-06"
 }
