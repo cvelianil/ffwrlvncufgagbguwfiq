@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-07 12:47",
+  "son_guncelleme": "2026-12-07 15:01",
   "sistem": {
     "maden_kasabalari": [
       "Glasgow",
@@ -714,8 +714,7 @@
     {
       "ad": "Estonian",
       "ayar": {
-        "takip": "Hızlı Maden",
-        "oy_hazirla": true
+        "takip": "Hızlı Maden"
       }
     },
     {
@@ -765,7 +764,10 @@
       "ad": "Cyberattack",
       "ayar": {
         "takip": "Hızlı Maden"
-      }
+      },
+      "bekleyen": [
+        "oy_hazirla"
+      ]
     },
     {
       "ad": "eden_martin",
@@ -945,8 +947,7 @@
     {
       "ad": "Tugrul_",
       "ayar": {
-        "takip": "Hızlı Cami",
-        "oy_hazirla": true
+        "takip": "Hızlı Cami"
       }
     },
     {
@@ -1012,15 +1013,17 @@
     {
       "ad": "Tastam",
       "ayar": {
-        "takip": "Hızlı Cami",
-        "oy_hazirla": true
+        "takip": "Hızlı Cami"
       }
     },
     {
       "ad": "Pespaye",
       "ayar": {
         "takip": "Hızlı Cami"
-      }
+      },
+      "bekleyen": [
+        "oy_hazirla"
+      ]
     },
     {
       "ad": "Eskici",
@@ -1070,7 +1073,10 @@
       "ad": "Counstantino_mendes",
       "ayar": {
         "takip": "Hızlı Cami"
-      }
+      },
+      "bekleyen": [
+        "oy_hazirla"
+      ]
     },
     {
       "ad": "Astonvilla",
@@ -1087,21 +1093,22 @@
     {
       "ad": "Halual",
       "ayar": {
-        "takip": "Hızlı Cami",
-        "oy_hazirla": true
+        "takip": "Hızlı Cami"
       }
     },
     {
       "ad": "Selina_iron",
       "ayar": {
         "takip": "Hızlı Cami"
-      }
+      },
+      "bekleyen": [
+        "oy_hazirla"
+      ]
     },
     {
       "ad": "Gargantua",
       "ayar": {
-        "takip": "Hızlı Cami",
-        "oy_hazirla": true
+        "takip": "Hızlı Cami"
       }
     }
   ],
