@@ -1,8 +1,9 @@
 {
-  "son_guncelleme": "2026-12-06 17:57",
+  "son_guncelleme": "2026-12-07 12:47",
   "azami_gun": 14,
   "azami_deneme": 7,
-  "bekleyen": [
+  "bekleyen": [],
+  "gecmis": [
     {
       "kod": "E1",
       "tur": "oy_ver",
@@ -20,113 +21,12 @@
       "kalan_gun": 13,
       "deneme": 0,
       "azami_deneme": 7,
-      "sonuc": "",
-      "kapanma": "",
+      "sonuc": "✅ SEÇİM BİTTİ · 4 hesap oy verdi",
+      "kapanma": "2026-12-07 12:44",
       "kategori": "",
       "satilanlar": ""
     }
   ],
-  "gecmis": [],
-  "ayarlar": [
-    {
-      "hesap": "askos",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    },
-    {
-      "hesap": "binim",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    },
-    {
-      "hesap": "casedy",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    },
-    {
-      "hesap": "estonian",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "açık"
-        }
-      ]
-    },
-    {
-      "hesap": "gargantua",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "açık"
-        }
-      ]
-    },
-    {
-      "hesap": "halual",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "açık"
-        }
-      ]
-    },
-    {
-      "hesap": "kealor",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "açık"
-        }
-      ]
-    },
-    {
-      "hesap": "marvethis",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    },
-    {
-      "hesap": "spibas",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    },
-    {
-      "hesap": "tastam",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "açık"
-        }
-      ]
-    },
-    {
-      "hesap": "tugrul_",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "açık"
-        }
-      ]
-    }
-  ],
-  "ayar_guncelleme": "2026-12-06"
+  "ayarlar": [],
+  "ayar_guncelleme": "2026-12-07"
 }
