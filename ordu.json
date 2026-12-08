@@ -1,7 +1,7 @@
 {
-  "son_guncelleme": "2026-12-07 15:01",
-  "rapor_tarihi": "2026-12-07",
-  "onceki_tarih": "2026-12-06",
+  "son_guncelleme": "2026-12-08 12:11",
+  "rapor_tarihi": "2026-12-08",
+  "onceki_tarih": "2026-12-07",
   "ordular": [
     {
       "ad": "Wigtown",
@@ -9,23 +9,17 @@
       "komutan": "Kazasker: Catani",
       "durum": "Şehir İçinde",
       "ham_durum": "Ordu şehirde",
-      "alim_modu": null,
-      "danisman": null,
+      "alim_modu": false,
+      "danisman": false,
       "danisman_puan": null,
       "danisman_maas": "",
-      "komutan_login": "",
+      "komutan_login": "catani",
       "degisim": "ayni",
       "onceki_kasaba": "Wigtown",
-      "onceki_durum": "Şehir İçinde",
-      "anlik_saat": "14:11",
-      "sabah_kasaba": "Wigtown",
-      "sabah_durum": "Şehir İçinde"
+      "onceki_durum": "Şehir İçinde"
     }
   ],
   "ayrilanlar": [],
   "gemiler": [],
-  "not": "alim_modu/danisman 17.09.2026'dan itibaren toplanıyor; daha eski günlerde null (bilinmiyor) görünür.",
-  "nobet_saatleri": {
-    "Wigtown": "14:11"
-  }
+  "not": "alim_modu/danisman 17.09.2026'dan itibaren toplanıyor; daha eski günlerde null (bilinmiyor) görünür."
 }
