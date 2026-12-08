@@ -281,7 +281,12 @@ function emirSatisMalDoldur() {
     return emirSecenek(x.isim, x.adet + " adet");
   }).join("");
   bilgi.textContent = k.karakter + " — " + k.kasaba + " · " + esyalar.length +
-    " çeşit eşya · cebinde " + emirSayiYaz(k.akce || 0) + " akçe";
+    " çeşit eşya · cebinde " + emirSayiYaz(k.akce || 0) + " akçe" + emirRaporNotu(k);
+}
+
+// ⚡🪶 [07.12.2026] Kayıt son günlerin raporundan taşındıysa (haftalık rapor) sayıların o günün olduğunu söyler.
+function emirRaporNotu(k) {
+  return (k && k.rapor_tarihi) ? " (rapor " + k.rapor_tarihi + " tarihli — bugünkü değil)" : "";
 }
 
 function emirSatisMalBilgi() {
@@ -304,7 +309,7 @@ function emirSatisMalBilgi() {
   var adetKutu = document.getElementById("sat-adet");
   if (bulunan) {
     bilgi.textContent = k.karakter + " elinde " + bulunan.adet + " adet " + bulunan.isim +
-      " var (çanta + ev sandığı toplamı).";
+      " var (çanta + ev sandığı toplamı)." + emirRaporNotu(k);
     if (!adetKutu.value) adetKutu.value = bulunan.adet;
   } else {
     bilgi.textContent = "⚠️ " + k.karakter + " envanterinde bu eşya görünmüyor (dünkü rapora bakıyoruz). " +
