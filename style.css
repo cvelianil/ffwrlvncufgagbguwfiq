@@ -1227,6 +1227,9 @@ html, body { max-width: 100%; overflow-x: hidden; }   /* telefonda yana taşma y
 .kart-esya:hover { border-color: var(--accent); }
 td.hesap-ad { cursor: pointer; color: var(--accent); }
 td.hesap-ad:hover { text-decoration: underline; }
+/* ⚡🪶 [07.12.2026] Haftalık rapordan taşınan envanter satırı: rapor günü hücrenin YAZISINA girmeden (::after)
+   görünür — panel.js hücre yazısından hesap kartını açar, yazı yalnız ad kalmalı. */
+td.env-rapor-tasindi::after { content: " " attr(data-rapor); font-size: 0.8em; opacity: 0.75; white-space: nowrap; }
 .sat-kutu { background: var(--bg-panel); color: var(--text); }
 
 /* 📖 Rehber katlanır bölümler */
