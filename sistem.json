@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-07 15:01",
+  "son_guncelleme": "2026-12-08 12:09",
   "sistem": {
     "maden_kasabalari": [
       "Glasgow",
@@ -763,11 +763,9 @@
     {
       "ad": "Cyberattack",
       "ayar": {
-        "takip": "Hızlı Maden"
-      },
-      "bekleyen": [
-        "oy_hazirla"
-      ]
+        "takip": "Hızlı Maden",
+        "oy_hazirla": true
+      }
     },
     {
       "ad": "eden_martin",
@@ -1019,11 +1017,9 @@
     {
       "ad": "Pespaye",
       "ayar": {
-        "takip": "Hızlı Cami"
-      },
-      "bekleyen": [
-        "oy_hazirla"
-      ]
+        "takip": "Hızlı Cami",
+        "oy_hazirla": true
+      }
     },
     {
       "ad": "Eskici",
@@ -1072,11 +1068,9 @@
     {
       "ad": "Counstantino_mendes",
       "ayar": {
-        "takip": "Hızlı Cami"
-      },
-      "bekleyen": [
-        "oy_hazirla"
-      ]
+        "takip": "Hızlı Cami",
+        "oy_hazirla": true
+      }
     },
     {
       "ad": "Astonvilla",
@@ -1099,11 +1093,9 @@
     {
       "ad": "Selina_iron",
       "ayar": {
-        "takip": "Hızlı Cami"
-      },
-      "bekleyen": [
-        "oy_hazirla"
-      ]
+        "takip": "Hızlı Cami",
+        "oy_hazirla": true
+      }
     },
     {
       "ad": "Gargantua",
