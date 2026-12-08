@@ -758,7 +758,9 @@
     }
     var gl = h.gelisim || {}, en = h.envanter || {};
     var kasaba = gl.kasaba || en.kasaba || "Bilinmiyor";
-    var akce = (en.akce !== undefined ? en.akce : gl.akce);
+    // ⚡🪶 [07.12.2026] Envanter kaydı son günlerin raporundan TAŞINDIYSA (rapor_tarihi — haftalık rapor) akçe
+    //    bugünün gelişim kaydından gösterilir; eşyalar başlığına rapor günü yazılır.
+    var akce = (en.akce !== undefined && !(en.rapor_tarihi && gl.akce !== undefined) ? en.akce : gl.akce);
     var roller = (gl.gorevler || []);
     var bilgi = [
       ["💰 Akçe", akce !== undefined && akce !== null ? Number(akce).toLocaleString("tr-TR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : "-"],
@@ -817,7 +819,7 @@
       '<h4>📒 Günlüğü <span class="emir-kucuk">(son 7 oyun günü · günlük rapordan)</span> ' +
         '<a class="emir-mini-btn" href="#emir/ayar" data-doldur="ay-hesap">✏️ Düzenle (🖥️ Ayar formu)</a></h4>' +
       '<div id="hesap-karti-gunluk"><p class="emir-kucuk">Yükleniyor…</p></div>' +
-      '<h4>🎒 Eşyaları <span class="emir-kucuk">(' + esyalar.length + " çeşit · çanta + ev toplamı" + (en.esyalar ? "" : " · envanter raporunda yok") + ")</span></h4>" +
+      '<h4>🎒 Eşyaları <span class="emir-kucuk">(' + esyalar.length + " çeşit · çanta + ev toplamı" + (en.esyalar ? "" : " · envanter raporunda yok") + (en.rapor_tarihi ? " · rapor " + kacis(en.rapor_tarihi) : "") + ")</span></h4>" +
       (esyalar.length
         ? '<div class="kart-esyalar">' + esyalar.slice(0, 24).map(function (e) {
             return '<a class="kart-esya" href="#envanter/esya/' + encodeURIComponent(e.isim) + '" title="Bu eşya kimlerde var?">' +
