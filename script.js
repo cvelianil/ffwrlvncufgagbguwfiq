@@ -149,6 +149,14 @@ function akceFormat(sayi) {
   return sayi.toLocaleString("tr-TR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 }
 
+// ⚡🪶 [07.12.2026] Satır en yeni rapordan değil, son günlerin raporundan taşındıysa o günü yazar (haftalık rapor).
+//    Gün hücrenin YAZISINA girmez (CSS ::after ile görünür): panel.js adına tıklanınca hücre yazısından
+//    hesap kartını açar — yazıya "(rapor …)" girerse ad tanınmaz, kart açılmazdı.
+function envanterAdHucresi(ad, tarih) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(tarih || "")) return `<td>${ad}</td>`;
+  return `<td class="env-rapor-tasindi" data-rapor="(rapor ${tarih})" title="Bu hesabın raporu haftada bir yazılıyor — son rapor ${tarih}">${ad}</td>`;
+}
+
 function kasabaYerAdi(kasaba) {
   return kasaba === "Bilinmiyor" ? "kasabası bilinmeyen karakterlerde" : `${kasaba} kasabasında`;
 }
@@ -163,11 +171,13 @@ async function envanterYukle() {
     // Düz arama listesi: akçe de aranabilir bir "eşya" gibi eklenir
     envanterSatirlari = [];
     envanterKarakterler.forEach((k) => {
+      // ⚡🪶 [07.12.2026] rapor_tarihi: haftalık rapor yazan hesabın satırı son raporundan taşındı (o gün yazılır).
+      const tarih = k.rapor_tarihi || "";
       if (k.akce > 0) {
-        envanterSatirlari.push({ isim: "Akçe", adet: k.akce, karakter: k.karakter, kasaba: k.kasaba, akceMi: true });
+        envanterSatirlari.push({ isim: "Akçe", adet: k.akce, karakter: k.karakter, kasaba: k.kasaba, akceMi: true, tarih });
       }
       (k.esyalar || []).forEach((e) => {
-        envanterSatirlari.push({ isim: e.isim, adet: e.adet, karakter: k.karakter, kasaba: k.kasaba, akceMi: false });
+        envanterSatirlari.push({ isim: e.isim, adet: e.adet, karakter: k.karakter, kasaba: k.kasaba, akceMi: false, tarih });
       });
     });
 
@@ -267,7 +277,7 @@ function envanterTabloCiz() {
       .sort((a, b) => b.akce - a.akce)
       .forEach((k) => {
         const satir = document.createElement("tr");
-        satir.innerHTML = `<td>${k.karakter}</td><td>${k.kasaba}</td><td>${akceFormat(k.akce)}</td><td>${(k.esyalar || []).length}</td>`;
+        satir.innerHTML = `${envanterAdHucresi(k.karakter, k.rapor_tarihi)}<td>${k.kasaba}</td><td>${akceFormat(k.akce)}</td><td>${(k.esyalar || []).length}</td>`;
         govde.appendChild(satir);
       });
 
@@ -298,7 +308,7 @@ function envanterTabloCiz() {
     .forEach((s) => {
       const satir = document.createElement("tr");
       const adetMetni = s.akceMi ? akceFormat(s.adet) : s.adet;
-      satir.innerHTML = `<td>${adetMetni}</td><td>${s.isim}</td><td>${s.karakter}</td><td>${s.kasaba}</td>`;
+      satir.innerHTML = `<td>${adetMetni}</td><td>${s.isim}</td>${envanterAdHucresi(s.karakter, s.tarih)}<td>${s.kasaba}</td>`;
       govde.appendChild(satir);
     });
 
