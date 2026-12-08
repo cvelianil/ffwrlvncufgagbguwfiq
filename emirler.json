@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-08 12:11",
+  "son_guncelleme": "2026-12-08 14:33",
   "azami_gun": 14,
   "azami_deneme": 7,
   "bekleyen": [],
@@ -17,8 +17,8 @@
       "serbest": false,
       "yazan": "VCkn1907",
       "eklenme": "2026-12-05 14:08",
-      "gecen_gun": 2,
-      "kalan_gun": 12,
+      "gecen_gun": 3,
+      "kalan_gun": 11,
       "deneme": 0,
       "azami_deneme": 7,
       "sonuc": "✅ SEÇİM BİTTİ · 4 hesap oy verdi",
@@ -27,6 +27,106 @@
       "satilanlar": ""
     }
   ],
-  "ayarlar": [],
+  "ayarlar": [
+    {
+      "hesap": "astonvilla",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "counstantino_mendes",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "deus_wult",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "dramar",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "opus5.5",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "açık"
+        }
+      ]
+    },
+    {
+      "hesap": "pespaye",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "ronaldoking",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "selina_iron",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "tim_brown",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "uywarka",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    },
+    {
+      "hesap": "watkins",
+      "alanlar": [
+        {
+          "ad": "oy_hazirla",
+          "deger": "kapalı"
+        }
+      ]
+    }
+  ],
   "ayar_guncelleme": "2026-12-08"
 }
