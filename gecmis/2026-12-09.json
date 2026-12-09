@@ -1,6 +1,7 @@
 {
  "grup_taranan": [
   "Ardencaple",
+  "Kirkcudbright",
   "Wigtown"
  ],
  "gruplar": [
@@ -21,6 +22,14 @@
    "uyeler": [
     "elaine.m"
    ]
+  },
+  {
+   "id": "6324004",
+   "kasaba": "Kirkcudbright",
+   "katilim": "Yetki Dahilinde",
+   "lider": "bradley_richards",
+   "tur": "Silahlı Grup",
+   "uyeler": []
   },
   {
    "id": "6004075",
@@ -165,6 +174,111 @@
    ],
    "sayi": 26
   },
+  "Kirkcudbright": {
+   "gelen": [],
+   "giden": [
+    [
+     "jamiefraser",
+     "Wigtown"
+    ]
+   ],
+   "resmi_nufus": 38,
+   "sakinler": [
+    [
+     "avelith",
+     51
+    ],
+    [
+     "bisdak",
+     255
+    ],
+    [
+     "bok",
+     255
+    ],
+    [
+     "casey_",
+     255
+    ],
+    [
+     "causal",
+     47
+    ],
+    [
+     "cinead",
+     255
+    ],
+    [
+     "earthqke",
+     255
+    ],
+    [
+     "favore",
+     20
+    ],
+    [
+     "gh0stsh3ll",
+     255
+    ],
+    [
+     "greatmin",
+     14
+    ],
+    [
+     "halual",
+     12
+    ],
+    [
+     "hestiana",
+     20
+    ],
+    [
+     "imref",
+     42
+    ],
+    [
+     "kangor",
+     24
+    ],
+    [
+     "kenshinx2",
+     255
+    ],
+    [
+     "mungojerry",
+     255
+    ],
+    [
+     "pespaye",
+     14
+    ],
+    [
+     "pimento",
+     19
+    ],
+    [
+     "plamgar",
+     5
+    ],
+    [
+     "rondrian",
+     255
+    ],
+    [
+     "seamus.dunbar",
+     255
+    ],
+    [
+     "sirrick",
+     255
+    ],
+    [
+     "watkins",
+     20
+    ]
+   ],
+   "sayi": 23
+  },
   "Wigtown": {
    "gelen": [
     [
@@ -179,7 +293,7 @@
    "giden": [
     [
      "elspeth_burnside",
-     "?"
+     null
     ]
    ],
    "resmi_nufus": 50,
@@ -308,7 +422,47 @@
    "sayi": 30
   }
  },
- "nobet": [],
+ "nobet": [
+  {
+   "farklar": [],
+   "gruplar": [
+    {
+     "id": "6004075",
+     "katilim": "Serbest Katılım",
+     "lider": "al_lan",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    },
+    {
+     "id": "6282595",
+     "katilim": "Serbest Katılım",
+     "lider": "cameliae",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    },
+    {
+     "id": "6323950",
+     "katilim": "Yetki Dahilinde",
+     "lider": "kargath",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    }
+   ],
+   "kasaba": "Wigtown",
+   "ordu_okundu": true,
+   "ordular": [
+    {
+     "ad": "Wigtown",
+     "durum": "Şehir İçinde",
+     "ham_durum": "Ordu şehirde",
+     "kasaba": "Wigtown",
+     "komutan": "Kazasker: Catani"
+    }
+   ],
+   "saat": "16:39",
+   "saat_tam": "2026-12-09T16:39:27"
+  }
+ ],
  "onceki_taranmayan": [],
  "onceki_tarih": "2026-12-08",
  "ordular": [
@@ -324,9 +478,7 @@
   "hareket_gecmisi": "--- 6 GÜNLÜK HAREKET GEÇMİŞİ (2026-12-04 → 2026-12-09) ---\nHareket eden oyuncu: 1\n----------------------------------------------------------------------\njamiefraser          : Kirkcudbright (04.12) > Wigtown (09.12)   (1 hareket)",
   "inziva_cikislari": ""
  },
- "taranmayan": [
-  "Kirkcudbright"
- ],
+ "taranmayan": [],
  "tarih": "2026-12-09",
- "toplam": 56
+ "toplam": 79
 }
