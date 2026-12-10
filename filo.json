@@ -1,10 +1,17 @@
 {
-  "son_guncelleme": "2026-12-09 17:43",
-  "rapor_tarihi": "2026-12-09",
+  "son_guncelleme": "2026-12-10 12:25",
+  "rapor_tarihi": "2026-12-10",
   "limanlar": [
     {
       "liman": "Ardencaple",
       "gemiler": [
+        {
+          "armator": "anastasee",
+          "gemi": "La Familia",
+          "tur": "Mavna",
+          "taraf": "yabanci",
+          "durum": ""
+        },
         {
           "armator": "aurora_beauclerc",
           "gemi": "Two Filthy Oars",
@@ -65,7 +72,7 @@
       "sayim": {
         "bizim": 0,
         "dost": 0,
-        "yabanci": 8
+        "yabanci": 9
       }
     }
   ],
