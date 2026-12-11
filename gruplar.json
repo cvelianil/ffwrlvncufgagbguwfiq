@@ -1,7 +1,7 @@
 {
-  "son_guncelleme": "2026-12-10 14:17",
-  "rapor_tarihi": "2026-12-10",
-  "onceki_tarih": "2026-12-09",
+  "son_guncelleme": "2026-12-11 14:10",
+  "rapor_tarihi": "2026-12-11",
+  "onceki_tarih": "2026-12-10",
   "taranan_kasabalar": [
     "Ardencaple",
     "Kirkcudbright",
@@ -20,7 +20,7 @@
       "katilim": "Kapatıldı",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 11,
+      "gun": 12,
       "degisim": ""
     },
     {
@@ -36,7 +36,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 11,
+      "gun": 12,
       "degisim": ""
     },
     {
@@ -51,7 +51,7 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 11,
+      "gun": 12,
       "degisim": ""
     },
     {
@@ -66,7 +66,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 11,
+      "gun": 12,
       "degisim": ""
     },
     {
@@ -81,7 +81,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 11,
+      "gun": 12,
       "degisim": ""
     },
     {
@@ -96,7 +96,7 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 11,
+      "gun": 12,
       "degisim": ""
     }
   ],
