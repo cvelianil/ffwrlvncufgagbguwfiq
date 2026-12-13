@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-12 15:18",
+  "son_guncelleme": "2026-12-13 13:41",
   "azami_gun": 14,
   "azami_deneme": 7,
   "bekleyen": [],
@@ -27,16 +27,6 @@
       "satilanlar": ""
     }
   ],
-  "ayarlar": [
-    {
-      "hesap": "cyberattack",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    }
-  ],
-  "ayar_guncelleme": "2026-12-12"
+  "ayarlar": [],
+  "ayar_guncelleme": "2026-12-13"
 }
