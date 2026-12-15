@@ -1,9 +1,9 @@
 {
-  "son_guncelleme": "2026-12-14 15:06",
+  "son_guncelleme": "2026-12-15 13:07",
   "urunler": [
     {
       "isim": "Zencefilli Kurabiye",
-      "adet": 9,
+      "adet": 5,
       "fiyat": 5.9,
       "kasaba": "Ardencaple"
     },
@@ -15,7 +15,7 @@
     },
     {
       "isim": "Çuval Mısır",
-      "adet": 347,
+      "adet": 340,
       "fiyat": 2.9,
       "kasaba": "Ardencaple"
     },
@@ -80,9 +80,9 @@
       "kasaba": "Ardencaple"
     },
     {
-      "isim": "Sebze",
-      "adet": 1,
-      "fiyat": 9.0,
+      "isim": "Tomruk Odun",
+      "adet": 100,
+      "fiyat": 4.0,
       "kasaba": "Ardencaple"
     },
     {
@@ -152,18 +152,6 @@
       "kasaba": "Ardencaple"
     },
     {
-      "isim": "Kova",
-      "adet": 2,
-      "fiyat": 48.7,
-      "kasaba": "Ardencaple"
-    },
-    {
-      "isim": "Bıçak",
-      "adet": 2,
-      "fiyat": 26.65,
-      "kasaba": "Ardencaple"
-    },
-    {
       "isim": "Bıçak",
       "adet": 2,
       "fiyat": 28.15,
@@ -173,6 +161,12 @@
       "isim": "Bıçak",
       "adet": 2,
       "fiyat": 29.15,
+      "kasaba": "Ardencaple"
+    },
+    {
+      "isim": "Bıçak",
+      "adet": 2,
+      "fiyat": 29.85,
       "kasaba": "Ardencaple"
     },
     {
@@ -429,7 +423,7 @@
     },
     {
       "isim": "Büyük Şamdan",
-      "adet": 2,
+      "adet": 1,
       "fiyat": 67.0,
       "kasaba": "Ardencaple"
     },
@@ -476,12 +470,6 @@
       "kasaba": "Ardencaple"
     },
     {
-      "isim": "Arabesk Çerçeve",
-      "adet": 1,
-      "fiyat": 200.0,
-      "kasaba": "Ardencaple"
-    },
-    {
       "isim": "Abanoz Ağacı Odunu",
       "adet": 21,
       "fiyat": 80.0,
@@ -509,12 +497,6 @@
       "isim": "Nasıl Yapılır? ''İpek Elbise'' (Terzi)",
       "adet": 1,
       "fiyat": 800.0,
-      "kasaba": "Ardencaple"
-    },
-    {
-      "isim": "Midilli",
-      "adet": 1,
-      "fiyat": 274.0,
       "kasaba": "Ardencaple"
     },
     {
@@ -603,7 +585,7 @@
     },
     {
       "isim": "Zencefilli Kurabiye",
-      "adet": 15,
+      "adet": 13,
       "fiyat": 4.75,
       "kasaba": "Wigtown"
     },
@@ -620,8 +602,14 @@
       "kasaba": "Wigtown"
     },
     {
+      "isim": "Meyve",
+      "adet": 16,
+      "fiyat": 8.25,
+      "kasaba": "Wigtown"
+    },
+    {
       "isim": "Çuval Mısır",
-      "adet": 41,
+      "adet": 31,
       "fiyat": 2.45,
       "kasaba": "Wigtown"
     },
@@ -650,6 +638,12 @@
       "kasaba": "Wigtown"
     },
     {
+      "isim": "Çeki Taş",
+      "adet": 1,
+      "fiyat": 6.0,
+      "kasaba": "Wigtown"
+    },
+    {
       "isim": "Yumak Yün",
       "adet": 50,
       "fiyat": 11.0,
@@ -663,6 +657,12 @@
     },
     {
       "isim": "Sebze",
+      "adet": 7,
+      "fiyat": 8.75,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Sebze",
       "adet": 20,
       "fiyat": 9.0,
       "kasaba": "Wigtown"
@@ -671,18 +671,6 @@
       "isim": "Sebze",
       "adet": 15,
       "fiyat": 12.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Tomruk Odun",
-      "adet": 1,
-      "fiyat": 4.8,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Tomruk Odun",
-      "adet": 19,
-      "fiyat": 5.0,
       "kasaba": "Wigtown"
     },
     {
@@ -740,12 +728,6 @@
       "kasaba": "Wigtown"
     },
     {
-      "isim": "Balta Sapı (Sopa)",
-      "adet": 1,
-      "fiyat": 10.0,
-      "kasaba": "Wigtown"
-    },
-    {
       "isim": "Balta",
       "adet": 2,
       "fiyat": 140.0,
@@ -754,7 +736,7 @@
     {
       "isim": "Kova",
       "adet": 2,
-      "fiyat": 46.2,
+      "fiyat": 45.55,
       "kasaba": "Wigtown"
     },
     {
@@ -765,7 +747,7 @@
     },
     {
       "isim": "Kova",
-      "adet": 8,
+      "adet": 7,
       "fiyat": 50.0,
       "kasaba": "Wigtown"
     },
@@ -778,7 +760,7 @@
     {
       "isim": "Bıçak",
       "adet": 2,
-      "fiyat": 27.95,
+      "fiyat": 28.75,
       "kasaba": "Wigtown"
     },
     {
@@ -789,14 +771,8 @@
     },
     {
       "isim": "Bıçak",
-      "adet": 27,
+      "adet": 29,
       "fiyat": 30.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Bordeaux Şarabı",
-      "adet": 2,
-      "fiyat": 65.0,
       "kasaba": "Wigtown"
     },
     {
@@ -806,27 +782,9 @@
       "kasaba": "Wigtown"
     },
     {
-      "isim": "Baraküda",
-      "adet": 1,
-      "fiyat": 30.0,
-      "kasaba": "Wigtown"
-    },
-    {
       "isim": "Kırsal Tabure",
       "adet": 2,
       "fiyat": 10.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Kırsal Dolap",
-      "adet": 1,
-      "fiyat": 60.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Kırmızı Ahşap Parke",
-      "adet": 2,
-      "fiyat": 150.0,
       "kasaba": "Wigtown"
     },
     {
@@ -932,63 +890,15 @@
       "kasaba": "Wigtown"
     },
     {
-      "isim": "Kırsal Şömine",
-      "adet": 1,
-      "fiyat": 250.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Su Kuyusu",
-      "adet": 1,
-      "fiyat": 200.0,
-      "kasaba": "Wigtown"
-    },
-    {
       "isim": "Harita Parçası (Ağartılmış)",
       "adet": 1,
       "fiyat": 500.0,
       "kasaba": "Wigtown"
     },
     {
-      "isim": "Altın ve Gümüş Şifonyeri",
+      "isim": "Kuyu Çatısı",
       "adet": 1,
-      "fiyat": 320.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Çalışma Kürsüsü",
-      "adet": 1,
-      "fiyat": 160.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Yemekli Kırsal Masa",
-      "adet": 1,
-      "fiyat": 130.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Ahşap Paravan",
-      "adet": 1,
-      "fiyat": 100.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Keyif Göleti",
-      "adet": 1,
-      "fiyat": 800.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Kelt Desenli Duvar Kağıdı",
-      "adet": 1,
-      "fiyat": 180.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Ayı Postu Halı",
-      "adet": 1,
-      "fiyat": 150.0,
+      "fiyat": 30.0,
       "kasaba": "Wigtown"
     },
     {
@@ -1004,39 +914,15 @@
       "kasaba": "Wigtown"
     },
     {
-      "isim": "Bebek Penguen",
+      "isim": "Yılbaşı Tacı",
       "adet": 1,
-      "fiyat": 200.0,
+      "fiyat": 30.0,
       "kasaba": "Wigtown"
     },
     {
-      "isim": "Sahte Cadı Burnu",
+      "isim": "Taş Heykelcik",
       "adet": 1,
-      "fiyat": 999.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Aşçıbaşı Şapkası",
-      "adet": 1,
-      "fiyat": 230.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Kırsal Küvet",
-      "adet": 2,
-      "fiyat": 20.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Taş Masa",
-      "adet": 1,
-      "fiyat": 120.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Klasik Küvet",
-      "adet": 1,
-      "fiyat": 70.0,
+      "fiyat": 30.0,
       "kasaba": "Wigtown"
     },
     {
@@ -1053,7 +939,7 @@
     },
     {
       "isim": "Sebzeli Turta",
-      "adet": 14,
+      "adet": 13,
       "fiyat": 25.0,
       "kasaba": "Wigtown"
     },
@@ -1061,18 +947,6 @@
       "isim": "Sebzeli Turta",
       "adet": 1,
       "fiyat": 26.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Ateşböceği Feneri",
-      "adet": 1,
-      "fiyat": 440.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Sevimli İnek",
-      "adet": 1,
-      "fiyat": 270.0,
       "kasaba": "Wigtown"
     },
     {
@@ -1094,39 +968,9 @@
       "kasaba": "Wigtown"
     },
     {
-      "isim": "Şifacı Kemeri",
-      "adet": 1,
-      "fiyat": 320.0,
-      "kasaba": "Wigtown"
-    },
-    {
       "isim": "Fındıklı Ekmek",
       "adet": 4,
       "fiyat": 19.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "İpek",
-      "adet": 4,
-      "fiyat": 110.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Yeşim Taşı",
-      "adet": 1,
-      "fiyat": 200.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Ham Apatit",
-      "adet": 4,
-      "fiyat": 50.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Ham Akik Taşı",
-      "adet": 1,
-      "fiyat": 50.0,
       "kasaba": "Wigtown"
     },
     {
@@ -1136,21 +980,9 @@
       "kasaba": "Wigtown"
     },
     {
-      "isim": "Ham Peridot",
-      "adet": 4,
-      "fiyat": 50.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Abanoz Sandalye",
-      "adet": 2,
-      "fiyat": 750.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Bileklik - (Yeşim & Apatit)",
+      "isim": "Yılbaşı Keçisi",
       "adet": 1,
-      "fiyat": 350.0,
+      "fiyat": 500.0,
       "kasaba": "Wigtown"
     },
     {
@@ -1166,19 +998,7 @@
       "kasaba": "Wigtown"
     },
     {
-      "isim": "Melodik Yüzük",
-      "adet": 1,
-      "fiyat": 100.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Rum Ateşi",
-      "adet": 1,
-      "fiyat": 320.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Ahşap Pipo",
+      "isim": "Şarkıcı Şapkası",
       "adet": 1,
       "fiyat": 500.0,
       "kasaba": "Wigtown"
@@ -1194,618 +1014,6 @@
       "adet": 1,
       "fiyat": 50.0,
       "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Zencefilli Kurabiye",
-      "adet": 5,
-      "fiyat": 5.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Çuval Mısır",
-      "adet": 61,
-      "fiyat": 2.8,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Çuval Mısır",
-      "adet": 358,
-      "fiyat": 2.85,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Balık",
-      "adet": 5,
-      "fiyat": 18.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Et",
-      "adet": 27,
-      "fiyat": 16.7,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Çuval Buğday",
-      "adet": 8,
-      "fiyat": 10.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Çuval Buğday",
-      "adet": 71,
-      "fiyat": 10.5,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Çuval Un",
-      "adet": 111,
-      "fiyat": 11.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Deri",
-      "adet": 17,
-      "fiyat": 15.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Deri",
-      "adet": 6,
-      "fiyat": 16.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Sebze",
-      "adet": 26,
-      "fiyat": 8.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kısa Merdiven",
-      "adet": 56,
-      "fiyat": 20.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Uzun Merdiven",
-      "adet": 56,
-      "fiyat": 60.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kayık Küreği",
-      "adet": 28,
-      "fiyat": 20.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kayık",
-      "adet": 6,
-      "fiyat": 99.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Balta",
-      "adet": 3,
-      "fiyat": 155.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kova",
-      "adet": 14,
-      "fiyat": 45.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kova",
-      "adet": 2,
-      "fiyat": 50.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Bıçak",
-      "adet": 5,
-      "fiyat": 17.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Bıçak",
-      "adet": 2,
-      "fiyat": 30.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kılıç",
-      "adet": 2,
-      "fiyat": 210.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Erkek Cübbesi",
-      "adet": 1,
-      "fiyat": 200.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Önlük",
-      "adet": 1,
-      "fiyat": 85.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Bandana",
-      "adet": 1,
-      "fiyat": 35.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Çuval Arpa",
-      "adet": 80,
-      "fiyat": 15.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Çubuk Kil",
-      "adet": 1,
-      "fiyat": 1.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "El Arabası",
-      "adet": 2,
-      "fiyat": 160.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kürek",
-      "adet": 2,
-      "fiyat": 195.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kürek",
-      "adet": 1,
-      "fiyat": 240.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Beyaz Gelincik Çiçeği",
-      "adet": 1,
-      "fiyat": 7.85,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kırsal Tabure",
-      "adet": 4,
-      "fiyat": 12.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kırsal Dolap",
-      "adet": 1,
-      "fiyat": 49.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Mercanköşk Filizi",
-      "adet": 1,
-      "fiyat": 5.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Gümüşdüğme Çiçeği",
-      "adet": 5,
-      "fiyat": 2.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Misket Limonu Yaprağı",
-      "adet": 1,
-      "fiyat": 4.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Misket Limonu Yaprağı",
-      "adet": 4,
-      "fiyat": 5.1,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Lavanta Filizi",
-      "adet": 3,
-      "fiyat": 5.95,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Anason Çiçeği",
-      "adet": 103,
-      "fiyat": 0.5,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Anason Çiçeği",
-      "adet": 1,
-      "fiyat": 0.85,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Anason Çiçeği",
-      "adet": 3,
-      "fiyat": 1.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Anason Çiçeği",
-      "adet": 3,
-      "fiyat": 2.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Anason Çiçeği",
-      "adet": 3,
-      "fiyat": 4.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Anason Çiçeği",
-      "adet": 6,
-      "fiyat": 5.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Hodan Çiçeği",
-      "adet": 2,
-      "fiyat": 10.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Hodan Çiçeği",
-      "adet": 2,
-      "fiyat": 11.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Papatya Çiçeği",
-      "adet": 1,
-      "fiyat": 8.5,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Papatya Çiçeği",
-      "adet": 1,
-      "fiyat": 11.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Papatya Çiçeği",
-      "adet": 1,
-      "fiyat": 14.95,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Papatya Çiçeği",
-      "adet": 1,
-      "fiyat": 15.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Papatya Çiçeği",
-      "adet": 1,
-      "fiyat": 16.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kırsal Kitaplık",
-      "adet": 3,
-      "fiyat": 76.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kırsal Sandık",
-      "adet": 2,
-      "fiyat": 39.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kırsal Çekmeceli Dolap",
-      "adet": 1,
-      "fiyat": 63.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Döşek",
-      "adet": 1,
-      "fiyat": 68.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Su Kuyusu",
-      "adet": 4,
-      "fiyat": 160.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Mavi Kök Boya",
-      "adet": 931,
-      "fiyat": 3.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Sarı Kök Boya",
-      "adet": 111,
-      "fiyat": 3.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kırmızı Kök Boya",
-      "adet": 270,
-      "fiyat": 3.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Ahşap Pano",
-      "adet": 42,
-      "fiyat": 3.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kilit",
-      "adet": 2,
-      "fiyat": 30.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Yağlı Boya Çerçevesi",
-      "adet": 2,
-      "fiyat": 10.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Çelik Kasnak",
-      "adet": 1,
-      "fiyat": 15.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Demir Köşelik",
-      "adet": 4,
-      "fiyat": 26.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kuyu Çatısı",
-      "adet": 4,
-      "fiyat": 30.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kırsal Tuvalet",
-      "adet": 1,
-      "fiyat": 45.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Çalışma Kürsüsü",
-      "adet": 2,
-      "fiyat": 69.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kesilmiş Söğüt Ağacı",
-      "adet": 1,
-      "fiyat": 76.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Yemekli Kırsal Masa",
-      "adet": 6,
-      "fiyat": 125.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Şık Gardırop",
-      "adet": 1,
-      "fiyat": 70.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Ahşap Paravan",
-      "adet": 1,
-      "fiyat": 86.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Bilgenin Kütüphanesi",
-      "adet": 2,
-      "fiyat": 110.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Keyif Göleti",
-      "adet": 1,
-      "fiyat": 525.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kırsal Bahçe Masası",
-      "adet": 3,
-      "fiyat": 15.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kırsal Sıra",
-      "adet": 2,
-      "fiyat": 69.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Aksesuar Kuponu",
-      "adet": 3,
-      "fiyat": 800.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Salıncaklı Sandalye",
-      "adet": 1,
-      "fiyat": 128.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Duyuru Panosu",
-      "adet": 2,
-      "fiyat": 35.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Taş Masa",
-      "adet": 2,
-      "fiyat": 82.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Taş Masa",
-      "adet": 1,
-      "fiyat": 114.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Taş Heykelcik",
-      "adet": 2,
-      "fiyat": 76.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Usta İşi Gardırop",
-      "adet": 3,
-      "fiyat": 85.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Usta İşi Kanepe",
-      "adet": 2,
-      "fiyat": 59.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kaşif Sandığı",
-      "adet": 1,
-      "fiyat": 89.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Lüks Küvet",
-      "adet": 4,
-      "fiyat": 220.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Sayvanlı Yatak",
-      "adet": 2,
-      "fiyat": 420.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Tebriz Halısı",
-      "adet": 3,
-      "fiyat": 287.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Ahşap Destek",
-      "adet": 27,
-      "fiyat": 2.5,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Abanoz Ağacı Odunu",
-      "adet": 5,
-      "fiyat": 75.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Abanoz Ağacı Odunu",
-      "adet": 1,
-      "fiyat": 200.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Ham Apatit",
-      "adet": 1,
-      "fiyat": 100.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kara Sakal'ın Özel İçkisi",
-      "adet": 1,
-      "fiyat": 250.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Nasıl Yapılır? ''Tuzlu Yılbaşı Turtası'' (Kasap)",
-      "adet": 1,
-      "fiyat": 100.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Demirci Çekici",
-      "adet": 2,
-      "fiyat": 75.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Demirci Çekici",
-      "adet": 1,
-      "fiyat": 225.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kırmızı Taş",
-      "adet": 2,
-      "fiyat": 30.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kırmızı Taş",
-      "adet": 1,
-      "fiyat": 120.5,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Yeşil Taş",
-      "adet": 2,
-      "fiyat": 30.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kağıt Yığını",
-      "adet": 8,
-      "fiyat": 25.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Sahte Beyaz Sakal",
-      "adet": 1,
-      "fiyat": 50.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Kısa Yay",
-      "adet": 3,
-      "fiyat": 128.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Uzun Yay",
-      "adet": 2,
-      "fiyat": 195.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Belschnickel'in Sakalı",
-      "adet": 1,
-      "fiyat": 50.0,
-      "kasaba": "Kirkcudbright"
     }
   ]
 }
