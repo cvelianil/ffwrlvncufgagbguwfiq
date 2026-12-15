@@ -1,7 +1,7 @@
 {
-  "son_guncelleme": "2026-12-14 15:06",
-  "rapor_tarihi": "2026-12-14",
-  "onceki_tarih": "2026-12-13",
+  "son_guncelleme": "2026-12-15 15:25",
+  "rapor_tarihi": "2026-12-15",
+  "onceki_tarih": "2026-12-14",
   "taranan_kasabalar": [
     "Ardencaple",
     "Kirkcudbright",
@@ -20,7 +20,7 @@
       "katilim": "Kapatıldı",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 15,
+      "gun": 16,
       "degisim": ""
     },
     {
@@ -36,7 +36,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 15,
+      "gun": 16,
       "degisim": ""
     },
     {
@@ -51,7 +51,7 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 15,
+      "gun": 16,
       "degisim": ""
     },
     {
@@ -65,6 +65,21 @@
       "kisi": 1,
       "katilim": "Serbest Katılım",
       "yeni": false,
+      "ilk_gorulme": "2026-11-30",
+      "gun": 16,
+      "degisim": ""
+    },
+    {
+      "id": "6282595",
+      "tur": "Silahlı Grup",
+      "kasaba": "Wigtown",
+      "lider": "cameliae",
+      "uyeler": [
+        "cameliae"
+      ],
+      "kisi": 1,
+      "katilim": "Serbest Katılım",
+      "yeni": true,
       "ilk_gorulme": "2026-11-30",
       "gun": 15,
       "degisim": ""
@@ -81,21 +96,10 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 15,
+      "gun": 16,
       "degisim": ""
     }
   ],
-  "ayrilanlar": [
-    {
-      "id": "6282595",
-      "tur": "Silahlı Grup",
-      "kasaba": "Wigtown",
-      "lider": "cameliae",
-      "uyeler": [
-        "cameliae"
-      ],
-      "kisi": 1
-    }
-  ],
-  "yeni_sayisi": 0
+  "ayrilanlar": [],
+  "yeni_sayisi": 1
 }
