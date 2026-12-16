@@ -1,7 +1,7 @@
 {
-  "son_guncelleme": "2026-12-15 15:25",
-  "rapor_tarihi": "2026-12-15",
-  "onceki_tarih": "2026-12-14",
+  "son_guncelleme": "2026-12-16 15:06",
+  "rapor_tarihi": "2026-12-16",
+  "onceki_tarih": "2026-12-15",
   "taranan_kasabalar": [
     "Ardencaple",
     "Kirkcudbright",
@@ -20,7 +20,7 @@
       "katilim": "Kapatıldı",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 16,
+      "gun": 17,
       "degisim": ""
     },
     {
@@ -36,7 +36,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 16,
+      "gun": 17,
       "degisim": ""
     },
     {
@@ -51,7 +51,24 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 16,
+      "gun": 17,
+      "degisim": ""
+    },
+    {
+      "id": "6345702",
+      "tur": "Silahlı Grup",
+      "kasaba": "Kirkcudbright",
+      "lider": "mariceleste",
+      "uyeler": [
+        "mariceleste",
+        "duron.fr24",
+        "propatrick"
+      ],
+      "kisi": 3,
+      "katilim": "Serbest Katılım",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
       "degisim": ""
     },
     {
@@ -66,7 +83,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 16,
+      "gun": 17,
       "degisim": ""
     },
     {
@@ -79,9 +96,9 @@
       ],
       "kisi": 1,
       "katilim": "Serbest Katılım",
-      "yeni": true,
+      "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 15,
+      "gun": 16,
       "degisim": ""
     },
     {
@@ -96,7 +113,7 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 16,
+      "gun": 17,
       "degisim": ""
     }
   ],
