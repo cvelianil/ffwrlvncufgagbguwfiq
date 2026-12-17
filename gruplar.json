@@ -1,7 +1,7 @@
 {
-  "son_guncelleme": "2026-12-16 15:06",
-  "rapor_tarihi": "2026-12-16",
-  "onceki_tarih": "2026-12-15",
+  "son_guncelleme": "2026-12-17 18:36",
+  "rapor_tarihi": "2026-12-17",
+  "onceki_tarih": "2026-12-16",
   "taranan_kasabalar": [
     "Ardencaple",
     "Kirkcudbright",
@@ -20,7 +20,7 @@
       "katilim": "Kapatıldı",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 17,
+      "gun": 18,
       "degisim": ""
     },
     {
@@ -36,7 +36,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 17,
+      "gun": 18,
       "degisim": ""
     },
     {
@@ -51,7 +51,7 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 17,
+      "gun": 18,
       "degisim": ""
     },
     {
@@ -65,6 +65,22 @@
         "propatrick"
       ],
       "kisi": 3,
+      "katilim": "Serbest Katılım",
+      "yeni": false,
+      "ilk_gorulme": "2026-12-16",
+      "gun": 2,
+      "degisim": ""
+    },
+    {
+      "id": "6359022",
+      "tur": "Silahlı Grup",
+      "kasaba": "Kirkcudbright",
+      "lider": "soulofanange",
+      "uyeler": [
+        "soulofanange",
+        "gracelynn"
+      ],
+      "kisi": 2,
       "katilim": "Serbest Katılım",
       "yeni": true,
       "ilk_gorulme": "",
@@ -83,7 +99,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 17,
+      "gun": 18,
       "degisim": ""
     },
     {
@@ -98,7 +114,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 16,
+      "gun": 17,
       "degisim": ""
     },
     {
@@ -113,7 +129,7 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 17,
+      "gun": 18,
       "degisim": ""
     }
   ],
