@@ -1,8 +1,8 @@
 {
-  "son_guncelleme": "2026-12-16 15:06",
+  "son_guncelleme": "2026-12-17 16:57",
   "gun_sayisi": 6,
-  "ilk_gun": "2026-12-11",
-  "son_gun": "2026-12-16",
+  "ilk_gun": "2026-12-12",
+  "son_gun": "2026-12-17",
   "kayitlar": [
     {
       "karakter": "sigismondo",
@@ -44,7 +44,7 @@
       "rota": [
         {
           "konum": "Wigtown",
-          "tarih": "2026-12-11"
+          "tarih": "2026-12-12"
         },
         {
           "konum": "Kirkcudbright",
@@ -53,10 +53,6 @@
       ],
       "hareket_sayisi": 1,
       "gunluk": [
-        {
-          "tarih": "2026-12-11",
-          "konum": "Wigtown"
-        },
         {
           "tarih": "2026-12-12",
           "konum": "Wigtown"
@@ -192,16 +188,6 @@
       "pr": 255
     },
     {
-      "karakter": "sanctus.",
-      "kasaba": "Ardencaple",
-      "pr": 80
-    },
-    {
-      "karakter": "scipio_aemilianus",
-      "kasaba": "Ardencaple",
-      "pr": 8
-    },
-    {
       "karakter": "scottio",
       "kasaba": "Ardencaple",
       "pr": 1
@@ -214,7 +200,7 @@
     {
       "karakter": "serafo",
       "kasaba": "Ardencaple",
-      "pr": 254
+      "pr": 255
     },
     {
       "karakter": "tedy_macalpine",
@@ -240,141 +226,6 @@
       "karakter": "webber",
       "kasaba": "Ardencaple",
       "pr": 255
-    },
-    {
-      "karakter": "avelith",
-      "kasaba": "Kirkcudbright",
-      "pr": 57
-    },
-    {
-      "karakter": "bisdak",
-      "kasaba": "Kirkcudbright",
-      "pr": 255
-    },
-    {
-      "karakter": "bok",
-      "kasaba": "Kirkcudbright",
-      "pr": 255
-    },
-    {
-      "karakter": "casey_",
-      "kasaba": "Kirkcudbright",
-      "pr": 255
-    },
-    {
-      "karakter": "causal",
-      "kasaba": "Kirkcudbright",
-      "pr": 56
-    },
-    {
-      "karakter": "cinead",
-      "kasaba": "Kirkcudbright",
-      "pr": 255
-    },
-    {
-      "karakter": "duron.fr24",
-      "kasaba": "Kirkcudbright",
-      "pr": 255
-    },
-    {
-      "karakter": "earthqke",
-      "kasaba": "Kirkcudbright",
-      "pr": 255
-    },
-    {
-      "karakter": "favore",
-      "kasaba": "Kirkcudbright",
-      "pr": 20
-    },
-    {
-      "karakter": "gh0stsh3ll",
-      "kasaba": "Kirkcudbright",
-      "pr": 255
-    },
-    {
-      "karakter": "greatmin",
-      "kasaba": "Kirkcudbright",
-      "pr": 23
-    },
-    {
-      "karakter": "halual",
-      "kasaba": "Kirkcudbright",
-      "pr": 15
-    },
-    {
-      "karakter": "hestiana",
-      "kasaba": "Kirkcudbright",
-      "pr": 20
-    },
-    {
-      "karakter": "imref",
-      "kasaba": "Kirkcudbright",
-      "pr": 51
-    },
-    {
-      "karakter": "kangor",
-      "kasaba": "Kirkcudbright",
-      "pr": 24
-    },
-    {
-      "karakter": "kenshinx2",
-      "kasaba": "Kirkcudbright",
-      "pr": 255
-    },
-    {
-      "karakter": "mariceleste",
-      "kasaba": "Kirkcudbright",
-      "pr": 255
-    },
-    {
-      "karakter": "mungojerry",
-      "kasaba": "Kirkcudbright",
-      "pr": 255
-    },
-    {
-      "karakter": "pespaye",
-      "kasaba": "Kirkcudbright",
-      "pr": 22
-    },
-    {
-      "karakter": "pimento",
-      "kasaba": "Kirkcudbright",
-      "pr": 19
-    },
-    {
-      "karakter": "plamgar",
-      "kasaba": "Kirkcudbright",
-      "pr": 5
-    },
-    {
-      "karakter": "propatrick",
-      "kasaba": "Kirkcudbright",
-      "pr": 255
-    },
-    {
-      "karakter": "rondrian",
-      "kasaba": "Kirkcudbright",
-      "pr": 255
-    },
-    {
-      "karakter": "seamus.dunbar",
-      "kasaba": "Kirkcudbright",
-      "pr": 255
-    },
-    {
-      "karakter": "sirrick",
-      "kasaba": "Kirkcudbright",
-      "pr": 255
-    },
-    {
-      "karakter": "tenille",
-      "kasaba": "Kirkcudbright",
-      "pr": 205
-    },
-    {
-      "karakter": "watkins",
-      "kasaba": "Kirkcudbright",
-      "pr": 29
     },
     {
       "karakter": "agaton",
@@ -423,11 +274,6 @@
     },
     {
       "karakter": "fantina_polo",
-      "kasaba": "Wigtown",
-      "pr": 255
-    },
-    {
-      "karakter": "gracelynn",
       "kasaba": "Wigtown",
       "pr": 255
     },
@@ -499,7 +345,7 @@
     {
       "karakter": "rhys.blackwood",
       "kasaba": "Wigtown",
-      "pr": 3
+      "pr": 4
     },
     {
       "karakter": "serachin",
@@ -508,11 +354,6 @@
     },
     {
       "karakter": "sirdoodle",
-      "kasaba": "Wigtown",
-      "pr": 255
-    },
-    {
-      "karakter": "soulofanange",
       "kasaba": "Wigtown",
       "pr": 255
     },
@@ -530,10 +371,9 @@
   "gozcu_sakinler": [],
   "nufus": {
     "Ardencaple": 50,
-    "Kirkcudbright": 37,
     "Wigtown": 51
   },
-  "sakin_tarihi": "2026-12-16",
+  "sakin_tarihi": "2026-12-17",
   "yeni_hesaplar": [
     {
       "ad": "bankys",
@@ -542,7 +382,7 @@
       "ilk_gorulme": "2026-12-15",
       "ilk_kasaba": "Ardencaple",
       "kasaba": "Ardencaple",
-      "gun_yasi": 1,
+      "gun_yasi": 2,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -553,7 +393,7 @@
       "ilk_gorulme": "2026-12-14",
       "ilk_kasaba": "Wigtown",
       "kasaba": "Wigtown",
-      "gun_yasi": 2,
+      "gun_yasi": 3,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -564,7 +404,7 @@
       "ilk_gorulme": "2026-12-15",
       "ilk_kasaba": "Ardencaple",
       "kasaba": "Ardencaple",
-      "gun_yasi": 1,
+      "gun_yasi": 2,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -575,7 +415,7 @@
       "ilk_gorulme": "2026-12-01",
       "ilk_kasaba": "Ardencaple",
       "kasaba": "Ardencaple",
-      "gun_yasi": 15,
+      "gun_yasi": 16,
       "taze": false,
       "yer_degistirdi": false
     }
@@ -605,10 +445,9 @@
   "yeni_hesap_esik": 1,
   "bizim_sayilar": {
     "Ardencaple": 7,
-    "Kirkcudbright": 10,
     "Wigtown": 5
   },
-  "bizim_toplam": 22,
+  "bizim_toplam": 12,
   "dilekce": "",
   "dilekce_parcalari": {},
   "dusmanlar": [
