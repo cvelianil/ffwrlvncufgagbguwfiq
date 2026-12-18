@@ -1,6 +1,7 @@
 {
  "grup_taranan": [
   "Ardencaple",
+  "Kirkcudbright",
   "Wigtown"
  ],
  "gruplar": [
@@ -21,6 +22,14 @@
    "uyeler": [
     "elaine.m"
    ]
+  },
+  {
+   "id": "6324004",
+   "kasaba": "Kirkcudbright",
+   "katilim": "Yetki Dahilinde",
+   "lider": "bradley_richards",
+   "tur": "Silahlı Grup",
+   "uyeler": []
   },
   {
    "id": "6004075",
@@ -73,7 +82,7 @@
    "giden": [
     [
      "seldomseen",
-     "?"
+     null
     ]
    ],
    "resmi_nufus": 50,
@@ -200,6 +209,131 @@
     ]
    ],
    "sayi": 30
+  },
+  "Kirkcudbright": {
+   "gelen": [],
+   "giden": [
+    [
+     "duron.fr24",
+     "Wigtown"
+    ],
+    [
+     "gracelynn",
+     null
+    ],
+    [
+     "mariceleste",
+     "Wigtown"
+    ],
+    [
+     "propatrick",
+     "Wigtown"
+    ],
+    [
+     "soulofanange",
+     null
+    ]
+   ],
+   "resmi_nufus": 37,
+   "sakinler": [
+    [
+     "avelith",
+     60
+    ],
+    [
+     "bisdak",
+     255
+    ],
+    [
+     "bok",
+     255
+    ],
+    [
+     "casey_",
+     255
+    ],
+    [
+     "causal",
+     58
+    ],
+    [
+     "cinead",
+     255
+    ],
+    [
+     "earthqke",
+     255
+    ],
+    [
+     "favore",
+     21
+    ],
+    [
+     "gh0stsh3ll",
+     255
+    ],
+    [
+     "greatmin",
+     25
+    ],
+    [
+     "halual",
+     15
+    ],
+    [
+     "hestiana",
+     20
+    ],
+    [
+     "imref",
+     53
+    ],
+    [
+     "kangor",
+     24
+    ],
+    [
+     "kenshinx2",
+     255
+    ],
+    [
+     "mungojerry",
+     255
+    ],
+    [
+     "pespaye",
+     24
+    ],
+    [
+     "pimento",
+     19
+    ],
+    [
+     "plamgar",
+     5
+    ],
+    [
+     "rondrian",
+     255
+    ],
+    [
+     "seamus.dunbar",
+     255
+    ],
+    [
+     "sirrick",
+     255
+    ],
+    [
+     "tenille",
+     205
+    ],
+    [
+     "watkins",
+     31
+    ]
+   ],
+   "sayi": 24
   },
   "Wigtown": {
    "gelen": [
@@ -355,7 +489,57 @@
    "sayi": 32
   }
  },
- "nobet": [],
+ "nobet": [
+  {
+   "farklar": [],
+   "gruplar": [
+    {
+     "id": "6004075",
+     "katilim": "Serbest Katılım",
+     "lider": "al_lan",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    },
+    {
+     "id": "6282595",
+     "katilim": "Serbest Katılım",
+     "lider": "cameliae",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    },
+    {
+     "id": "6323950",
+     "katilim": "Yetki Dahilinde",
+     "lider": "kargath",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    },
+    {
+     "id": "6345702",
+     "katilim": "Serbest Katılım",
+     "lider": "mariceleste",
+     "tur": "Silahlı Grup",
+     "uyeler": [
+      "duron.fr24",
+      "propatrick"
+     ]
+    }
+   ],
+   "kasaba": "Wigtown",
+   "ordu_okundu": true,
+   "ordular": [
+    {
+     "ad": "Wigtown",
+     "durum": "Şehir İçinde",
+     "ham_durum": "Ordu şehirde",
+     "kasaba": "Wigtown",
+     "komutan": "Kazasker: Catani"
+    }
+   ],
+   "saat": "14:35",
+   "saat_tam": "2026-12-18T14:35:21"
+  }
+ ],
  "onceki_taranmayan": [],
  "onceki_tarih": "2026-12-17",
  "ordular": [
@@ -371,9 +555,7 @@
   "hareket_gecmisi": "--- 6 GÜNLÜK HAREKET GEÇMİŞİ (2026-12-13 → 2026-12-18) ---\nHareket eden oyuncu: 7\n----------------------------------------------------------------------\nduron.fr24           : Kirkcudbright (16.12) > Wigtown (18.12)   (1 hareket)\ngracelynn            : Wigtown (13.12) > Kirkcudbright (17.12)   (1 hareket)\nmariceleste          : Kirkcudbright (16.12) > Wigtown (18.12)   (1 hareket)\npropatrick           : Kirkcudbright (16.12) > Wigtown (18.12)   (1 hareket)\nsigismondo           : Wigtown (13.12) > Kirkcudbright (15.12)   (1 hareket)\nsoulofanange         : Wigtown (13.12) > Kirkcudbright (17.12)   (1 hareket)\ntenille              : Wigtown (13.12) > Kirkcudbright (14.12)   (1 hareket)",
   "inziva_cikislari": ""
  },
- "taranmayan": [
-  "Kirkcudbright"
- ],
+ "taranmayan": [],
  "tarih": "2026-12-18",
- "toplam": 62
+ "toplam": 86
 }
