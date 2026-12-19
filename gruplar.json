@@ -1,7 +1,7 @@
 {
-  "son_guncelleme": "2026-12-18 14:52",
-  "rapor_tarihi": "2026-12-18",
-  "onceki_tarih": "2026-12-17",
+  "son_guncelleme": "2026-12-19 20:42",
+  "rapor_tarihi": "2026-12-19",
+  "onceki_tarih": "2026-12-18",
   "taranan_kasabalar": [
     "Ardencaple",
     "Kirkcudbright",
@@ -20,7 +20,7 @@
       "katilim": "Kapatıldı",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 19,
+      "gun": 20,
       "degisim": ""
     },
     {
@@ -36,7 +36,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 19,
+      "gun": 20,
       "degisim": ""
     },
     {
@@ -51,7 +51,7 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 19,
+      "gun": 20,
       "degisim": ""
     },
     {
@@ -66,7 +66,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 19,
+      "gun": 20,
       "degisim": ""
     },
     {
@@ -81,7 +81,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 18,
+      "gun": 19,
       "degisim": ""
     },
     {
@@ -96,9 +96,11 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 19,
+      "gun": 20,
       "degisim": ""
-    },
+    }
+  ],
+  "ayrilanlar": [
     {
       "id": "6345702",
       "tur": "Silahlı Grup",
@@ -109,25 +111,7 @@
         "duron.fr24",
         "propatrick"
       ],
-      "kisi": 3,
-      "katilim": "Serbest Katılım",
-      "yeni": false,
-      "ilk_gorulme": "2026-12-16",
-      "gun": 3,
-      "degisim": "🚚 Kirkcudbright → Wigtown"
-    }
-  ],
-  "ayrilanlar": [
-    {
-      "id": "6359022",
-      "tur": "Silahlı Grup",
-      "kasaba": "Kirkcudbright",
-      "lider": "soulofanange",
-      "uyeler": [
-        "soulofanange",
-        "gracelynn"
-      ],
-      "kisi": 2
+      "kisi": 3
     }
   ],
   "yeni_sayisi": 0
