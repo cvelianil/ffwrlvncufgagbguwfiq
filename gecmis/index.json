@@ -1,5 +1,5 @@
 {
- "son_guncelleme": "2026-12-23 00:09",
+ "son_guncelleme": "2026-12-23 01:39",
  "azami_gun": 180,
  "kasabalar": [
   "Ardencaple",
@@ -407,17 +407,19 @@
   },
   {
    "tarih": "2026-12-22",
-   "toplam": 60,
+   "toplam": 86,
    "sayilar": {
     "Ardencaple": 30,
+    "Kirkcudbright": 26,
     "Wigtown": 30
    },
    "resmi": {
     "Ardencaple": 51,
+    "Kirkcudbright": 38,
     "Wigtown": 50
    },
    "ordu": 1,
-   "grup": 5,
+   "grup": 7,
    "nobet": 0,
    "rapor": true
   }
