@@ -1,7 +1,272 @@
 {
-  "son_guncelleme": "2026-12-21 16:09",
-  "rapor_tarihi": "2026-12-21",
+  "son_guncelleme": "2026-12-23 01:39",
+  "rapor_tarihi": "2026-12-22",
   "karakterler": [
+    {
+      "karakter": "SERACHIN",
+      "kasaba": "Wigtown",
+      "akce": 41.98,
+      "esyalar": [
+        {
+          "isim": "Anason Çiçeği",
+          "adet": 15
+        },
+        {
+          "isim": "Beyaz Gelincik Çiçeği",
+          "adet": 2
+        },
+        {
+          "isim": "Beyaz Söğüt Kabuğu",
+          "adet": 1
+        },
+        {
+          "isim": "Biberiye Filizi",
+          "adet": 3
+        },
+        {
+          "isim": "Gümüşdüğme Çiçeği",
+          "adet": 11
+        },
+        {
+          "isim": "Hodan Çiçeği",
+          "adet": 5
+        },
+        {
+          "isim": "Kara Mürver Meyvesi",
+          "adet": 2
+        },
+        {
+          "isim": "Kekik Dalı",
+          "adet": 4
+        },
+        {
+          "isim": "Kereviz Sapı",
+          "adet": 11
+        },
+        {
+          "isim": "Lavanta Filizi",
+          "adet": 12
+        },
+        {
+          "isim": "Melekotu Filizi",
+          "adet": 5
+        },
+        {
+          "isim": "Mercanköşk Filizi",
+          "adet": 20
+        },
+        {
+          "isim": "Misket Limonu Yaprağı",
+          "adet": 14
+        },
+        {
+          "isim": "Mucizevi Kiraz Merhemi",
+          "adet": 1
+        },
+        {
+          "isim": "Nane Yaprağı",
+          "adet": 2
+        },
+        {
+          "isim": "Papatya Çiçeği",
+          "adet": 4
+        },
+        {
+          "isim": "Sebze",
+          "adet": 50
+        },
+        {
+          "isim": "Çeki Taş",
+          "adet": 1
+        },
+        {
+          "isim": "Çubuk Kil",
+          "adet": 1
+        },
+        {
+          "isim": "İbn-i Sînâ'nın İlacı (küçük)",
+          "adet": 15
+        },
+        {
+          "isim": "İbn-i Sînâ'nın İlacı (orta)",
+          "adet": 10
+        }
+      ]
+    },
+    {
+      "karakter": "BAINHALT",
+      "kasaba": "Ardencaple",
+      "akce": 326.91,
+      "esyalar": [
+        {
+          "isim": "Anason Çiçeği",
+          "adet": 19
+        },
+        {
+          "isim": "Beyaz Gelincik Çiçeği",
+          "adet": 3
+        },
+        {
+          "isim": "Biberiye Filizi",
+          "adet": 3
+        },
+        {
+          "isim": "Gümüşdüğme Çiçeği",
+          "adet": 21
+        },
+        {
+          "isim": "Hodan Çiçeği",
+          "adet": 5
+        },
+        {
+          "isim": "Kara Mürver Meyvesi",
+          "adet": 5
+        },
+        {
+          "isim": "Kekik Dalı",
+          "adet": 3
+        },
+        {
+          "isim": "Kereviz Sapı",
+          "adet": 18
+        },
+        {
+          "isim": "Lavanta Filizi",
+          "adet": 22
+        },
+        {
+          "isim": "Melekotu Filizi",
+          "adet": 4
+        },
+        {
+          "isim": "Mercanköşk Filizi",
+          "adet": 17
+        },
+        {
+          "isim": "Misket Limonu Yaprağı",
+          "adet": 17
+        },
+        {
+          "isim": "Mucizevi Kiraz Merhemi",
+          "adet": 1
+        },
+        {
+          "isim": "Nane Yaprağı",
+          "adet": 9
+        },
+        {
+          "isim": "Papatya Çiçeği",
+          "adet": 1
+        },
+        {
+          "isim": "Tomruk Odun",
+          "adet": 70
+        },
+        {
+          "isim": "Çeki Taş",
+          "adet": 1
+        },
+        {
+          "isim": "Çubuk Kil",
+          "adet": 1
+        },
+        {
+          "isim": "Çuval Mısır",
+          "adet": 434
+        },
+        {
+          "isim": "İbn-i Sînâ'nın İlacı (küçük)",
+          "adet": 13
+        },
+        {
+          "isim": "İbn-i Sînâ'nın İlacı (orta)",
+          "adet": 8
+        }
+      ]
+    },
+    {
+      "karakter": "TELCONTA_R",
+      "kasaba": "Wigtown",
+      "akce": 86.73,
+      "esyalar": [
+        {
+          "isim": "Anason Çiçeği",
+          "adet": 15
+        },
+        {
+          "isim": "Beyaz Gelincik Çiçeği",
+          "adet": 2
+        },
+        {
+          "isim": "Beyaz Söğüt Kabuğu",
+          "adet": 3
+        },
+        {
+          "isim": "Biberiye Filizi",
+          "adet": 2
+        },
+        {
+          "isim": "Gümüşdüğme Çiçeği",
+          "adet": 10
+        },
+        {
+          "isim": "Kara Mürver Meyvesi",
+          "adet": 4
+        },
+        {
+          "isim": "Kayık Küreği",
+          "adet": 1
+        },
+        {
+          "isim": "Kereviz Sapı",
+          "adet": 19
+        },
+        {
+          "isim": "Lavanta Filizi",
+          "adet": 12
+        },
+        {
+          "isim": "Mercanköşk Filizi",
+          "adet": 19
+        },
+        {
+          "isim": "Misket Limonu Yaprağı",
+          "adet": 12
+        },
+        {
+          "isim": "Mucizevi Kiraz Merhemi",
+          "adet": 1
+        },
+        {
+          "isim": "Nane Yaprağı",
+          "adet": 8
+        },
+        {
+          "isim": "Papatya Çiçeği",
+          "adet": 2
+        },
+        {
+          "isim": "Sebze",
+          "adet": 131
+        },
+        {
+          "isim": "Çeki Taş",
+          "adet": 1
+        },
+        {
+          "isim": "Çubuk Kil",
+          "adet": 1
+        },
+        {
+          "isim": "İbn-i Sînâ'nın İlacı (küçük)",
+          "adet": 14
+        },
+        {
+          "isim": "İbn-i Sînâ'nın İlacı (orta)",
+          "adet": 9
+        }
+      ]
+    },
     {
       "karakter": "AROUS",
       "kasaba": "Ardencaple",
@@ -83,86 +348,8 @@
           "isim": "İbn-i Sînâ'nın İlacı (orta)",
           "adet": 8
         }
-      ]
-    },
-    {
-      "karakter": "TELCONTA_R",
-      "kasaba": "Wigtown",
-      "akce": 80.96,
-      "esyalar": [
-        {
-          "isim": "Anason Çiçeği",
-          "adet": 15
-        },
-        {
-          "isim": "Beyaz Gelincik Çiçeği",
-          "adet": 2
-        },
-        {
-          "isim": "Beyaz Söğüt Kabuğu",
-          "adet": 3
-        },
-        {
-          "isim": "Biberiye Filizi",
-          "adet": 2
-        },
-        {
-          "isim": "Gümüşdüğme Çiçeği",
-          "adet": 10
-        },
-        {
-          "isim": "Kara Mürver Meyvesi",
-          "adet": 4
-        },
-        {
-          "isim": "Kereviz Sapı",
-          "adet": 19
-        },
-        {
-          "isim": "Lavanta Filizi",
-          "adet": 12
-        },
-        {
-          "isim": "Mercanköşk Filizi",
-          "adet": 19
-        },
-        {
-          "isim": "Misket Limonu Yaprağı",
-          "adet": 12
-        },
-        {
-          "isim": "Mucizevi Kiraz Merhemi",
-          "adet": 1
-        },
-        {
-          "isim": "Nane Yaprağı",
-          "adet": 8
-        },
-        {
-          "isim": "Papatya Çiçeği",
-          "adet": 2
-        },
-        {
-          "isim": "Sebze",
-          "adet": 131
-        },
-        {
-          "isim": "Çeki Taş",
-          "adet": 1
-        },
-        {
-          "isim": "Çubuk Kil",
-          "adet": 1
-        },
-        {
-          "isim": "İbn-i Sînâ'nın İlacı (küçük)",
-          "adet": 14
-        },
-        {
-          "isim": "İbn-i Sînâ'nın İlacı (orta)",
-          "adet": 9
-        }
-      ]
+      ],
+      "rapor_tarihi": "2026-12-21"
     },
     {
       "karakter": "NEROMANCER",
@@ -256,190 +443,6 @@
         {
           "isim": "İbn-i Sînâ'nın İlacı (orta)",
           "adet": 7
-        }
-      ],
-      "rapor_tarihi": "2026-12-20"
-    },
-    {
-      "karakter": "SERACHIN",
-      "kasaba": "Wigtown",
-      "akce": 51.18,
-      "esyalar": [
-        {
-          "isim": "Anason Çiçeği",
-          "adet": 15
-        },
-        {
-          "isim": "Beyaz Gelincik Çiçeği",
-          "adet": 2
-        },
-        {
-          "isim": "Beyaz Söğüt Kabuğu",
-          "adet": 1
-        },
-        {
-          "isim": "Biberiye Filizi",
-          "adet": 3
-        },
-        {
-          "isim": "Gümüşdüğme Çiçeği",
-          "adet": 11
-        },
-        {
-          "isim": "Hodan Çiçeği",
-          "adet": 5
-        },
-        {
-          "isim": "Kara Mürver Meyvesi",
-          "adet": 2
-        },
-        {
-          "isim": "Kekik Dalı",
-          "adet": 4
-        },
-        {
-          "isim": "Kereviz Sapı",
-          "adet": 11
-        },
-        {
-          "isim": "Lavanta Filizi",
-          "adet": 12
-        },
-        {
-          "isim": "Melekotu Filizi",
-          "adet": 5
-        },
-        {
-          "isim": "Mercanköşk Filizi",
-          "adet": 20
-        },
-        {
-          "isim": "Misket Limonu Yaprağı",
-          "adet": 14
-        },
-        {
-          "isim": "Mucizevi Kiraz Merhemi",
-          "adet": 1
-        },
-        {
-          "isim": "Nane Yaprağı",
-          "adet": 2
-        },
-        {
-          "isim": "Papatya Çiçeği",
-          "adet": 4
-        },
-        {
-          "isim": "Sebze",
-          "adet": 46
-        },
-        {
-          "isim": "Çeki Taş",
-          "adet": 1
-        },
-        {
-          "isim": "Çubuk Kil",
-          "adet": 1
-        },
-        {
-          "isim": "İbn-i Sînâ'nın İlacı (küçük)",
-          "adet": 15
-        },
-        {
-          "isim": "İbn-i Sînâ'nın İlacı (orta)",
-          "adet": 10
-        }
-      ],
-      "rapor_tarihi": "2026-12-20"
-    },
-    {
-      "karakter": "BAINHALT",
-      "kasaba": "Ardencaple",
-      "akce": 343.91,
-      "esyalar": [
-        {
-          "isim": "Anason Çiçeği",
-          "adet": 19
-        },
-        {
-          "isim": "Beyaz Gelincik Çiçeği",
-          "adet": 3
-        },
-        {
-          "isim": "Biberiye Filizi",
-          "adet": 3
-        },
-        {
-          "isim": "Gümüşdüğme Çiçeği",
-          "adet": 21
-        },
-        {
-          "isim": "Hodan Çiçeği",
-          "adet": 5
-        },
-        {
-          "isim": "Kara Mürver Meyvesi",
-          "adet": 5
-        },
-        {
-          "isim": "Kekik Dalı",
-          "adet": 3
-        },
-        {
-          "isim": "Kereviz Sapı",
-          "adet": 18
-        },
-        {
-          "isim": "Lavanta Filizi",
-          "adet": 22
-        },
-        {
-          "isim": "Melekotu Filizi",
-          "adet": 4
-        },
-        {
-          "isim": "Mercanköşk Filizi",
-          "adet": 17
-        },
-        {
-          "isim": "Misket Limonu Yaprağı",
-          "adet": 17
-        },
-        {
-          "isim": "Mucizevi Kiraz Merhemi",
-          "adet": 1
-        },
-        {
-          "isim": "Nane Yaprağı",
-          "adet": 9
-        },
-        {
-          "isim": "Papatya Çiçeği",
-          "adet": 1
-        },
-        {
-          "isim": "Tomruk Odun",
-          "adet": 66
-        },
-        {
-          "isim": "Çeki Taş",
-          "adet": 1
-        },
-        {
-          "isim": "Çubuk Kil",
-          "adet": 1
-        },
-        {
-          "isim": "Çuval Mısır",
-          "adet": 437
-        },
-        {
-          "isim": "İbn-i Sînâ'nın İlacı (küçük)",
-          "adet": 13
-        },
-        {
-          "isim": "İbn-i Sînâ'nın İlacı (orta)",
-          "adet": 8
         }
       ],
       "rapor_tarihi": "2026-12-20"
