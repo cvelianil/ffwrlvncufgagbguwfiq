@@ -1,7 +1,7 @@
 {
-  "son_guncelleme": "2026-12-23 23:25",
-  "rapor_tarihi": "2026-12-23",
-  "onceki_tarih": "2026-12-22",
+  "son_guncelleme": "2026-12-25 01:05",
+  "rapor_tarihi": "2026-12-24",
+  "onceki_tarih": "2026-12-23",
   "taranan_kasabalar": [
     "Ardencaple",
     "Kirkcudbright",
@@ -20,7 +20,7 @@
       "katilim": "Kapatıldı",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 24,
+      "gun": 25,
       "degisim": ""
     },
     {
@@ -36,7 +36,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 24,
+      "gun": 25,
       "degisim": ""
     },
     {
@@ -51,8 +51,25 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 24,
+      "gun": 25,
       "degisim": ""
+    },
+    {
+      "id": "6345702",
+      "tur": "Silahlı Grup",
+      "kasaba": "Kirkcudbright",
+      "lider": "mariceleste",
+      "uyeler": [
+        "mariceleste",
+        "duron.fr24",
+        "propatrick"
+      ],
+      "kisi": 3,
+      "katilim": "Serbest Katılım",
+      "yeni": false,
+      "ilk_gorulme": "2026-12-16",
+      "gun": 5,
+      "degisim": "🚚 Wigtown → Kirkcudbright"
     },
     {
       "id": "6004075",
@@ -66,7 +83,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 24,
+      "gun": 25,
       "degisim": ""
     },
     {
@@ -81,7 +98,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 23,
+      "gun": 24,
       "degisim": ""
     },
     {
@@ -96,24 +113,7 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 24,
-      "degisim": ""
-    },
-    {
-      "id": "6345702",
-      "tur": "Silahlı Grup",
-      "kasaba": "Wigtown",
-      "lider": "mariceleste",
-      "uyeler": [
-        "mariceleste",
-        "duron.fr24",
-        "propatrick"
-      ],
-      "kisi": 3,
-      "katilim": "Serbest Katılım",
-      "yeni": true,
-      "ilk_gorulme": "2026-12-16",
-      "gun": 4,
+      "gun": 25,
       "degisim": ""
     },
     {
@@ -129,10 +129,10 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-22",
-      "gun": 2,
-      "degisim": "🚚 Kirkcudbright → Wigtown"
+      "gun": 3,
+      "degisim": ""
     }
   ],
   "ayrilanlar": [],
-  "yeni_sayisi": 1
+  "yeni_sayisi": 0
 }
