@@ -1,7 +1,7 @@
 {
-  "son_guncelleme": "2026-12-25 01:05",
-  "rapor_tarihi": "2026-12-24",
-  "onceki_tarih": "2026-12-23",
+  "son_guncelleme": "2026-12-25 23:38",
+  "rapor_tarihi": "2026-12-25",
+  "onceki_tarih": "2026-12-24",
   "taranan_kasabalar": [
     "Ardencaple",
     "Kirkcudbright",
@@ -20,7 +20,7 @@
       "katilim": "Kapatıldı",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 25,
+      "gun": 26,
       "degisim": ""
     },
     {
@@ -36,7 +36,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 25,
+      "gun": 26,
       "degisim": ""
     },
     {
@@ -51,7 +51,7 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 25,
+      "gun": 26,
       "degisim": ""
     },
     {
@@ -68,8 +68,8 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-16",
-      "gun": 5,
-      "degisim": "🚚 Wigtown → Kirkcudbright"
+      "gun": 6,
+      "degisim": ""
     },
     {
       "id": "6004075",
@@ -83,7 +83,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 25,
+      "gun": 26,
       "degisim": ""
     },
     {
@@ -98,7 +98,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 24,
+      "gun": 25,
       "degisim": ""
     },
     {
@@ -113,7 +113,7 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 25,
+      "gun": 26,
       "degisim": ""
     },
     {
@@ -129,7 +129,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-22",
-      "gun": 3,
+      "gun": 4,
       "degisim": ""
     }
   ],
