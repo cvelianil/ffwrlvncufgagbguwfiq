@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-25 01:05",
+  "son_guncelleme": "2026-12-25 23:38",
   "sistem": {
     "maden_kasabalari": [
       "Glasgow",
@@ -670,8 +670,7 @@
     {
       "ad": "Kealor",
       "ayar": {
-        "takip": "Hızlı Cami",
-        "oy_hazirla": true
+        "takip": "Hızlı Cami"
       }
     },
     {
