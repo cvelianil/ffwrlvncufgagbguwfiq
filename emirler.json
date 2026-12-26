@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-25 23:38",
+  "son_guncelleme": "2026-12-26 21:52",
   "azami_gun": 14,
   "azami_deneme": 7,
   "bekleyen": [],
@@ -17,8 +17,8 @@
       "serbest": false,
       "yazan": "VCkn1907",
       "eklenme": "2026-12-05 14:08",
-      "gecen_gun": 20,
-      "kalan_gun": -6,
+      "gecen_gun": 21,
+      "kalan_gun": -7,
       "deneme": 0,
       "azami_deneme": 7,
       "sonuc": "✅ SEÇİM BİTTİ · 4 hesap oy verdi",
@@ -27,16 +27,6 @@
       "satilanlar": ""
     }
   ],
-  "ayarlar": [
-    {
-      "hesap": "kealor",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    }
-  ],
-  "ayar_guncelleme": "2026-12-25"
+  "ayarlar": [],
+  "ayar_guncelleme": "2026-12-26"
 }
