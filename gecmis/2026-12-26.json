@@ -1,0 +1,349 @@
+{
+ "grup_taranan": [
+  "Ardencaple",
+  "Wigtown"
+ ],
+ "gruplar": [
+  {
+   "id": "lider:elshar490",
+   "kasaba": "Ardencaple",
+   "katilim": "Kapatıldı",
+   "lider": "elshar490",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "4535144",
+   "kasaba": "Ardencaple",
+   "katilim": "Serbest Katılım",
+   "lider": "ken55",
+   "tur": "Silahlı Grup",
+   "uyeler": [
+    "elaine.m"
+   ]
+  },
+  {
+   "id": "6004075",
+   "kasaba": "Wigtown",
+   "katilim": "Serbest Katılım",
+   "lider": "al_lan",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6282595",
+   "kasaba": "Wigtown",
+   "katilim": "Serbest Katılım",
+   "lider": "cameliae",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6323950",
+   "kasaba": "Wigtown",
+   "katilim": "Yetki Dahilinde",
+   "lider": "kargath",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6362682",
+   "kasaba": "Wigtown",
+   "katilim": "Serbest Katılım",
+   "lider": "soulofanange",
+   "tur": "Silahlı Grup",
+   "uyeler": [
+    "gracelynn"
+   ]
+  }
+ ],
+ "kasabalar": {
+  "Ardencaple": {
+   "gelen": [
+    [
+     "partal",
+     null
+    ],
+    [
+     "sanctus.",
+     null
+    ]
+   ],
+   "giden": [
+    [
+     "rhyse",
+     "?"
+    ],
+    [
+     "seldomseen",
+     "?"
+    ]
+   ],
+   "resmi_nufus": 52,
+   "sakinler": [
+    [
+     "arous",
+     51
+    ],
+    [
+     "atreides",
+     82
+    ],
+    [
+     "aurora_beauclerc",
+     255
+    ],
+    [
+     "bainhalt",
+     18
+    ],
+    [
+     "bankys",
+     0
+    ],
+    [
+     "braveman",
+     3
+    ],
+    [
+     "corlea",
+     255
+    ],
+    [
+     "deagle",
+     173
+    ],
+    [
+     "elaine.m",
+     255
+    ],
+    [
+     "elshar490",
+     255
+    ],
+    [
+     "eutherphe",
+     255
+    ],
+    [
+     "gaell",
+     35
+    ],
+    [
+     "gildamccoy",
+     255
+    ],
+    [
+     "grumpi",
+     255
+    ],
+    [
+     "icyol",
+     255
+    ],
+    [
+     "j34nny",
+     255
+    ],
+    [
+     "jack.aubrey",
+     255
+    ],
+    [
+     "jewely",
+     8
+    ],
+    [
+     "ken55",
+     255
+    ],
+    [
+     "larkcsever",
+     255
+    ],
+    [
+     "lukoki",
+     255
+    ],
+    [
+     "neromancer",
+     41
+    ],
+    [
+     "partal",
+     255
+    ],
+    [
+     "sanctus.",
+     80
+    ],
+    [
+     "scottio",
+     1
+    ],
+    [
+     "tedy_macalpine",
+     255
+    ],
+    [
+     "tim_brown",
+     3
+    ],
+    [
+     "trifail",
+     255
+    ],
+    [
+     "vickyd",
+     255
+    ],
+    [
+     "webber",
+     255
+    ]
+   ],
+   "sayi": 30
+  },
+  "Wigtown": {
+   "gelen": [],
+   "giden": [],
+   "resmi_nufus": 50,
+   "sakinler": [
+    [
+     "agaton",
+     255
+    ],
+    [
+     "allyn_tsuru",
+     255
+    ],
+    [
+     "ana_isabel",
+     255
+    ],
+    [
+     "antonio_condulmer",
+     255
+    ],
+    [
+     "calumdouglas",
+     255
+    ],
+    [
+     "cameliae",
+     255
+    ],
+    [
+     "charles.v",
+     255
+    ],
+    [
+     "deus_wult",
+     35
+    ],
+    [
+     "emerald23",
+     255
+    ],
+    [
+     "gracelynn",
+     255
+    ],
+    [
+     "istila",
+     34
+    ],
+    [
+     "jamiefraser",
+     94
+    ],
+    [
+     "jerryconnery",
+     255
+    ],
+    [
+     "john1988vic",
+     255
+    ],
+    [
+     "ju",
+     0
+    ],
+    [
+     "kyrian.dunbar",
+     255
+    ],
+    [
+     "lewist",
+     160
+    ],
+    [
+     "lorelei",
+     255
+    ],
+    [
+     "morgainne",
+     116
+    ],
+    [
+     "opus5.5",
+     31
+    ],
+    [
+     "pille",
+     3
+    ],
+    [
+     "promethea",
+     255
+    ],
+    [
+     "rhys.blackwood",
+     5
+    ],
+    [
+     "serachin",
+     70
+    ],
+    [
+     "sirdoodle",
+     255
+    ],
+    [
+     "soulofanange",
+     255
+    ],
+    [
+     "telconta_r",
+     69
+    ],
+    [
+     "varcolac",
+     255
+    ]
+   ],
+   "sayi": 28
+  }
+ },
+ "nobet": [],
+ "onceki_taranmayan": [],
+ "onceki_tarih": "2026-12-25",
+ "ordular": [
+  {
+   "ad": "Wigtown",
+   "durum": "Şehir İçinde",
+   "kasaba": "Wigtown",
+   "komutan": "Kazasker: Catani"
+  }
+ ],
+ "raporlar": {
+  "hareket_edenler": "--- HAREKET EDENLER LİSTESİ (2026-12-26) ---\nKapsanan Kasabalar: Ardencaple, Glasgow, Wigtown, Girvan, Whithorn, Kirkcudbright, Stirling\n--------------------------------------------------\n🔴 rhyse: Ardencaple -> Şehir Dışı\n🔴 seldomseen: Ardencaple -> Şehir Dışı\n🟢 partal: ÜLKE DIŞI -> Ardencaple\n🟢 sanctus.: ÜLKE DIŞI -> Ardencaple\n--------------------------------------------------\nOrdu Durumları\n🏴 Wigtown ; \"Wigtown\" ordusunu Kazasker: Catani komuta ediyor. Ordu şehirde\n--------------------------------------------------\nGrup Durumları (kim kiminle birlikte hareket etti)\nGruplarda bugün bir değişiklik yok.\n--------------------------------------------------\nYeni Hesaplar (son 60 günde doğmuş; doğduğu günkü güven puanı <= 1)\n    tim_brown            : doğduğu yer Ardencaple                         | 01.12 (25 gün önce) | doğumda 0 PR, bugün 3 PR\n    ju                   : doğduğu yer Wigtown                            | 14.12 (12 gün önce) | doğumda 0 PR, bugün 0 PR\n    bankys               : doğduğu yer Ardencaple                         | 15.12 (11 gün önce) | doğumda 0 PR, bugün 0 PR\n    scottio              : doğduğu yer Ardencaple                         | 15.12 (11 gün önce) | doğumda 1 PR, bugün 1 PR\n\n  ⚠️ Şüpheli gruplar:\n  • [Zayıf] 2 hesap AYNI GÜN (2026-12-15) ve aynı kasabada (Ardencaple) doğdu: bankys, scottio. ⚠️ Doğulacak kasaba oyun tarafından RASTGELE atanır — aynı yere düşmüş olmaları tesadüf olabilir, tek başına kanıt sayılmaz. Buluşurlarsa şüphe ağırlaşır.\n\nBugünkü grup listesi:\n  • Ardencaple | Silahlı Grup (lider: elshar490) | 1 kişi: elshar490  [ilk görülme 30.11, o gün 1 kişi]\n  • Ardencaple | Silahlı Grup (lider: ken55) | 2 kişi: ken55, elaine.m  [ilk görülme 30.11, o gün 2 kişi]\n  • Wigtown | Silahlı Grup (lider: al_lan) | 1 kişi: al_lan  [ilk görülme 30.11, o gün 1 kişi]\n  • Wigtown | Silahlı Grup (lider: cameliae) | 1 kişi: cameliae  [ilk görülme 30.11, o gün 1 kişi]\n  • Wigtown | Silahlı Grup (lider: kargath) | 1 kişi: kargath  [ilk görülme 30.11, o gün 1 kişi]\n  • Wigtown | Silahlı Grup (lider: soulofanange) | 2 kişi: soulofanange, gracelynn  [ilk görülme 22.12, o gün 2 kişi]",
+  "hareket_gecmisi": "--- 6 GÜNLÜK HAREKET GEÇMİŞİ (2026-12-21 → 2026-12-26) ---\nHareket eden oyuncu: 6\n----------------------------------------------------------------------\nduron.fr24           : Wigtown (23.12) > Kirkcudbright (24.12)   (1 hareket)\ngracelynn            : Kirkcudbright (22.12) > Wigtown (23.12)   (1 hareket)\nmariceleste          : Wigtown (23.12) > Kirkcudbright (24.12)   (1 hareket)\npropatrick           : Wigtown (23.12) > Kirkcudbright (24.12)   (1 hareket)\nsoulofanange         : Kirkcudbright (22.12) > Wigtown (23.12)   (1 hareket)\nvictor02             : Kirkcudbright (23.12) > Wigtown (24.12)   (1 hareket)",
+  "inziva_cikislari": ""
+ },
+ "taranmayan": [
+  "Kirkcudbright"
+ ],
+ "tarih": "2026-12-26",
+ "toplam": 58
+}
