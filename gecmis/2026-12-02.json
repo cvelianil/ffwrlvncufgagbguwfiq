@@ -61,13 +61,13 @@
    "gelen": [
     [
      "partal",
-     null
+     "?"
     ]
    ],
    "giden": [
     [
      "jack.aubrey",
-     null
+     "?"
     ]
    ],
    "resmi_nufus": 49,
@@ -195,7 +195,7 @@
    "gelen": [
     [
      "fra_giocondo",
-     null
+     "?"
     ]
    ],
    "giden": [],
@@ -308,13 +308,13 @@
    "gelen": [
     [
      "klosawer",
-     null
+     "?"
     ]
    ],
    "giden": [
     [
      "victorbgs",
-     null
+     "?"
     ]
    ],
    "resmi_nufus": 54,
@@ -456,7 +456,12 @@
   }
  },
  "nobet": [],
- "onceki_taranmayan": [],
+ "onceki_taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "onceki_tarih": "2026-12-01",
  "ordular": [
   {
@@ -471,7 +476,12 @@
   "hareket_gecmisi": "--- 3 GÜNLÜK HAREKET GEÇMİŞİ (2026-11-30 → 2026-12-02) ---\nHareket eden oyuncu: 0\n----------------------------------------------------------------------",
   "inziva_cikislari": ""
  },
- "taranmayan": [],
+ "taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "tarih": "2026-12-02",
  "toplam": 87
 }
