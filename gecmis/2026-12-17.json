@@ -83,11 +83,11 @@
    "giden": [
     [
      "sanctus.",
-     null
+     "?"
     ],
     [
      "scipio_aemilianus",
-     null
+     "?"
     ]
    ],
    "resmi_nufus": 50,
@@ -475,7 +475,12 @@
   }
  },
  "nobet": [],
- "onceki_taranmayan": [],
+ "onceki_taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "onceki_tarih": "2026-12-16",
  "ordular": [
   {
@@ -490,7 +495,12 @@
   "hareket_gecmisi": "--- 6 GÜNLÜK HAREKET GEÇMİŞİ (2026-12-12 → 2026-12-17) ---\nHareket eden oyuncu: 4\n----------------------------------------------------------------------\ngracelynn            : Wigtown (12.12) > Kirkcudbright (17.12)   (1 hareket)\nsigismondo           : Wigtown (12.12) > Kirkcudbright (15.12)   (1 hareket)\nsoulofanange         : Wigtown (12.12) > Kirkcudbright (17.12)   (1 hareket)\ntenille              : Wigtown (12.12) > Kirkcudbright (14.12)   (1 hareket)",
   "inziva_cikislari": ""
  },
- "taranmayan": [],
+ "taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "tarih": "2026-12-17",
  "toplam": 86
 }
