@@ -1,7 +1,280 @@
 {
-  "son_guncelleme": "2026-12-28 02:43",
-  "gun": "",
-  "gozculer": [],
+  "son_guncelleme": "2026-12-29 00:06",
+  "gun": "2026-12-28",
+  "gozculer": [
+    {
+      "hesap": "Fioreth",
+      "saat": "23:38",
+      "yer_no": 836,
+      "yer": "Girvan",
+      "yer_adi": "Girvan",
+      "kanonik": "Girvan",
+      "ara_nokta": false,
+      "etiket": "📍 Girvan",
+      "olu_giris": false,
+      "gorus_bugun": 0,
+      "gorus_dun": 0,
+      "gruplar_okundu": true,
+      "gruplar": [
+        {
+          "id": "3966968",
+          "tur": "Silahlı Grup",
+          "lider": "Allan.saltwater",
+          "lider_login": "allan.saltwater",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6220626",
+          "tur": "Silahlı Grup",
+          "lider": "Davlin",
+          "lider_login": "davlin",
+          "uyeler": [],
+          "katilim": "Yetki Dahilinde"
+        },
+        {
+          "id": "6258867",
+          "tur": "Silahlı Grup",
+          "lider": "Gianfredo",
+          "lider_login": "gianfredo",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6274973",
+          "tur": "Silahlı Grup",
+          "lider": "Gallorini",
+          "lider_login": "gallorini",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6287617",
+          "tur": "Silahlı Grup",
+          "lider": "Flaminia",
+          "lider_login": "flaminia",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6303233",
+          "tur": "Silahlı Grup",
+          "lider": "Couston",
+          "lider_login": "couston",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6305741",
+          "tur": "Silahlı Grup",
+          "lider": "Rhosyn",
+          "lider_login": "rhosyn",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6324697",
+          "tur": "Silahlı Grup",
+          "lider": "Rosalina_",
+          "lider_login": "rosalina_",
+          "uyeler": [
+            {
+              "login": "mandarina",
+              "ad": "Mandarina"
+            }
+          ],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6329509",
+          "tur": "Silahlı Grup",
+          "lider": "Riomax",
+          "lider_login": "riomax",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6335084",
+          "tur": "Silahlı Grup",
+          "lider": "Follador",
+          "lider_login": "follador",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        }
+      ],
+      "ordular": [
+        {
+          "ad": "Highlands Blacksquirrells",
+          "komutan": "Berengario",
+          "komutan_login": "berengario",
+          "durum": "Şehir İçinde",
+          "ham_durum": "Ordu şehirde"
+        }
+      ]
+    },
+    {
+      "hesap": "Flantastic",
+      "saat": "23:29",
+      "yer_no": 760,
+      "yer": "Wigtown",
+      "yer_adi": "Wigtown",
+      "kanonik": "Wigtown",
+      "ara_nokta": false,
+      "etiket": "📍 Wigtown",
+      "olu_giris": false,
+      "gorus_bugun": 0,
+      "gorus_dun": 0,
+      "gruplar_okundu": true,
+      "gruplar": [
+        {
+          "id": "6004075",
+          "tur": "Silahlı Grup",
+          "lider": "Al_lan",
+          "lider_login": "al_lan",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6282595",
+          "tur": "Silahlı Grup",
+          "lider": "Cameliae",
+          "lider_login": "cameliae",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6323950",
+          "tur": "Silahlı Grup",
+          "lider": "Kargath",
+          "lider_login": "kargath",
+          "uyeler": [],
+          "katilim": "Yetki Dahilinde"
+        },
+        {
+          "id": "6362682",
+          "tur": "Silahlı Grup",
+          "lider": "Soulofanange",
+          "lider_login": "soulofanange",
+          "uyeler": [
+            {
+              "login": "gracelynn",
+              "ad": "Gracelynn"
+            }
+          ],
+          "katilim": "Serbest Katılım"
+        }
+      ],
+      "ordular": [
+        {
+          "ad": "Wigtown",
+          "komutan": "Catani",
+          "komutan_login": "catani",
+          "durum": "Şehir İçinde",
+          "ham_durum": "Ordu şehirde"
+        }
+      ]
+    },
+    {
+      "hesap": "Rendavar",
+      "saat": "23:24",
+      "yer_no": 758,
+      "yer": "Kirkcudbright",
+      "yer_adi": "Kirkcudbright",
+      "kanonik": "Kirkcudbright",
+      "ara_nokta": false,
+      "etiket": "📍 Kirkcudbright",
+      "olu_giris": false,
+      "gorus_bugun": 0,
+      "gorus_dun": 0,
+      "gruplar_okundu": true,
+      "gruplar": [
+        {
+          "id": "6324004",
+          "tur": "Silahlı Grup",
+          "lider": "Bradley_richards",
+          "lider_login": "bradley_richards",
+          "uyeler": [],
+          "katilim": "Yetki Dahilinde"
+        }
+      ],
+      "ordular": []
+    },
+    {
+      "hesap": "Zehneya",
+      "saat": "23:36",
+      "yer_no": 1045,
+      "yer": "Glasgow",
+      "yer_adi": "Glasgow",
+      "kanonik": "Glasgow",
+      "ara_nokta": false,
+      "etiket": "📍 Glasgow",
+      "olu_giris": false,
+      "gorus_bugun": 0,
+      "gorus_dun": 0,
+      "gruplar_okundu": true,
+      "gruplar": [
+        {
+          "id": "6048704",
+          "tur": "Silahlı Grup",
+          "lider": "Izaskun",
+          "lider_login": "izaskun",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6348653",
+          "tur": "Silahlı Grup",
+          "lider": "Gumus",
+          "lider_login": "gumus",
+          "uyeler": [
+            {
+              "login": "lannnister",
+              "ad": "Lannnister"
+            }
+          ],
+          "katilim": "Serbest Katılım"
+        }
+      ],
+      "ordular": [
+        {
+          "ad": "The Excelsior",
+          "komutan": "Emmalogan",
+          "komutan_login": "emmalogan",
+          "durum": "Şehir Dışında",
+          "ham_durum": "Ordu, Şehir kapılarına dayandı."
+        }
+      ]
+    }
+  ],
   "gorulenler": [],
-  "olcum": []
+  "olcum": [
+    {
+      "gun": "2026-12-28",
+      "hesap": "Fioreth",
+      "olu_giris": false,
+      "gorus_bugun": 0,
+      "yer": "📍 Girvan"
+    },
+    {
+      "gun": "2026-12-28",
+      "hesap": "Flantastic",
+      "olu_giris": false,
+      "gorus_bugun": 0,
+      "yer": "📍 Wigtown"
+    },
+    {
+      "gun": "2026-12-28",
+      "hesap": "Rendavar",
+      "olu_giris": false,
+      "gorus_bugun": 0,
+      "yer": "📍 Kirkcudbright"
+    },
+    {
+      "gun": "2026-12-28",
+      "hesap": "Zehneya",
+      "olu_giris": false,
+      "gorus_bugun": 0,
+      "yer": "📍 Glasgow"
+    }
+  ]
 }
