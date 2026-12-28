@@ -1,31 +1,70 @@
 {
-  "son_guncelleme": "2026-12-28 02:43",
-  "rapor_tarihi": "2026-12-27",
-  "onceki_tarih": "2026-12-26",
+  "son_guncelleme": "2026-12-29 00:06",
+  "rapor_tarihi": "2026-12-28",
+  "onceki_tarih": "2026-12-27",
   "ordular": [
+    {
+      "ad": "Highlands Blacksquirrells",
+      "kasaba": "Girvan",
+      "komutan": "Kazasker: Berengario",
+      "durum": "Şehir İçinde",
+      "ham_durum": "Ordu şehirde",
+      "alim_modu": false,
+      "danisman": false,
+      "danisman_puan": null,
+      "danisman_maas": "",
+      "komutan_login": "berengario",
+      "degisim": "yeni",
+      "onceki_kasaba": "",
+      "onceki_durum": ""
+    },
+    {
+      "ad": "The Excelsior",
+      "kasaba": "Glasgow",
+      "komutan": "Kazasker: Emmalogan",
+      "durum": "Şehir Dışında",
+      "ham_durum": "Ordu, Şehir kapılarına dayandı.",
+      "alim_modu": false,
+      "danisman": false,
+      "danisman_puan": null,
+      "danisman_maas": "",
+      "komutan_login": "emmalogan",
+      "degisim": "yeni",
+      "onceki_kasaba": "",
+      "onceki_durum": ""
+    },
+    {
+      "ad": "Glasgow",
+      "kasaba": "Stirling",
+      "komutan": "Kazasker: Mavisari",
+      "durum": "Şehir Dışında",
+      "ham_durum": "Ordu, Şehir kapılarına dayandı.",
+      "alim_modu": false,
+      "danisman": false,
+      "danisman_puan": null,
+      "danisman_maas": "",
+      "komutan_login": "mavisari",
+      "degisim": "yeni",
+      "onceki_kasaba": "",
+      "onceki_durum": ""
+    },
     {
       "ad": "Wigtown",
       "kasaba": "Wigtown",
       "komutan": "Kazasker: Catani",
       "durum": "Şehir İçinde",
       "ham_durum": "Ordu şehirde",
-      "alim_modu": null,
-      "danisman": null,
+      "alim_modu": false,
+      "danisman": false,
       "danisman_puan": null,
       "danisman_maas": "",
-      "komutan_login": "",
+      "komutan_login": "catani",
       "degisim": "ayni",
       "onceki_kasaba": "Wigtown",
-      "onceki_durum": "Şehir İçinde",
-      "anlik_saat": "01:52",
-      "sabah_kasaba": "Wigtown",
-      "sabah_durum": "Şehir İçinde"
+      "onceki_durum": "Şehir İçinde"
     }
   ],
   "ayrilanlar": [],
   "gemiler": [],
-  "not": "alim_modu/danisman 17.09.2026'dan itibaren toplanıyor; daha eski günlerde null (bilinmiyor) görünür.",
-  "nobet_saatleri": {
-    "Wigtown": "01:52"
-  }
+  "not": "alim_modu/danisman 17.09.2026'dan itibaren toplanıyor; daha eski günlerde null (bilinmiyor) görünür."
 }
