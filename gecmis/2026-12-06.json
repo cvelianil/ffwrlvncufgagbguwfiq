@@ -61,17 +61,17 @@
    "gelen": [
     [
      "nayra",
-     null
+     "?"
     ],
     [
      "sigismondo",
-     null
+     "?"
     ]
    ],
    "giden": [
     [
      "nessa_liah",
-     null
+     "?"
     ]
    ],
    "resmi_nufus": 49,
@@ -304,7 +304,7 @@
    "giden": [
     [
      "fantina_polo",
-     null
+     "?"
     ]
    ],
    "resmi_nufus": 51,
@@ -478,7 +478,12 @@
    "saat_tam": "2026-12-06T16:41:04"
   }
  ],
- "onceki_taranmayan": [],
+ "onceki_taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "onceki_tarih": "2026-12-05",
  "ordular": [
   {
@@ -493,7 +498,12 @@
   "hareket_gecmisi": "--- 6 GÜNLÜK HAREKET GEÇMİŞİ (2026-12-01 → 2026-12-06) ---\nHareket eden oyuncu: 2\n----------------------------------------------------------------------\nfra_giocondo         : Kirkcudbright (02.12) > Wigtown (03.12)   (1 hareket)\nklosawer             : Wigtown (02.12) > Kirkcudbright (03.12)   (1 hareket)",
   "inziva_cikislari": ""
  },
- "taranmayan": [],
+ "taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "tarih": "2026-12-06",
  "toplam": 84
 }
