@@ -273,7 +273,7 @@
    "gelen": [
     [
      "pille",
-     null
+     "?"
     ]
    ],
    "giden": [],
@@ -404,7 +404,12 @@
   }
  },
  "nobet": [],
- "onceki_taranmayan": [],
+ "onceki_taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "onceki_tarih": "2026-12-12",
  "ordular": [
   {
@@ -419,7 +424,12 @@
   "hareket_gecmisi": "--- 6 GÜNLÜK HAREKET GEÇMİŞİ (2026-12-08 → 2026-12-13) ---\nHareket eden oyuncu: 1\n----------------------------------------------------------------------\njamiefraser          : Kirkcudbright (08.12) > Wigtown (09.12)   (1 hareket)",
   "inziva_cikislari": ""
  },
- "taranmayan": [],
+ "taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "tarih": "2026-12-13",
  "toplam": 79
 }
