@@ -62,7 +62,7 @@
    "giden": [
     [
      "partal",
-     null
+     "?"
     ]
    ],
    "resmi_nufus": 48,
@@ -308,7 +308,7 @@
     ],
     [
      "lorelei",
-     null
+     "?"
     ]
    ],
    "giden": [
@@ -318,7 +318,7 @@
     ],
     [
      "loren.zo.",
-     null
+     "?"
     ]
    ],
    "resmi_nufus": 54,
@@ -500,7 +500,12 @@
    "saat_tam": "2026-12-04T03:27:35"
   }
  ],
- "onceki_taranmayan": [],
+ "onceki_taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "onceki_tarih": "2026-12-02",
  "ordular": [
   {
@@ -515,7 +520,12 @@
   "hareket_gecmisi": "--- 4 GÜNLÜK HAREKET GEÇMİŞİ (2026-11-30 → 2026-12-03) ---\nHareket eden oyuncu: 2\n----------------------------------------------------------------------\nfra_giocondo         : Kirkcudbright (02.12) > Wigtown (03.12)   (1 hareket)\nklosawer             : Wigtown (02.12) > Kirkcudbright (03.12)   (1 hareket)",
   "inziva_cikislari": ""
  },
- "taranmayan": [],
+ "taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "tarih": "2026-12-03",
  "toplam": 86
 }
