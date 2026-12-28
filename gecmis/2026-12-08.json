@@ -62,15 +62,15 @@
    "giden": [
     [
      "aurora_beauclerc",
-     null
+     "?"
     ],
     [
      "grumpi",
-     null
+     "?"
     ],
     [
      "seldomseen",
-     null
+     "?"
     ]
    ],
    "resmi_nufus": 48,
@@ -287,15 +287,15 @@
    "giden": [
     [
      "devon.",
-     null
+     "?"
     ],
     [
      "fra_giocondo",
-     null
+     "?"
     ],
     [
      "parlan",
-     null
+     "?"
     ]
    ],
    "resmi_nufus": 51,
@@ -421,7 +421,12 @@
   }
  },
  "nobet": [],
- "onceki_taranmayan": [],
+ "onceki_taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "onceki_tarih": "2026-12-07",
  "ordular": [
   {
@@ -436,7 +441,12 @@
   "hareket_gecmisi": "--- 6 GÜNLÜK HAREKET GEÇMİŞİ (2026-12-03 → 2026-12-08) ---\nHareket eden oyuncu: 0\n----------------------------------------------------------------------",
   "inziva_cikislari": ""
  },
- "taranmayan": [],
+ "taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "tarih": "2026-12-08",
  "toplam": 78
 }
