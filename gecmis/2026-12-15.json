@@ -61,15 +61,15 @@
    "gelen": [
     [
      "bankys",
-     null
+     "?"
     ],
     [
      "jewely",
-     null
+     "?"
     ],
     [
      "scottio",
-     null
+     "?"
     ]
    ],
    "giden": [],
@@ -311,11 +311,11 @@
    "gelen": [
     [
      "cameliae",
-     null
+     "?"
     ],
     [
      "parlan",
-     null
+     "?"
     ]
    ],
    "giden": [
@@ -325,7 +325,7 @@
     ],
     [
      "sywardus",
-     null
+     "?"
     ]
    ],
    "resmi_nufus": 51,
@@ -455,7 +455,12 @@
   }
  },
  "nobet": [],
- "onceki_taranmayan": [],
+ "onceki_taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "onceki_tarih": "2026-12-14",
  "ordular": [
   {
@@ -470,7 +475,12 @@
   "hareket_gecmisi": "--- 6 GÜNLÜK HAREKET GEÇMİŞİ (2026-12-10 → 2026-12-15) ---\nHareket eden oyuncu: 2\n----------------------------------------------------------------------\nsigismondo           : Wigtown (12.12) > Kirkcudbright (15.12)   (1 hareket)\ntenille              : Wigtown (10.12) > Kirkcudbright (14.12)   (1 hareket)",
   "inziva_cikislari": ""
  },
- "taranmayan": [],
+ "taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "tarih": "2026-12-15",
  "toplam": 84
 }
