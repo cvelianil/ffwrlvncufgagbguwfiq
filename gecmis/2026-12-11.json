@@ -274,7 +274,7 @@
    "giden": [
     [
      "typhoonn",
-     null
+     "?"
     ]
    ],
    "resmi_nufus": 49,
@@ -400,7 +400,12 @@
   }
  },
  "nobet": [],
- "onceki_taranmayan": [],
+ "onceki_taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "onceki_tarih": "2026-12-10",
  "ordular": [
   {
@@ -415,7 +420,12 @@
   "hareket_gecmisi": "--- 6 GÜNLÜK HAREKET GEÇMİŞİ (2026-12-06 → 2026-12-11) ---\nHareket eden oyuncu: 1\n----------------------------------------------------------------------\njamiefraser          : Kirkcudbright (06.12) > Wigtown (09.12)   (1 hareket)",
   "inziva_cikislari": ""
  },
- "taranmayan": [],
+ "taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "tarih": "2026-12-11",
  "toplam": 78
 }
