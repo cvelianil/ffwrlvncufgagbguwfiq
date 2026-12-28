@@ -72,17 +72,17 @@
    "gelen": [
     [
      "gildamccoy",
-     null
+     "?"
     ],
     [
      "jack.aubrey",
-     null
+     "?"
     ]
    ],
    "giden": [
     [
      "seldomseen",
-     null
+     "?"
     ]
    ],
    "resmi_nufus": 50,
@@ -219,7 +219,7 @@
     ],
     [
      "gracelynn",
-     null
+     "?"
     ],
     [
      "mariceleste",
@@ -231,7 +231,7 @@
     ],
     [
      "soulofanange",
-     null
+     "?"
     ]
    ],
    "resmi_nufus": 37,
@@ -339,7 +339,7 @@
    "gelen": [
     [
      "devon.",
-     null
+     "?"
     ],
     [
      "duron.fr24",
@@ -540,7 +540,12 @@
    "saat_tam": "2026-12-18T14:35:21"
   }
  ],
- "onceki_taranmayan": [],
+ "onceki_taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "onceki_tarih": "2026-12-17",
  "ordular": [
   {
@@ -555,7 +560,12 @@
   "hareket_gecmisi": "--- 6 GÜNLÜK HAREKET GEÇMİŞİ (2026-12-13 → 2026-12-18) ---\nHareket eden oyuncu: 7\n----------------------------------------------------------------------\nduron.fr24           : Kirkcudbright (16.12) > Wigtown (18.12)   (1 hareket)\ngracelynn            : Wigtown (13.12) > Kirkcudbright (17.12)   (1 hareket)\nmariceleste          : Kirkcudbright (16.12) > Wigtown (18.12)   (1 hareket)\npropatrick           : Kirkcudbright (16.12) > Wigtown (18.12)   (1 hareket)\nsigismondo           : Wigtown (13.12) > Kirkcudbright (15.12)   (1 hareket)\nsoulofanange         : Wigtown (13.12) > Kirkcudbright (17.12)   (1 hareket)\ntenille              : Wigtown (13.12) > Kirkcudbright (14.12)   (1 hareket)",
   "inziva_cikislari": ""
  },
- "taranmayan": [],
+ "taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "tarih": "2026-12-18",
  "toplam": 86
 }
