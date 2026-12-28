@@ -61,23 +61,23 @@
    "gelen": [
     [
      "arous",
-     null
+     "?"
     ],
     [
      "bainhalt",
-     null
+     "?"
     ],
     [
      "braveman",
-     null
+     "?"
     ],
     [
      "neromancer",
-     null
+     "?"
     ],
     [
      "tim_brown",
-     null
+     "?"
     ]
    ],
    "giden": [],
@@ -206,7 +206,7 @@
    "gelen": [
     [
      "seamus.dunbar",
-     null
+     "?"
     ]
    ],
    "giden": [],
@@ -315,13 +315,13 @@
    "gelen": [
     [
      "telconta_r",
-     null
+     "?"
     ]
    ],
    "giden": [
     [
      "sigismondo",
-     null
+     "?"
     ]
    ],
    "resmi_nufus": 55,
@@ -503,7 +503,12 @@
    "saat_tam": "2026-12-01T16:12:39"
   }
  ],
- "onceki_taranmayan": [],
+ "onceki_taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "onceki_tarih": "2026-11-30",
  "ordular": [
   {
@@ -518,7 +523,12 @@
   "hareket_gecmisi": "--- 2 GÜNLÜK HAREKET GEÇMİŞİ (2026-11-30 → 2026-12-01) ---\nHareket eden oyuncu: 0\n----------------------------------------------------------------------",
   "inziva_cikislari": ""
  },
- "taranmayan": [],
+ "taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "tarih": "2026-12-01",
  "toplam": 86
 }
