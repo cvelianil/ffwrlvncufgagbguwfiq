@@ -274,17 +274,17 @@
    "gelen": [
     [
      "fantina_polo",
-     null
+     "?"
     ],
     [
      "ju",
-     null
+     "?"
     ]
    ],
    "giden": [
     [
      "cameliae",
-     null
+     "?"
     ],
     [
      "tenille",
@@ -451,7 +451,12 @@
    "saat_tam": "2026-12-14T15:00:46"
   }
  ],
- "onceki_taranmayan": [],
+ "onceki_taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "onceki_tarih": "2026-12-13",
  "ordular": [
   {
@@ -466,7 +471,12 @@
   "hareket_gecmisi": "--- 6 GÜNLÜK HAREKET GEÇMİŞİ (2026-12-09 → 2026-12-14) ---\nHareket eden oyuncu: 1\n----------------------------------------------------------------------\ntenille              : Wigtown (09.12) > Kirkcudbright (14.12)   (1 hareket)",
   "inziva_cikislari": ""
  },
- "taranmayan": [],
+ "taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "tarih": "2026-12-14",
  "toplam": 80
 }
