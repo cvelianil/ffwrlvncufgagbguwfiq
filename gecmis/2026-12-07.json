@@ -62,7 +62,7 @@
    "giden": [
     [
      "sigismondo",
-     null
+     "?"
     ]
    ],
    "resmi_nufus": 49,
@@ -290,7 +290,7 @@
    "gelen": [
     [
      "fra_giocondo",
-     null
+     "?"
     ]
    ],
    "giden": [],
@@ -469,7 +469,12 @@
    "saat_tam": "2026-12-07T14:11:11"
   }
  ],
- "onceki_taranmayan": [],
+ "onceki_taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "onceki_tarih": "2026-12-06",
  "ordular": [
   {
@@ -484,7 +489,12 @@
   "hareket_gecmisi": "--- 6 GÜNLÜK HAREKET GEÇMİŞİ (2026-12-02 → 2026-12-07) ---\nHareket eden oyuncu: 2\n----------------------------------------------------------------------\nfra_giocondo         : Kirkcudbright (02.12) > Wigtown (03.12)   (1 hareket)\nklosawer             : Wigtown (02.12) > Kirkcudbright (03.12)   (1 hareket)",
   "inziva_cikislari": ""
  },
- "taranmayan": [],
+ "taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "tarih": "2026-12-07",
  "toplam": 84
 }
