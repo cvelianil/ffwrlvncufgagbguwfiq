@@ -418,7 +418,12 @@
   "hareket_gecmisi": "",
   "inziva_cikislari": ""
  },
- "taranmayan": [],
+ "taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
  "tarih": "2026-11-30",
  "toplam": 80
 }
