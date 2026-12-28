@@ -1,0 +1,1382 @@
+{
+ "grup_taranan": [
+  "Ardencaple",
+  "Girvan",
+  "Glasgow",
+  "Kirkcudbright",
+  "Stirling",
+  "Whithorn",
+  "Wigtown"
+ ],
+ "gruplar": [
+  {
+   "id": "lider:elshar490",
+   "kasaba": "Ardencaple",
+   "katilim": "Kapatıldı",
+   "lider": "elshar490",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "4535144",
+   "kasaba": "Ardencaple",
+   "katilim": "Serbest Katılım",
+   "lider": "ken55",
+   "tur": "Silahlı Grup",
+   "uyeler": [
+    "elaine.m"
+   ]
+  },
+  {
+   "id": "3966968",
+   "kasaba": "Girvan",
+   "katilim": "Serbest Katılım",
+   "lider": "allan.saltwater",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6303233",
+   "kasaba": "Girvan",
+   "katilim": "Serbest Katılım",
+   "lider": "couston",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6220626",
+   "kasaba": "Girvan",
+   "katilim": "Yetki Dahilinde",
+   "lider": "davlin",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6287617",
+   "kasaba": "Girvan",
+   "katilim": "Serbest Katılım",
+   "lider": "flaminia",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6335084",
+   "kasaba": "Girvan",
+   "katilim": "Serbest Katılım",
+   "lider": "follador",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6274973",
+   "kasaba": "Girvan",
+   "katilim": "Serbest Katılım",
+   "lider": "gallorini",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6258867",
+   "kasaba": "Girvan",
+   "katilim": "Serbest Katılım",
+   "lider": "gianfredo",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6305741",
+   "kasaba": "Girvan",
+   "katilim": "Serbest Katılım",
+   "lider": "rhosyn",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6329509",
+   "kasaba": "Girvan",
+   "katilim": "Serbest Katılım",
+   "lider": "riomax",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6324697",
+   "kasaba": "Girvan",
+   "katilim": "Serbest Katılım",
+   "lider": "rosalina_",
+   "tur": "Silahlı Grup",
+   "uyeler": [
+    "mandarina"
+   ]
+  },
+  {
+   "id": "6348653",
+   "kasaba": "Glasgow",
+   "katilim": "Serbest Katılım",
+   "lider": "gumus",
+   "tur": "Silahlı Grup",
+   "uyeler": [
+    "lannnister"
+   ]
+  },
+  {
+   "id": "6048704",
+   "kasaba": "Glasgow",
+   "katilim": "Serbest Katılım",
+   "lider": "izaskun",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6324004",
+   "kasaba": "Kirkcudbright",
+   "katilim": "Yetki Dahilinde",
+   "lider": "bradley_richards",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6022978",
+   "kasaba": "Whithorn",
+   "katilim": "Serbest Katılım",
+   "lider": "angnes",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "1856733",
+   "kasaba": "Whithorn",
+   "katilim": "Serbest Katılım",
+   "lider": "bourismichalis",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "5896837",
+   "kasaba": "Whithorn",
+   "katilim": "Yetki Dahilinde",
+   "lider": "melantho",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6365240",
+   "kasaba": "Whithorn",
+   "katilim": "Yetki Dahilinde",
+   "lider": "misby_haven",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6323936",
+   "kasaba": "Whithorn",
+   "katilim": "Yetki Dahilinde",
+   "lider": "noumama",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "5530575",
+   "kasaba": "Whithorn",
+   "katilim": "Serbest Katılım",
+   "lider": "nuthatch",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6004075",
+   "kasaba": "Wigtown",
+   "katilim": "Serbest Katılım",
+   "lider": "al_lan",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6282595",
+   "kasaba": "Wigtown",
+   "katilim": "Serbest Katılım",
+   "lider": "cameliae",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6323950",
+   "kasaba": "Wigtown",
+   "katilim": "Yetki Dahilinde",
+   "lider": "kargath",
+   "tur": "Silahlı Grup",
+   "uyeler": []
+  },
+  {
+   "id": "6362682",
+   "kasaba": "Wigtown",
+   "katilim": "Serbest Katılım",
+   "lider": "soulofanange",
+   "tur": "Silahlı Grup",
+   "uyeler": [
+    "gracelynn"
+   ]
+  }
+ ],
+ "kasabalar": {
+  "Ardencaple": {
+   "gelen": [
+    [
+     "blayre",
+     "?"
+    ],
+    [
+     "seldomseen",
+     "?"
+    ]
+   ],
+   "giden": [],
+   "resmi_nufus": 52,
+   "sakinler": [
+    [
+     "arous",
+     51
+    ],
+    [
+     "atreides",
+     83
+    ],
+    [
+     "aurora_beauclerc",
+     255
+    ],
+    [
+     "bainhalt",
+     18
+    ],
+    [
+     "bankys",
+     0
+    ],
+    [
+     "blayre",
+     205
+    ],
+    [
+     "braveman",
+     3
+    ],
+    [
+     "corlea",
+     255
+    ],
+    [
+     "deagle",
+     173
+    ],
+    [
+     "elaine.m",
+     255
+    ],
+    [
+     "elshar490",
+     255
+    ],
+    [
+     "eutherphe",
+     255
+    ],
+    [
+     "gaell",
+     35
+    ],
+    [
+     "gildamccoy",
+     255
+    ],
+    [
+     "grumpi",
+     255
+    ],
+    [
+     "icyol",
+     255
+    ],
+    [
+     "j34nny",
+     255
+    ],
+    [
+     "jack.aubrey",
+     255
+    ],
+    [
+     "jewely",
+     8
+    ],
+    [
+     "ken55",
+     255
+    ],
+    [
+     "larkcsever",
+     255
+    ],
+    [
+     "lukoki",
+     255
+    ],
+    [
+     "neromancer",
+     41
+    ],
+    [
+     "sanctus.",
+     81
+    ],
+    [
+     "scottio",
+     1
+    ],
+    [
+     "seldomseen",
+     255
+    ],
+    [
+     "tedy_macalpine",
+     255
+    ],
+    [
+     "tim_brown",
+     3
+    ],
+    [
+     "trifail",
+     255
+    ],
+    [
+     "vickyd",
+     255
+    ],
+    [
+     "webber",
+     255
+    ]
+   ],
+   "sayi": 31
+  },
+  "Girvan": {
+   "gelen": [],
+   "giden": [],
+   "resmi_nufus": 47,
+   "sakinler": [
+    [
+     ".lilith",
+     255
+    ],
+    [
+     "allan.saltwater",
+     255
+    ],
+    [
+     "avetik",
+     255
+    ],
+    [
+     "baudoin_messonier",
+     34
+    ],
+    [
+     "berengario",
+     255
+    ],
+    [
+     "casedy",
+     45
+    ],
+    [
+     "causantin_men3es",
+     43
+    ],
+    [
+     "chris_dominici",
+     255
+    ],
+    [
+     "couston",
+     255
+    ],
+    [
+     "davlin",
+     7
+    ],
+    [
+     "eden_martin",
+     48
+    ],
+    [
+     "finrohir",
+     0
+    ],
+    [
+     "fioreth",
+     0
+    ],
+    [
+     "flaminia",
+     255
+    ],
+    [
+     "follador",
+     255
+    ],
+    [
+     "gallorini",
+     255
+    ],
+    [
+     "gianfredo",
+     255
+    ],
+    [
+     "innara",
+     115
+    ],
+    [
+     "jokerman",
+     68
+    ],
+    [
+     "kravenmidnahaed",
+     255
+    ],
+    [
+     "loren.zo.",
+     255
+    ],
+    [
+     "maeva_emj",
+     255
+    ],
+    [
+     "mc_ewan",
+     255
+    ],
+    [
+     "ningauble",
+     11
+    ],
+    [
+     "reign7008",
+     110
+    ],
+    [
+     "rhosyn",
+     255
+    ],
+    [
+     "serafo",
+     255
+    ],
+    [
+     "sumpon",
+     9
+    ],
+    [
+     "syfer",
+     9
+    ],
+    [
+     "sywardus",
+     255
+    ],
+    [
+     "tavore",
+     190
+    ],
+    [
+     "tawnywhispers",
+     0
+    ],
+    [
+     "torokonbi",
+     1
+    ],
+    [
+     "tugrul_",
+     44
+    ],
+    [
+     "unipeg",
+     255
+    ],
+    [
+     "valeriha",
+     13
+    ],
+    [
+     "vallourec",
+     255
+    ]
+   ],
+   "sayi": 37
+  },
+  "Glasgow": {
+   "gelen": [],
+   "giden": [],
+   "resmi_nufus": 55,
+   "sakinler": [
+    [
+     "atalante",
+     255
+    ],
+    [
+     "bamsibeyrek",
+     144
+    ],
+    [
+     "binim",
+     15
+    ],
+    [
+     "borotin",
+     255
+    ],
+    [
+     "captain_scotland",
+     45
+    ],
+    [
+     "catot",
+     255
+    ],
+    [
+     "comtesj",
+     17
+    ],
+    [
+     "emmalogan",
+     114
+    ],
+    [
+     "erwerb",
+     14
+    ],
+    [
+     "esnaf",
+     253
+    ],
+    [
+     "fionaaaaa",
+     0
+    ],
+    [
+     "fredyy",
+     131
+    ],
+    [
+     "gumus",
+     119
+    ],
+    [
+     "harle",
+     196
+    ],
+    [
+     "hasdur",
+     21
+    ],
+    [
+     "izaskun",
+     130
+    ],
+    [
+     "jolavipotagnsze",
+     72
+    ],
+    [
+     "kamasana",
+     105
+    ],
+    [
+     "kingpin",
+     255
+    ],
+    [
+     "lalenia",
+     255
+    ],
+    [
+     "lannnister",
+     111
+    ],
+    [
+     "mimozay",
+     117
+    ],
+    [
+     "mohikan01",
+     37
+    ],
+    [
+     "odar",
+     40
+    ],
+    [
+     "odigan",
+     255
+    ],
+    [
+     "partal",
+     255
+    ],
+    [
+     "penaldo",
+     69
+    ],
+    [
+     "pontiac_bandit",
+     255
+    ],
+    [
+     "ragehammer.",
+     255
+    ],
+    [
+     "richard12",
+     137
+    ],
+    [
+     "selamnaber",
+     255
+    ],
+    [
+     "sinthas",
+     254
+    ],
+    [
+     "spibas",
+     0
+    ],
+    [
+     "thehumanist",
+     67
+    ],
+    [
+     "tilimsan",
+     0
+    ],
+    [
+     "torreira",
+     0
+    ],
+    [
+     "trkr",
+     255
+    ],
+    [
+     "vehimicelebi",
+     255
+    ],
+    [
+     "z3t3",
+     255
+    ],
+    [
+     "zaniolo",
+     132
+    ]
+   ],
+   "sayi": 40
+  },
+  "Kirkcudbright": {
+   "gelen": [
+    [
+     "bradley_richards",
+     "?"
+    ],
+    [
+     "lumberjack",
+     "?"
+    ],
+    [
+     "rendavar",
+     "?"
+    ]
+   ],
+   "giden": [
+    [
+     "william_turner",
+     "Wigtown"
+    ]
+   ],
+   "resmi_nufus": 40,
+   "sakinler": [
+    [
+     "avelith",
+     69
+    ],
+    [
+     "bisdak",
+     255
+    ],
+    [
+     "bok",
+     255
+    ],
+    [
+     "bradley_richards",
+     17
+    ],
+    [
+     "casey_",
+     255
+    ],
+    [
+     "causal",
+     68
+    ],
+    [
+     "cinead",
+     255
+    ],
+    [
+     "earthqke",
+     255
+    ],
+    [
+     "elrumi",
+     1
+    ],
+    [
+     "favore",
+     21
+    ],
+    [
+     "gh0stsh3ll",
+     255
+    ],
+    [
+     "greatmin",
+     35
+    ],
+    [
+     "halual",
+     24
+    ],
+    [
+     "hestiana",
+     20
+    ],
+    [
+     "imref",
+     63
+    ],
+    [
+     "kangor",
+     24
+    ],
+    [
+     "kenshinx2",
+     255
+    ],
+    [
+     "lumberjack",
+     4
+    ],
+    [
+     "mungojerry",
+     255
+    ],
+    [
+     "pespaye",
+     34
+    ],
+    [
+     "pimento",
+     19
+    ],
+    [
+     "plamgar",
+     5
+    ],
+    [
+     "rendavar",
+     0
+    ],
+    [
+     "rondrian",
+     255
+    ],
+    [
+     "seamus.dunbar",
+     255
+    ],
+    [
+     "sirrick",
+     255
+    ],
+    [
+     "tenille",
+     205
+    ],
+    [
+     "watkins",
+     41
+    ]
+   ],
+   "sayi": 28
+  },
+  "Stirling": {
+   "gelen": [],
+   "giden": [],
+   "resmi_nufus": 51,
+   "sakinler": [
+    [
+     "aife",
+     227
+    ],
+    [
+     "alex_albion",
+     84
+    ],
+    [
+     "arawn",
+     255
+    ],
+    [
+     "asakira",
+     26
+    ],
+    [
+     "brannoch",
+     1
+    ],
+    [
+     "dekhatis",
+     7
+    ],
+    [
+     "dervorin",
+     37
+    ],
+    [
+     "efecannur",
+     106
+    ],
+    [
+     "gorgoyle",
+     70
+    ],
+    [
+     "helleen",
+     56
+    ],
+    [
+     "ilsevar",
+     29
+    ],
+    [
+     "jimgim",
+     116
+    ],
+    [
+     "jock.jamieson",
+     255
+    ],
+    [
+     "joyking",
+     243
+    ],
+    [
+     "julia_o",
+     153
+    ],
+    [
+     "koonrad",
+     32
+    ],
+    [
+     "latmila",
+     61
+    ],
+    [
+     "ldogg63",
+     254
+    ],
+    [
+     "longboe",
+     11
+    ],
+    [
+     "madcypriot",
+     255
+    ],
+    [
+     "mavisari",
+     190
+    ],
+    [
+     "mehmettcolak",
+     255
+    ],
+    [
+     "michael_osterna",
+     255
+    ],
+    [
+     "millady",
+     24
+    ],
+    [
+     "sansastarkk",
+     73
+    ],
+    [
+     "shayle",
+     90
+    ],
+    [
+     "tzef",
+     255
+    ],
+    [
+     "unus",
+     99
+    ],
+    [
+     "vyhaan",
+     166
+    ]
+   ],
+   "sayi": 29
+  },
+  "Whithorn": {
+   "gelen": [],
+   "giden": [],
+   "resmi_nufus": 81,
+   "sakinler": [
+    [
+     "adonias",
+     255
+    ],
+    [
+     "adria_m",
+     255
+    ],
+    [
+     "albaros",
+     203
+    ],
+    [
+     "alian.",
+     255
+    ],
+    [
+     "alramis",
+     64
+    ],
+    [
+     "anann",
+     255
+    ],
+    [
+     "anastasel",
+     108
+    ],
+    [
+     "angnes",
+     93
+    ],
+    [
+     "anne_v",
+     90
+    ],
+    [
+     "arden_campbell",
+     255
+    ],
+    [
+     "arefin",
+     114
+    ],
+    [
+     "azizz",
+     98
+    ],
+    [
+     "baako",
+     255
+    ],
+    [
+     "bakardjev",
+     86
+    ],
+    [
+     "beatrice.prutt",
+     255
+    ],
+    [
+     "billy_bones",
+     221
+    ],
+    [
+     "bourismichalis",
+     255
+    ],
+    [
+     "charontas",
+     255
+    ],
+    [
+     "dalaras",
+     98
+    ],
+    [
+     "davelish",
+     255
+    ],
+    [
+     "deli_as",
+     73
+    ],
+    [
+     "diadoxos",
+     69
+    ],
+    [
+     "dimitrios_megas",
+     90
+    ],
+    [
+     "drdeath",
+     117
+    ],
+    [
+     "dryax",
+     255
+    ],
+    [
+     "dunc_macleod",
+     254
+    ],
+    [
+     "elhy.jane",
+     255
+    ],
+    [
+     "elle.campbell",
+     76
+    ],
+    [
+     "ethernan",
+     255
+    ],
+    [
+     "evan_t",
+     255
+    ],
+    [
+     "helen.t",
+     149
+    ],
+    [
+     "irppu",
+     255
+    ],
+    [
+     "jewel",
+     255
+    ],
+    [
+     "johann_iv",
+     255
+    ],
+    [
+     "julius_maximus",
+     78
+    ],
+    [
+     "katinew",
+     113
+    ],
+    [
+     "lempi",
+     255
+    ],
+    [
+     "lengo",
+     72
+    ],
+    [
+     "lilolily",
+     255
+    ],
+    [
+     "lysanthra",
+     255
+    ],
+    [
+     "manto",
+     84
+    ],
+    [
+     "marie_c",
+     83
+    ],
+    [
+     "matori",
+     255
+    ],
+    [
+     "mehmet4",
+     77
+    ],
+    [
+     "melantho",
+     255
+    ],
+    [
+     "misby_haven",
+     255
+    ],
+    [
+     "mollflanders",
+     255
+    ],
+    [
+     "morvyn_james",
+     255
+    ],
+    [
+     "mr_crow",
+     110
+    ],
+    [
+     "narses",
+     255
+    ],
+    [
+     "nessa_liah",
+     6
+    ],
+    [
+     "nightshader",
+     44
+    ],
+    [
+     "nonews",
+     156
+    ],
+    [
+     "parlan",
+     255
+    ],
+    [
+     "partofus",
+     76
+    ],
+    [
+     "pict",
+     24
+    ],
+    [
+     "regan",
+     54
+    ],
+    [
+     "ricordo",
+     0
+    ],
+    [
+     "salomie",
+     77
+    ],
+    [
+     "smithh",
+     43
+    ],
+    [
+     "vei",
+     68
+    ],
+    [
+     "william_sinclair",
+     255
+    ]
+   ],
+   "sayi": 62
+  },
+  "Wigtown": {
+   "gelen": [
+    [
+     "william_turner",
+     "Kirkcudbright"
+    ]
+   ],
+   "giden": [
+    [
+     "devon.",
+     null
+    ]
+   ],
+   "resmi_nufus": 50,
+   "sakinler": [
+    [
+     "agaton",
+     255
+    ],
+    [
+     "allyn_tsuru",
+     255
+    ],
+    [
+     "ana_isabel",
+     255
+    ],
+    [
+     "antonio_condulmer",
+     255
+    ],
+    [
+     "calumdouglas",
+     255
+    ],
+    [
+     "cameliae",
+     255
+    ],
+    [
+     "charles.v",
+     255
+    ],
+    [
+     "deus_wult",
+     38
+    ],
+    [
+     "emerald23",
+     255
+    ],
+    [
+     "gracelynn",
+     255
+    ],
+    [
+     "istila",
+     37
+    ],
+    [
+     "jamiefraser",
+     94
+    ],
+    [
+     "jerryconnery",
+     255
+    ],
+    [
+     "john1988vic",
+     255
+    ],
+    [
+     "ju",
+     0
+    ],
+    [
+     "kyrian.dunbar",
+     255
+    ],
+    [
+     "lewist",
+     160
+    ],
+    [
+     "lorelei",
+     255
+    ],
+    [
+     "morgainne",
+     117
+    ],
+    [
+     "opus5.5",
+     34
+    ],
+    [
+     "pille",
+     3
+    ],
+    [
+     "promethea",
+     255
+    ],
+    [
+     "rhys.blackwood",
+     5
+    ],
+    [
+     "serachin",
+     70
+    ],
+    [
+     "sirdoodle",
+     255
+    ],
+    [
+     "soulofanange",
+     255
+    ],
+    [
+     "telconta_r",
+     69
+    ],
+    [
+     "varcolac",
+     255
+    ],
+    [
+     "william_turner",
+     49
+    ]
+   ],
+   "sayi": 29
+  }
+ },
+ "nobet": [],
+ "onceki_taranmayan": [
+  "Girvan",
+  "Glasgow",
+  "Stirling",
+  "Whithorn"
+ ],
+ "onceki_tarih": "2026-12-27",
+ "ordular": [
+  {
+   "ad": "Highlands Blacksquirrells",
+   "durum": "Şehir İçinde",
+   "kasaba": "Girvan",
+   "komutan": "Kazasker: Berengario"
+  },
+  {
+   "ad": "The Excelsior",
+   "durum": "Şehir Dışında",
+   "kasaba": "Glasgow",
+   "komutan": "Kazasker: Emmalogan"
+  },
+  {
+   "ad": "Glasgow",
+   "durum": "Şehir Dışında",
+   "kasaba": "Stirling",
+   "komutan": "Kazasker: Mavisari"
+  },
+  {
+   "ad": "Wigtown",
+   "durum": "Şehir İçinde",
+   "kasaba": "Wigtown",
+   "komutan": "Kazasker: Catani"
+  }
+ ],
+ "raporlar": {
+  "hareket_edenler": "--- HAREKET EDENLER LİSTESİ (2026-12-28) ---\nKapsanan Kasabalar: Ardencaple, Glasgow, Wigtown, Girvan, Whithorn, Kirkcudbright, Stirling\n--------------------------------------------------\n🆕 brannoch: YENİ HESAP DOĞDU -> Stirling (1 PR)\n🆕 finrohir: YENİ HESAP DOĞDU -> Girvan (0 PR)\n🆕 fionaaaaa: YENİ HESAP DOĞDU -> Glasgow (0 PR)\n🆕 fioreth: YENİ HESAP DOĞDU -> Girvan (0 PR)\n🆕 rendavar: YENİ HESAP DOĞDU -> Kirkcudbright (0 PR)\n🆕 ricordo: YENİ HESAP DOĞDU -> Whithorn (0 PR)\n🆕 spibas: YENİ HESAP DOĞDU -> Glasgow (0 PR)\n🆕 tawnywhispers: YENİ HESAP DOĞDU -> Girvan (0 PR)\n🆕 tilimsan: YENİ HESAP DOĞDU -> Glasgow (0 PR)\n🆕 torokonbi: YENİ HESAP DOĞDU -> Girvan (1 PR)\n🆕 torreira: YENİ HESAP DOĞDU -> Glasgow (0 PR)\n🔄 william_turner: Kirkcudbright -> Wigtown\n🔴 devon.: Wigtown -> İnzivada [Ardencaple]\n🟢 .lilith: ÜLKE DIŞI -> Girvan\n🟢 adonias: ÜLKE DIŞI -> Whithorn\n🟢 adria_m: ÜLKE DIŞI -> Whithorn\n🟢 aife: ÜLKE DIŞI -> Stirling\n🟢 albaros: ÜLKE DIŞI -> Whithorn\n🟢 alex_albion: ÜLKE DIŞI -> Stirling\n🟢 alian.: ÜLKE DIŞI -> Whithorn\n🟢 allan.saltwater: ÜLKE DIŞI -> Girvan\n🟢 alramis: ÜLKE DIŞI -> Whithorn\n🟢 anann: ÜLKE DIŞI -> Whithorn\n🟢 anastasel: ÜLKE DIŞI -> Whithorn\n🟢 angnes: ÜLKE DIŞI -> Whithorn\n🟢 anne_v: ÜLKE DIŞI -> Whithorn\n🟢 arawn: ÜLKE DIŞI -> Stirling\n🟢 arden_campbell: ÜLKE DIŞI -> Whithorn\n🟢 arefin: ÜLKE DIŞI -> Whithorn\n🟢 asakira: ÜLKE DIŞI -> Stirling\n🟢 atalante: ÜLKE DIŞI -> Glasgow\n🟢 avetik: ÜLKE DIŞI -> Girvan\n🟢 azizz: ÜLKE DIŞI -> Whithorn\n🟢 baako: ÜLKE DIŞI -> Whithorn\n🟢 bakardjev: ÜLKE DIŞI -> Whithorn\n🟢 bamsibeyrek: ÜLKE DIŞI -> Glasgow\n🟢 baudoin_messonier: ÜLKE DIŞI -> Girvan\n🟢 beatrice.prutt: ÜLKE DIŞI -> Whithorn\n🟢 berengario: ÜLKE DIŞI -> Girvan\n🟢 billy_bones: ÜLKE DIŞI -> Whithorn\n🟢 binim: ÜLKE DIŞI -> Glasgow\n🟢 blayre: ÜLKE DIŞI -> Ardencaple\n🟢 borotin: ÜLKE DIŞI -> Glasgow\n🟢 bourismichalis: ÜLKE DIŞI -> Whithorn\n🟢 bradley_richards: ÜLKE DIŞI -> Kirkcudbright\n🟢 captain_scotland: ÜLKE DIŞI -> Glasgow\n🟢 casedy: ÜLKE DIŞI -> Girvan\n🟢 catot: ÜLKE DIŞI -> Glasgow\n🟢 causantin_men3es: ÜLKE DIŞI -> Girvan\n🟢 charontas: ÜLKE DIŞI -> Whithorn\n🟢 chris_dominici: ÜLKE DIŞI -> Girvan\n🟢 comtesj: ÜLKE DIŞI -> Glasgow\n🟢 couston: ÜLKE DIŞI -> Girvan\n🟢 dalaras: ÜLKE DIŞI -> Whithorn\n🟢 davelish: ÜLKE DIŞI -> Whithorn\n🟢 davlin: ÜLKE DIŞI -> Girvan\n🟢 dekhatis: ÜLKE DIŞI -> Stirling\n🟢 deli_as: ÜLKE DIŞI -> Whithorn\n🟢 dervorin: ÜLKE DIŞI -> Stirling\n🟢 diadoxos: ÜLKE DIŞI -> Whithorn\n🟢 dimitrios_megas: ÜLKE DIŞI -> Whithorn\n🟢 drdeath: ÜLKE DIŞI -> Whithorn\n🟢 dryax: ÜLKE DIŞI -> Whithorn\n🟢 dunc_macleod: ÜLKE DIŞI -> Whithorn\n🟢 eden_martin: ÜLKE DIŞI -> Girvan\n🟢 efecannur: ÜLKE DIŞI -> Stirling\n🟢 elhy.jane: ÜLKE DIŞI -> Whithorn\n🟢 elle.campbell: ÜLKE DIŞI -> Whithorn\n🟢 emmalogan: ÜLKE DIŞI -> Glasgow\n🟢 erwerb: ÜLKE DIŞI -> Glasgow\n🟢 esnaf: ÜLKE DIŞI -> Glasgow\n🟢 ethernan: ÜLKE DIŞI -> Whithorn\n🟢 evan_t: ÜLKE DIŞI -> Whithorn\n🟢 flaminia: ÜLKE DIŞI -> Girvan\n🟢 follador: ÜLKE DIŞI -> Girvan\n🟢 fredyy: ÜLKE DIŞI -> Glasgow\n🟢 gallorini: ÜLKE DIŞI -> Girvan\n🟢 gianfredo: ÜLKE DIŞI -> Girvan\n🟢 gorgoyle: ÜLKE DIŞI -> Stirling\n🟢 gumus: ÜLKE DIŞI -> Glasgow\n🟢 harle: ÜLKE DIŞI -> Glasgow\n🟢 hasdur: ÜLKE DIŞI -> Glasgow\n🟢 helen.t: ÜLKE DIŞI -> Whithorn\n🟢 helleen: ÜLKE DIŞI -> Stirling\n🟢 ilsevar: ÜLKE DIŞI -> Stirling\n🟢 innara: ÜLKE DIŞI -> Girvan\n🟢 irppu: ÜLKE DIŞI -> Whithorn\n🟢 izaskun: ÜLKE DIŞI -> Glasgow\n🟢 jewel: ÜLKE DIŞI -> Whithorn\n🟢 jimgim: ÜLKE DIŞI -> Stirling\n🟢 jock.jamieson: ÜLKE DIŞI -> Stirling\n🟢 johann_iv: ÜLKE DIŞI -> Whithorn\n🟢 jokerman: ÜLKE DIŞI -> Girvan\n🟢 jolavipotagnsze: ÜLKE DIŞI -> Glasgow\n🟢 joyking: ÜLKE DIŞI -> Stirling\n🟢 julia_o: ÜLKE DIŞI -> Stirling\n🟢 julius_maximus: ÜLKE DIŞI -> Whithorn\n🟢 kamasana: ÜLKE DIŞI -> Glasgow\n🟢 katinew: ÜLKE DIŞI -> Whithorn\n🟢 kingpin: ÜLKE DIŞI -> Glasgow\n🟢 koonrad: ÜLKE DIŞI -> Stirling\n🟢 kravenmidnahaed: ÜLKE DIŞI -> Girvan\n🟢 lalenia: ÜLKE DIŞI -> Glasgow\n🟢 lannnister: ÜLKE DIŞI -> Glasgow\n🟢 latmila: ÜLKE DIŞI -> Stirling\n🟢 ldogg63: ÜLKE DIŞI -> Stirling\n🟢 lempi: ÜLKE DIŞI -> Whithorn\n🟢 lengo: ÜLKE DIŞI -> Whithorn\n🟢 lilolily: ÜLKE DIŞI -> Whithorn\n🟢 longboe: ÜLKE DIŞI -> Stirling\n🟢 loren.zo.: ÜLKE DIŞI -> Girvan\n🟢 lumberjack: ÜLKE DIŞI -> Kirkcudbright\n🟢 lysanthra: ÜLKE DIŞI -> Whithorn\n🟢 madcypriot: ÜLKE DIŞI -> Stirling\n🟢 maeva_emj: ÜLKE DIŞI -> Girvan\n🟢 manto: ÜLKE DIŞI -> Whithorn\n🟢 marie_c: ÜLKE DIŞI -> Whithorn\n🟢 matori: ÜLKE DIŞI -> Whithorn\n🟢 mavisari: ÜLKE DIŞI -> Stirling\n🟢 mc_ewan: ÜLKE DIŞI -> Girvan\n🟢 mehmet4: ÜLKE DIŞI -> Whithorn\n🟢 mehmettcolak: ÜLKE DIŞI -> Stirling\n🟢 melantho: ÜLKE DIŞI -> Whithorn\n🟢 michael_osterna: ÜLKE DIŞI -> Stirling\n🟢 millady: ÜLKE DIŞI -> Stirling\n🟢 mimozay: ÜLKE DIŞI -> Glasgow\n🟢 misby_haven: ÜLKE DIŞI -> Whithorn\n🟢 mohikan01: ÜLKE DIŞI -> Glasgow\n🟢 mollflanders: ÜLKE DIŞI -> Whithorn\n🟢 morvyn_james: ÜLKE DIŞI -> Whithorn\n🟢 mr_crow: ÜLKE DIŞI -> Whithorn\n🟢 narses: ÜLKE DIŞI -> Whithorn\n🟢 nessa_liah: ÜLKE DIŞI -> Whithorn\n🟢 nightshader: ÜLKE DIŞI -> Whithorn\n🟢 ningauble: ÜLKE DIŞI -> Girvan\n🟢 nonews: ÜLKE DIŞI -> Whithorn\n🟢 odar: ÜLKE DIŞI -> Glasgow\n🟢 odigan: ÜLKE DIŞI -> Glasgow\n🟢 parlan: ÜLKE DIŞI -> Whithorn\n🟢 partal: ÜLKE DIŞI -> Glasgow\n🟢 partofus: ÜLKE DIŞI -> Whithorn\n🟢 penaldo: ÜLKE DIŞI -> Glasgow\n🟢 pict: ÜLKE DIŞI -> Whithorn\n🟢 pontiac_bandit: ÜLKE DIŞI -> Glasgow\n🟢 ragehammer.: ÜLKE DIŞI -> Glasgow\n🟢 regan: ÜLKE DIŞI -> Whithorn\n🟢 reign7008: ÜLKE DIŞI -> Girvan\n🟢 rhosyn: ÜLKE DIŞI -> Girvan\n🟢 richard12: ÜLKE DIŞI -> Glasgow\n🟢 salomie: ÜLKE DIŞI -> Whithorn\n🟢 sansastarkk: ÜLKE DIŞI -> Stirling\n🟢 selamnaber: ÜLKE DIŞI -> Glasgow\n🟢 seldomseen: ÜLKE DIŞI -> Ardencaple\n🟢 serafo: ÜLKE DIŞI -> Girvan\n🟢 shayle: ÜLKE DIŞI -> Stirling\n🟢 sinthas: ÜLKE DIŞI -> Glasgow\n🟢 smithh: ÜLKE DIŞI -> Whithorn\n🟢 sumpon: ÜLKE DIŞI -> Girvan\n🟢 syfer: ÜLKE DIŞI -> Girvan\n🟢 sywardus: ÜLKE DIŞI -> Girvan\n🟢 tavore: ÜLKE DIŞI -> Girvan\n🟢 thehumanist: ÜLKE DIŞI -> Glasgow\n🟢 trkr: ÜLKE DIŞI -> Glasgow\n🟢 tugrul_: ÜLKE DIŞI -> Girvan\n🟢 tzef: ÜLKE DIŞI -> Stirling\n🟢 unipeg: ÜLKE DIŞI -> Girvan\n🟢 unus: ÜLKE DIŞI -> Stirling\n🟢 valeriha: ÜLKE DIŞI -> Girvan\n🟢 vallourec: ÜLKE DIŞI -> Girvan\n🟢 vehimicelebi: ÜLKE DIŞI -> Glasgow\n🟢 vei: ÜLKE DIŞI -> Whithorn\n🟢 vyhaan: ÜLKE DIŞI -> Stirling\n🟢 william_sinclair: ÜLKE DIŞI -> Whithorn\n🟢 z3t3: ÜLKE DIŞI -> Glasgow\n🟢 zaniolo: ÜLKE DIŞI -> Glasgow\n--------------------------------------------------\nOrdu Durumları\n🆕 Yeni Ordu Doğdu: \"Glasgow\" ordusunu Kazasker: Mavisari komuta ediyor -> Stirling (Ordu, Şehir kapılarına dayandı.)\n🆕 Yeni Ordu Doğdu: \"Highlands Blacksquirrells\" ordusunu Kazasker: Berengario komuta ediyor -> Girvan (Ordu şehirde)\n🆕 Yeni Ordu Doğdu: \"The Excelsior\" ordusunu Kazasker: Emmalogan komuta ediyor -> Glasgow (Ordu, Şehir kapılarına dayandı.)\n🏴 Wigtown ; \"Wigtown\" ordusunu Kazasker: Catani komuta ediyor. Ordu şehirde\n--------------------------------------------------\nGrup Durumları (kim kiminle birlikte hareket etti)\n🆕 YENİ GRUP: Silahlı Grup (lider: allan.saltwater) → Girvan (1 kişi: allan.saltwater)\n🆕 YENİ GRUP: Silahlı Grup (lider: angnes) → Whithorn (1 kişi: angnes)\n🆕 YENİ GRUP: Silahlı Grup (lider: bourismichalis) → Whithorn (1 kişi: bourismichalis)\n🆕 YENİ GRUP: Silahlı Grup (lider: couston) → Girvan (1 kişi: couston)\n🆕 YENİ GRUP: Silahlı Grup (lider: davlin) → Girvan (1 kişi: davlin)\n🆕 YENİ GRUP: Silahlı Grup (lider: flaminia) → Girvan (1 kişi: flaminia)\n🆕 YENİ GRUP: Silahlı Grup (lider: follador) → Girvan (1 kişi: follador)\n🆕 YENİ GRUP: Silahlı Grup (lider: gallorini) → Girvan (1 kişi: gallorini)\n🆕 YENİ GRUP: Silahlı Grup (lider: gianfredo) → Girvan (1 kişi: gianfredo)\n🆕 YENİ GRUP: Silahlı Grup (lider: gumus) → Glasgow (2 kişi: gumus, lannnister)\n🆕 YENİ GRUP: Silahlı Grup (lider: izaskun) → Glasgow (1 kişi: izaskun)\n🆕 YENİ GRUP: Silahlı Grup (lider: melantho) → Whithorn (1 kişi: melantho)\n🆕 YENİ GRUP: Silahlı Grup (lider: misby_haven) → Whithorn (1 kişi: misby_haven)\n🆕 YENİ GRUP: Silahlı Grup (lider: noumama) → Whithorn (1 kişi: noumama)\n🆕 YENİ GRUP: Silahlı Grup (lider: nuthatch) → Whithorn (1 kişi: nuthatch)\n🆕 YENİ GRUP: Silahlı Grup (lider: rhosyn) → Girvan (1 kişi: rhosyn)\n🆕 YENİ GRUP: Silahlı Grup (lider: riomax) → Girvan (1 kişi: riomax)\n🆕 YENİ GRUP: Silahlı Grup (lider: rosalina_) → Girvan (2 kişi: rosalina_, mandarina)\n--------------------------------------------------\nYeni Hesaplar (son 60 günde doğmuş; doğduğu günkü güven puanı <= 1)\n    tim_brown            : doğduğu yer Ardencaple                         | 01.12 (27 gün önce) | doğumda 0 PR, bugün 3 PR\n    ju                   : doğduğu yer Wigtown                            | 14.12 (14 gün önce) | doğumda 0 PR, bugün 0 PR\n    bankys               : doğduğu yer Ardencaple                         | 15.12 (13 gün önce) | doğumda 0 PR, bugün 0 PR\n    scottio              : doğduğu yer Ardencaple                         | 15.12 (13 gün önce) | doğumda 1 PR, bugün 1 PR\n  🆕 elrumi               : doğduğu yer Kirkcudbright                      | 22.12 (6 gün önce) | doğumda 0 PR, bugün 1 PR\n  🆕 brannoch             : doğduğu yer Stirling                           | 28.12 (0 gün önce) | doğumda 1 PR, bugün 1 PR\n  🆕 finrohir             : doğduğu yer Girvan                             | 28.12 (0 gün önce) | doğumda 0 PR, bugün 0 PR\n  🆕 fionaaaaa            : doğduğu yer Glasgow                            | 28.12 (0 gün önce) | doğumda 0 PR, bugün 0 PR\n  🆕 fioreth              : doğduğu yer Girvan                             | 28.12 (0 gün önce) | doğumda 0 PR, bugün 0 PR\n  🆕 rendavar             : doğduğu yer Kirkcudbright                      | 28.12 (0 gün önce) | doğumda 0 PR, bugün 0 PR\n  🆕 ricordo              : doğduğu yer Whithorn                           | 28.12 (0 gün önce) | doğumda 0 PR, bugün 0 PR\n  🆕 spibas               : doğduğu yer Glasgow                            | 28.12 (0 gün önce) | doğumda 0 PR, bugün 0 PR\n  🆕 tawnywhispers        : doğduğu yer Girvan                             | 28.12 (0 gün önce) | doğumda 0 PR, bugün 0 PR\n  🆕 tilimsan             : doğduğu yer Glasgow                            | 28.12 (0 gün önce) | doğumda 0 PR, bugün 0 PR\n  🆕 torokonbi            : doğduğu yer Girvan                             | 28.12 (0 gün önce) | doğumda 1 PR, bugün 1 PR\n  🆕 torreira             : doğduğu yer Glasgow                            | 28.12 (0 gün önce) | doğumda 0 PR, bugün 0 PR\n\n  ⚠️ Şüpheli gruplar:\n  • [Orta] 11 hesap AYNI GÜN (2026-12-28) farklı kasabalarda doğdu: brannoch, finrohir, fionaaaaa, fioreth, rendavar, ricordo, spibas, tawnywhispers, tilimsan, torokonbi, torreira. Henüz buluşmadılar; 25. seviyeden sonra aynı kasabada toplanırlarsa şüphe ağırlaşır.\n  • [Zayıf] 2 hesap AYNI GÜN (2026-12-15) ve aynı kasabada (Ardencaple) doğdu: bankys, scottio. ⚠️ Doğulacak kasaba oyun tarafından RASTGELE atanır — aynı yere düşmüş olmaları tesadüf olabilir, tek başına kanıt sayılmaz. Buluşurlarsa şüphe ağırlaşır.\n\nBugünkü grup listesi:\n  • Ardencaple | Silahlı Grup (lider: elshar490) | 1 kişi: elshar490  [ilk görülme 30.11, o gün 1 kişi]\n  • Ardencaple | Silahlı Grup (lider: ken55) | 2 kişi: ken55, elaine.m  [ilk görülme 30.11, o gün 2 kişi]\n  • Girvan | Silahlı Grup (lider: allan.saltwater) | 1 kişi: allan.saltwater\n  • Girvan | Silahlı Grup (lider: couston) | 1 kişi: couston\n  • Girvan | Silahlı Grup (lider: davlin) | 1 kişi: davlin\n  • Girvan | Silahlı Grup (lider: flaminia) | 1 kişi: flaminia\n  • Girvan | Silahlı Grup (lider: follador) | 1 kişi: follador\n  • Girvan | Silahlı Grup (lider: gallorini) | 1 kişi: gallorini\n  • Girvan | Silahlı Grup (lider: gianfredo) | 1 kişi: gianfredo\n  • Girvan | Silahlı Grup (lider: rhosyn) | 1 kişi: rhosyn\n  • Girvan | Silahlı Grup (lider: riomax) | 1 kişi: riomax\n  • Girvan | Silahlı Grup (lider: rosalina_) | 2 kişi: rosalina_, mandarina\n  • Glasgow | Silahlı Grup (lider: gumus) | 2 kişi: gumus, lannnister\n  • Glasgow | Silahlı Grup (lider: izaskun) | 1 kişi: izaskun\n  • Kirkcudbright | Silahlı Grup (lider: bradley_richards) | 1 kişi: bradley_richards  [ilk görülme 30.11, o gün 1 kişi]\n  • Whithorn | Silahlı Grup (lider: angnes) | 1 kişi: angnes\n  • Whithorn | Silahlı Grup (lider: bourismichalis) | 1 kişi: bourismichalis\n  • Whithorn | Silahlı Grup (lider: melantho) | 1 kişi: melantho\n  • Whithorn | Silahlı Grup (lider: misby_haven) | 1 kişi: misby_haven\n  • Whithorn | Silahlı Grup (lider: noumama) | 1 kişi: noumama\n  • Whithorn | Silahlı Grup (lider: nuthatch) | 1 kişi: nuthatch\n  • Wigtown | Silahlı Grup (lider: al_lan) | 1 kişi: al_lan  [ilk görülme 30.11, o gün 1 kişi]\n  • Wigtown | Silahlı Grup (lider: cameliae) | 1 kişi: cameliae  [ilk görülme 30.11, o gün 1 kişi]\n  • Wigtown | Silahlı Grup (lider: kargath) | 1 kişi: kargath  [ilk görülme 30.11, o gün 1 kişi]\n  • Wigtown | Silahlı Grup (lider: soulofanange) | 2 kişi: soulofanange, gracelynn  [ilk görülme 22.12, o gün 2 kişi]",
+  "hareket_gecmisi": "--- 6 GÜNLÜK HAREKET GEÇMİŞİ (2026-12-23 → 2026-12-28) ---\nHareket eden oyuncu: 11\n----------------------------------------------------------------------\nduron.fr24           : Wigtown (23.12) > Kirkcudbright (24.12) > İngiltere yolu (28.12)   (2 hareket)\nmariceleste          : Wigtown (23.12) > Kirkcudbright (24.12) > İngiltere yolu (28.12)   (2 hareket)\npropatrick           : Wigtown (23.12) > Kirkcudbright (24.12) > İngiltere yolu (28.12)   (2 hareket)\nvictor02             : Kirkcudbright (23.12) > Wigtown (24.12) > Şehir Dışı (28.12)   (2 hareket)\ndevon.               : Wigtown (23.12) > İnzivada (28.12)   (1 hareket)\nfantina_polo         : Wigtown (23.12) > Şehir Dışı (28.12)   (1 hareket)\npartal               : Ardencaple (26.12) > Glasgow (28.12)   (1 hareket)\nredd.                : Wigtown (23.12) > Şehir Dışı (28.12)   (1 hareket)\nrhyse                : Ardencaple (23.12) > Şehir Dışı (28.12)   (1 hareket)\nserafo               : Ardencaple (23.12) > Girvan (28.12)   (1 hareket)\nwilliam_turner       : Kirkcudbright (27.12) > Wigtown (28.12)   (1 hareket)",
+  "inziva_cikislari": ""
+ },
+ "taranmayan": [],
+ "tarih": "2026-12-28",
+ "toplam": 256
+}
