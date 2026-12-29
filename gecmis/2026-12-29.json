@@ -1940,6 +1940,23 @@
    ],
    "saat": "23:14",
    "saat_tam": "2026-12-29T23:14:36"
+  },
+  {
+   "farklar": [],
+   "gruplar": [],
+   "kasaba": "Stirling",
+   "ordu_okundu": true,
+   "ordular": [
+    {
+     "ad": "Glasgow",
+     "durum": "Şehir Dışında",
+     "ham_durum": "Ordu, Şehir kapılarına dayandı.",
+     "kasaba": "Stirling",
+     "komutan": "Kazasker: Mavisari"
+    }
+   ],
+   "saat": "23:27",
+   "saat_tam": "2026-12-29T23:27:33"
   }
  ],
  "onceki_taranmayan": [],
