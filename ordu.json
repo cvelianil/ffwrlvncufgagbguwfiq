@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-29 02:32",
+  "son_guncelleme": "2026-12-29 04:05",
   "rapor_tarihi": "2026-12-28",
   "onceki_tarih": "2026-12-27",
   "ordular": [
@@ -67,7 +67,7 @@
       "onceki_durum": "Şehir İçinde",
       "birlesme": false,
       "birlesme_gorus": "2026-12-29 00:21",
-      "anlik_saat": "02:29",
+      "anlik_saat": "04:02",
       "sabah_kasaba": "Wigtown",
       "sabah_durum": "Şehir İçinde"
     }
@@ -77,6 +77,6 @@
   "not": "alim_modu/danisman 17.09.2026'dan itibaren toplanıyor; daha eski günlerde null (bilinmiyor) görünür.",
   "nobet_saatleri": {
     "Glasgow": "02:03",
-    "Wigtown": "02:29"
+    "Wigtown": "04:02"
   }
 }
