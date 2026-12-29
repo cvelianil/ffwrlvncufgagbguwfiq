@@ -1,7 +1,36 @@
 {
-  "son_guncelleme": "2026-12-29 05:58",
-  "rapor_tarihi": "2026-12-28",
+  "son_guncelleme": "2026-12-29 21:33",
+  "rapor_tarihi": "2026-12-29",
   "limanlar": [
+    {
+      "kasaba": "Ardencaple",
+      "sancak": "County of Glasgow",
+      "sef": "Atreides",
+      "akce": 646.08,
+      "agirlik": 0,
+      "esyalar": [
+        {
+          "isim": "Kova",
+          "adet": 1
+        },
+        {
+          "isim": "Külçe Demir",
+          "adet": 15
+        },
+        {
+          "isim": "Taş",
+          "adet": 5
+        },
+        {
+          "isim": "Tomruk Odun",
+          "adet": 27
+        },
+        {
+          "isim": "Çubuk Kil",
+          "adet": 1
+        }
+      ]
+    },
     {
       "kasaba": "Stirling",
       "sancak": "County of Glasgow",
