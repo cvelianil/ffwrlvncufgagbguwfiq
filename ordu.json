@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-29 23:16",
+  "son_guncelleme": "2026-12-29 23:30",
   "rapor_tarihi": "2026-12-29",
   "onceki_tarih": "2026-12-28",
   "ordular": [
@@ -47,20 +47,17 @@
       "komutan": "Kazasker: Mavisari",
       "durum": "Şehir Dışında",
       "ham_durum": "Ordu, Şehir kapılarına dayandı.",
-      "alim_modu": false,
-      "danisman": false,
+      "alim_modu": null,
+      "danisman": null,
       "danisman_puan": null,
       "danisman_maas": "",
-      "komutan_login": "mavisari",
+      "komutan_login": "",
       "degisim": "ayni",
       "onceki_kasaba": "Stirling",
       "onceki_durum": "Şehir Dışında",
-      "son_gecis": {
-        "tarih": "2026-12-28",
-        "tur": "yeni",
-        "onceki_kasaba": "",
-        "onceki_durum": ""
-      }
+      "anlik_saat": "23:27",
+      "sabah_kasaba": "Stirling",
+      "sabah_durum": "Şehir Dışında"
     },
     {
       "ad": "Wigtown",
@@ -89,6 +86,7 @@
   "nobet_saatleri": {
     "Girvan": "23:14",
     "Glasgow": "22:07",
+    "Stirling": "23:27",
     "Wigtown": "23:06"
   }
 }
