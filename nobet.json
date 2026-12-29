@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-29 04:05",
+  "son_guncelleme": "2026-12-29 04:15",
   "tarih": "2026-12-28",
   "aralik_dk": 150,
   "kontroller": [
@@ -180,6 +180,96 @@
         }
       ],
       "farklar": []
+    },
+    {
+      "kasaba": "Girvan",
+      "saat": "04:13",
+      "saat_tam": "2026-12-29T04:13:15",
+      "ordu_okundu": true,
+      "ordular": [
+        {
+          "ad": "Highlands Blacksquirrells",
+          "kasaba": "Girvan",
+          "komutan": "Kazasker: Berengario",
+          "durum": "Şehir İçinde",
+          "ham_durum": "Ordu şehirde"
+        }
+      ],
+      "gruplar": [
+        {
+          "id": "3966968",
+          "tur": "Silahlı Grup",
+          "lider": "allan.saltwater",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6303233",
+          "tur": "Silahlı Grup",
+          "lider": "couston",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6220626",
+          "tur": "Silahlı Grup",
+          "lider": "davlin",
+          "uyeler": [],
+          "katilim": "Yetki Dahilinde"
+        },
+        {
+          "id": "6287617",
+          "tur": "Silahlı Grup",
+          "lider": "flaminia",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6335084",
+          "tur": "Silahlı Grup",
+          "lider": "follador",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6274973",
+          "tur": "Silahlı Grup",
+          "lider": "gallorini",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6258867",
+          "tur": "Silahlı Grup",
+          "lider": "gianfredo",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6305741",
+          "tur": "Silahlı Grup",
+          "lider": "rhosyn",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6329509",
+          "tur": "Silahlı Grup",
+          "lider": "riomax",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6324697",
+          "tur": "Silahlı Grup",
+          "lider": "rosalina_",
+          "uyeler": [
+            "mandarina"
+          ],
+          "katilim": "Serbest Katılım"
+        }
+      ],
+      "farklar": []
     }
   ],
   "son_durum": {
@@ -257,6 +347,94 @@
           "tur": "Silahlı Grup",
           "lider": "izaskun",
           "uyeler": [],
+          "katilim": "Serbest Katılım"
+        }
+      ]
+    },
+    "Girvan": {
+      "saat": "04:13",
+      "saat_tam": "2026-12-29T04:13:15",
+      "ordu_okundu": true,
+      "ordular": [
+        {
+          "ad": "Highlands Blacksquirrells",
+          "kasaba": "Girvan",
+          "komutan": "Kazasker: Berengario",
+          "durum": "Şehir İçinde",
+          "ham_durum": "Ordu şehirde"
+        }
+      ],
+      "gruplar": [
+        {
+          "id": "3966968",
+          "tur": "Silahlı Grup",
+          "lider": "allan.saltwater",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6303233",
+          "tur": "Silahlı Grup",
+          "lider": "couston",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6220626",
+          "tur": "Silahlı Grup",
+          "lider": "davlin",
+          "uyeler": [],
+          "katilim": "Yetki Dahilinde"
+        },
+        {
+          "id": "6287617",
+          "tur": "Silahlı Grup",
+          "lider": "flaminia",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6335084",
+          "tur": "Silahlı Grup",
+          "lider": "follador",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6274973",
+          "tur": "Silahlı Grup",
+          "lider": "gallorini",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6258867",
+          "tur": "Silahlı Grup",
+          "lider": "gianfredo",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6305741",
+          "tur": "Silahlı Grup",
+          "lider": "rhosyn",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6329509",
+          "tur": "Silahlı Grup",
+          "lider": "riomax",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6324697",
+          "tur": "Silahlı Grup",
+          "lider": "rosalina_",
+          "uyeler": [
+            "mandarina"
+          ],
           "katilim": "Serbest Katılım"
         }
       ]
