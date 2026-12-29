@@ -1843,6 +1843,103 @@
    ],
    "saat": "23:06",
    "saat_tam": "2026-12-29T23:06:53"
+  },
+  {
+   "farklar": [],
+   "gruplar": [
+    {
+     "id": "3966968",
+     "katilim": "Serbest Katılım",
+     "lider": "allan.saltwater",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    },
+    {
+     "id": "6303233",
+     "katilim": "Serbest Katılım",
+     "lider": "couston",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    },
+    {
+     "id": "6220626",
+     "katilim": "Yetki Dahilinde",
+     "lider": "davlin",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    },
+    {
+     "id": "6287617",
+     "katilim": "Serbest Katılım",
+     "lider": "flaminia",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    },
+    {
+     "id": "6335084",
+     "katilim": "Serbest Katılım",
+     "lider": "follador",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    },
+    {
+     "id": "6274973",
+     "katilim": "Serbest Katılım",
+     "lider": "gallorini",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    },
+    {
+     "id": "6258867",
+     "katilim": "Serbest Katılım",
+     "lider": "gianfredo",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    },
+    {
+     "id": "6305741",
+     "katilim": "Serbest Katılım",
+     "lider": "rhosyn",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    },
+    {
+     "id": "6329509",
+     "katilim": "Serbest Katılım",
+     "lider": "riomax",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    },
+    {
+     "id": "6324697",
+     "katilim": "Serbest Katılım",
+     "lider": "rosalina_",
+     "tur": "Silahlı Grup",
+     "uyeler": [
+      "mandarina"
+     ]
+    },
+    {
+     "id": "6366507",
+     "katilim": "Yetki Dahilinde",
+     "lider": "whisperbane",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    }
+   ],
+   "kasaba": "Girvan",
+   "ordu_okundu": true,
+   "ordular": [
+    {
+     "ad": "Highlands Blacksquirrells",
+     "durum": "Şehir İçinde",
+     "ham_durum": "Ordu şehirde",
+     "kasaba": "Girvan",
+     "komutan": "Kazasker: Berengario"
+    }
+   ],
+   "saat": "23:14",
+   "saat_tam": "2026-12-29T23:14:36"
   }
  ],
  "onceki_taranmayan": [],
