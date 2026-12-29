@@ -1,153 +1,351 @@
 {
-  "son_guncelleme": "2026-12-29 05:58",
+  "son_guncelleme": "2026-12-29 21:33",
   "gun_sayisi": 6,
-  "ilk_gun": "2026-12-23",
-  "son_gun": "2026-12-28",
+  "ilk_gun": "2026-12-24",
+  "son_gun": "2026-12-29",
   "kayitlar": [
     {
-      "karakter": "duron.fr24",
-      "su_anki_konum": "İngiltere yolu",
+      "karakter": "william_turner",
+      "su_anki_konum": "Girvan",
       "rota": [
         {
-          "konum": "Wigtown",
-          "tarih": "2026-12-23"
-        },
-        {
           "konum": "Kirkcudbright",
-          "tarih": "2026-12-24"
+          "tarih": "2026-12-27"
         },
         {
-          "konum": "İngiltere yolu",
+          "konum": "Wigtown",
           "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Girvan",
+          "tarih": "2026-12-29"
         }
       ],
       "hareket_sayisi": 2,
       "gunluk": [
         {
-          "tarih": "2026-12-23",
-          "konum": "Wigtown"
-        },
-        {
-          "tarih": "2026-12-24",
-          "konum": "Kirkcudbright"
-        },
-        {
-          "tarih": "2026-12-25",
+          "tarih": "2026-12-27",
           "konum": "Kirkcudbright"
         },
         {
           "tarih": "2026-12-28",
-          "konum": "İngiltere yolu"
+          "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Girvan"
         }
       ],
       "durum": ""
     },
     {
-      "karakter": "mariceleste",
-      "su_anki_konum": "İngiltere yolu",
+      "karakter": "adrah",
+      "su_anki_konum": "Wigtown",
       "rota": [
-        {
-          "konum": "Wigtown",
-          "tarih": "2026-12-23"
-        },
-        {
-          "konum": "Kirkcudbright",
-          "tarih": "2026-12-24"
-        },
-        {
-          "konum": "İngiltere yolu",
-          "tarih": "2026-12-28"
-        }
-      ],
-      "hareket_sayisi": 2,
-      "gunluk": [
-        {
-          "tarih": "2026-12-23",
-          "konum": "Wigtown"
-        },
-        {
-          "tarih": "2026-12-24",
-          "konum": "Kirkcudbright"
-        },
-        {
-          "tarih": "2026-12-25",
-          "konum": "Kirkcudbright"
-        },
-        {
-          "tarih": "2026-12-28",
-          "konum": "İngiltere yolu"
-        }
-      ],
-      "durum": ""
-    },
-    {
-      "karakter": "propatrick",
-      "su_anki_konum": "İngiltere yolu",
-      "rota": [
-        {
-          "konum": "Wigtown",
-          "tarih": "2026-12-23"
-        },
-        {
-          "konum": "Kirkcudbright",
-          "tarih": "2026-12-24"
-        },
-        {
-          "konum": "İngiltere yolu",
-          "tarih": "2026-12-28"
-        }
-      ],
-      "hareket_sayisi": 2,
-      "gunluk": [
-        {
-          "tarih": "2026-12-23",
-          "konum": "Wigtown"
-        },
-        {
-          "tarih": "2026-12-24",
-          "konum": "Kirkcudbright"
-        },
-        {
-          "tarih": "2026-12-25",
-          "konum": "Kirkcudbright"
-        },
-        {
-          "tarih": "2026-12-28",
-          "konum": "İngiltere yolu"
-        }
-      ],
-      "durum": ""
-    },
-    {
-      "karakter": "victor02",
-      "su_anki_konum": "Şehir Dışı",
-      "rota": [
-        {
-          "konum": "Kirkcudbright",
-          "tarih": "2026-12-23"
-        },
-        {
-          "konum": "Wigtown",
-          "tarih": "2026-12-24"
-        },
         {
           "konum": "Şehir Dışı",
           "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
         }
       ],
-      "hareket_sayisi": 2,
+      "hareket_sayisi": 1,
       "gunluk": [
-        {
-          "tarih": "2026-12-23",
-          "konum": "Kirkcudbright"
-        },
-        {
-          "tarih": "2026-12-24",
-          "konum": "Wigtown"
-        },
         {
           "tarih": "2026-12-28",
           "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "argaios",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "asagrim",
+      "su_anki_konum": "Whithorn",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Whithorn",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Whithorn"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "bafetimbi",
+      "su_anki_konum": "Stirling",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Stirling",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Stirling"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "batrakov",
+      "su_anki_konum": "Girvan",
+      "rota": [
+        {
+          "konum": "Glasgow-Girvan arası",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Girvan",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Glasgow-Girvan arası"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Girvan"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "beloz",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "betmen",
+      "su_anki_konum": "Ardencaple",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Ardencaple",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Ardencaple"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "catapult",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "chihla",
+      "su_anki_konum": "Whithorn",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Whithorn",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Whithorn"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "coptik",
+      "su_anki_konum": "Glasgow",
+      "rota": [
+        {
+          "konum": "Glasgow-Girvan arası",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Glasgow",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Glasgow-Girvan arası"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Glasgow"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "davoss",
+      "su_anki_konum": "Glasgow",
+      "rota": [
+        {
+          "konum": "Glasgow-Girvan arası",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Glasgow",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Glasgow-Girvan arası"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Glasgow"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "deadclaw",
+      "su_anki_konum": "Ardencaple",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Ardencaple",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Ardencaple"
         }
       ],
       "durum": ""
@@ -158,7 +356,7 @@
       "rota": [
         {
           "konum": "Wigtown",
-          "tarih": "2026-12-23"
+          "tarih": "2026-12-27"
         },
         {
           "konum": "İnzivada",
@@ -168,15 +366,127 @@
       "hareket_sayisi": 1,
       "gunluk": [
         {
-          "tarih": "2026-12-23",
-          "konum": "Wigtown"
-        },
-        {
           "tarih": "2026-12-27",
           "konum": "Wigtown"
         },
         {
           "tarih": "2026-12-28",
+          "konum": "İnzivada"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "İnzivada"
+        }
+      ],
+      "durum": "İnzivada"
+    },
+    {
+      "karakter": "duncan_little",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "duron.fr24",
+      "su_anki_konum": "İngiltere yolu",
+      "rota": [
+        {
+          "konum": "Kirkcudbright",
+          "tarih": "2026-12-24"
+        },
+        {
+          "konum": "İngiltere yolu",
+          "tarih": "2026-12-28"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-24",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-25",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-28",
+          "konum": "İngiltere yolu"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "İngiltere yolu"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "elcamino",
+      "su_anki_konum": "Glasgow",
+      "rota": [
+        {
+          "konum": "Glasgow-Girvan arası",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Glasgow",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Glasgow-Girvan arası"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Glasgow"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "elhy.jane",
+      "su_anki_konum": "İnzivada",
+      "rota": [
+        {
+          "konum": "Whithorn",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "İnzivada",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Whithorn"
+        },
+        {
+          "tarih": "2026-12-29",
           "konum": "İnzivada"
         }
       ],
@@ -188,7 +498,7 @@
       "rota": [
         {
           "konum": "Wigtown",
-          "tarih": "2026-12-23"
+          "tarih": "2026-12-24"
         },
         {
           "konum": "Şehir Dışı",
@@ -198,16 +508,690 @@
       "hareket_sayisi": 1,
       "gunluk": [
         {
-          "tarih": "2026-12-23",
-          "konum": "Wigtown"
-        },
-        {
           "tarih": "2026-12-24",
           "konum": "Wigtown"
         },
         {
           "tarih": "2026-12-28",
           "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Şehir Dışı"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "flantastic",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "freshh",
+      "su_anki_konum": "Ardencaple",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Ardencaple",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Ardencaple"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "gabriel.john",
+      "su_anki_konum": "Kirkcudbright",
+      "rota": [
+        {
+          "konum": "İngiltere yolu",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Kirkcudbright",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "İngiltere yolu"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Kirkcudbright"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "grimwarden",
+      "su_anki_konum": "Girvan",
+      "rota": [
+        {
+          "konum": "Glasgow-Girvan arası",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Girvan",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Glasgow-Girvan arası"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Girvan"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "helsinkii",
+      "su_anki_konum": "Stirling",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Stirling",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Stirling"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "hiriluk",
+      "su_anki_konum": "Ardencaple",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Ardencaple",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Ardencaple"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "ironfoot",
+      "su_anki_konum": "Ardencaple",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Ardencaple",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Ardencaple"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "jameika",
+      "su_anki_konum": "Glasgow",
+      "rota": [
+        {
+          "konum": "Glasgow-Girvan arası",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Glasgow",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Glasgow-Girvan arası"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Glasgow"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "jarg",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "jeday",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "kangor",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Kirkcudbright",
+          "tarih": "2026-12-24"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-24",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-25",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-26",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-27",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-28",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "kargath",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "lalenia",
+      "su_anki_konum": "Stirling",
+      "rota": [
+        {
+          "konum": "Glasgow",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Stirling",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Glasgow"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Stirling"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "liontas",
+      "su_anki_konum": "Whithorn",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Whithorn",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Whithorn"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "loren.zo.",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Girvan",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Girvan"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "lumberjack",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Kirkcudbright",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "lysanthra",
+      "su_anki_konum": "İnzivada",
+      "rota": [
+        {
+          "konum": "Whithorn",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "İnzivada",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Whithorn"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "İnzivada"
+        }
+      ],
+      "durum": "İnzivada"
+    },
+    {
+      "karakter": "mariceleste",
+      "su_anki_konum": "İngiltere yolu",
+      "rota": [
+        {
+          "konum": "Kirkcudbright",
+          "tarih": "2026-12-24"
+        },
+        {
+          "konum": "İngiltere yolu",
+          "tarih": "2026-12-28"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-24",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-25",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-28",
+          "konum": "İngiltere yolu"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "İngiltere yolu"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "mendor",
+      "su_anki_konum": "Whithorn",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Whithorn",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Whithorn"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "mirsine",
+      "su_anki_konum": "Whithorn",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Whithorn",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Whithorn"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "nihilant",
+      "su_anki_konum": "Ardencaple",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Ardencaple",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Ardencaple"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "nojiko",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "noumama",
+      "su_anki_konum": "Whithorn",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Whithorn",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Whithorn"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "odar",
+      "su_anki_konum": "Ardencaple",
+      "rota": [
+        {
+          "konum": "Glasgow",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Ardencaple",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Glasgow"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Ardencaple"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "olivery",
+      "su_anki_konum": "Ardencaple",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Ardencaple",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Ardencaple"
         }
       ],
       "durum": ""
@@ -234,32 +1218,122 @@
         {
           "tarih": "2026-12-28",
           "konum": "Glasgow"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Glasgow"
         }
       ],
       "durum": ""
     },
     {
-      "karakter": "redd.",
-      "su_anki_konum": "Şehir Dışı",
+      "karakter": "philippos.b",
+      "su_anki_konum": "Whithorn",
       "rota": [
         {
-          "konum": "Wigtown",
-          "tarih": "2026-12-23"
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
         },
         {
-          "konum": "Şehir Dışı",
+          "konum": "Whithorn",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Whithorn"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "propatrick",
+      "su_anki_konum": "İngiltere yolu",
+      "rota": [
+        {
+          "konum": "Kirkcudbright",
+          "tarih": "2026-12-24"
+        },
+        {
+          "konum": "İngiltere yolu",
           "tarih": "2026-12-28"
         }
       ],
       "hareket_sayisi": 1,
       "gunluk": [
         {
-          "tarih": "2026-12-23",
-          "konum": "Wigtown"
+          "tarih": "2026-12-24",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-25",
+          "konum": "Kirkcudbright"
         },
         {
           "tarih": "2026-12-28",
+          "konum": "İngiltere yolu"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "İngiltere yolu"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "ranrok",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
           "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "rashford",
+      "su_anki_konum": "Glasgow",
+      "rota": [
+        {
+          "konum": "Glasgow-Girvan arası",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Glasgow",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Glasgow-Girvan arası"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Glasgow"
         }
       ],
       "durum": ""
@@ -270,7 +1344,7 @@
       "rota": [
         {
           "konum": "Ardencaple",
-          "tarih": "2026-12-23"
+          "tarih": "2026-12-24"
         },
         {
           "konum": "Şehir Dışı",
@@ -279,10 +1353,6 @@
       ],
       "hareket_sayisi": 1,
       "gunluk": [
-        {
-          "tarih": "2026-12-23",
-          "konum": "Ardencaple"
-        },
         {
           "tarih": "2026-12-24",
           "konum": "Ardencaple"
@@ -294,6 +1364,160 @@
         {
           "tarih": "2026-12-28",
           "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Şehir Dışı"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "robiot",
+      "su_anki_konum": "Ardencaple",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Ardencaple",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Ardencaple"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "robison",
+      "su_anki_konum": "Ardencaple",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Ardencaple",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Ardencaple"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "rondrian",
+      "su_anki_konum": "Arafta",
+      "rota": [
+        {
+          "konum": "Kirkcudbright",
+          "tarih": "2026-12-24"
+        },
+        {
+          "konum": "Arafta",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-24",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-25",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-26",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-27",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-28",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Arafta"
+        }
+      ],
+      "durum": "Arafta"
+    },
+    {
+      "karakter": "sciascia",
+      "su_anki_konum": "Girvan",
+      "rota": [
+        {
+          "konum": "Glasgow-Girvan arası",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Girvan",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Glasgow-Girvan arası"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Girvan"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "seldomseen",
+      "su_anki_konum": "Stirling",
+      "rota": [
+        {
+          "konum": "Ardencaple",
+          "tarih": "2026-12-25"
+        },
+        {
+          "konum": "Stirling",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-25",
+          "konum": "Ardencaple"
+        },
+        {
+          "tarih": "2026-12-28",
+          "konum": "Ardencaple"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Stirling"
         }
       ],
       "durum": ""
@@ -304,7 +1528,7 @@
       "rota": [
         {
           "konum": "Ardencaple",
-          "tarih": "2026-12-23"
+          "tarih": "2026-12-24"
         },
         {
           "konum": "Girvan",
@@ -314,42 +1538,306 @@
       "hareket_sayisi": 1,
       "gunluk": [
         {
-          "tarih": "2026-12-23",
-          "konum": "Ardencaple"
-        },
-        {
           "tarih": "2026-12-24",
           "konum": "Ardencaple"
         },
         {
           "tarih": "2026-12-28",
           "konum": "Girvan"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Girvan"
         }
       ],
       "durum": ""
     },
     {
-      "karakter": "william_turner",
+      "karakter": "sorchadusk",
       "su_anki_konum": "Wigtown",
       "rota": [
         {
-          "konum": "Kirkcudbright",
-          "tarih": "2026-12-27"
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
         },
         {
           "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "tantalos",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "tommytara",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "tortugal",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "typhoonn",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "victor02",
+      "su_anki_konum": "Şehir Dışı",
+      "rota": [
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-24"
+        },
+        {
+          "konum": "Şehir Dışı",
           "tarih": "2026-12-28"
         }
       ],
       "hareket_sayisi": 1,
       "gunluk": [
         {
-          "tarih": "2026-12-27",
-          "konum": "Kirkcudbright"
+          "tarih": "2026-12-24",
+          "konum": "Wigtown"
         },
         {
           "tarih": "2026-12-28",
-          "konum": "Wigtown"
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Şehir Dışı"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "warda",
+      "su_anki_konum": "Stirling",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Stirling",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Stirling"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "whisperbane",
+      "su_anki_konum": "Girvan",
+      "rota": [
+        {
+          "konum": "Glasgow-Girvan arası",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Girvan",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Glasgow-Girvan arası"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Girvan"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "wolfgangg",
+      "su_anki_konum": "Whithorn",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Whithorn",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Whithorn"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "xxavierr",
+      "su_anki_konum": "Glasgow",
+      "rota": [
+        {
+          "konum": "Glasgow-Girvan arası",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Glasgow",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Glasgow-Girvan arası"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Glasgow"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "zehneya",
+      "su_anki_konum": "Glasgow",
+      "rota": [
+        {
+          "konum": "Glasgow-Girvan arası",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Glasgow",
+          "tarih": "2026-12-29"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Glasgow-Girvan arası"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Glasgow"
         }
       ],
       "durum": ""
@@ -366,9 +1854,714 @@
       "aile": "",
       "kayit_tarihi": "25 Mart 2026",
       "kayit_donemi": "2026-03"
+    },
+    {
+      "karakter": "elhy.jane",
+      "durum": "İnzivada",
+      "giris_tarihi": "2026-12-29",
+      "son_kasaba": "Whithorn",
+      "profil_konum": "Whithorn",
+      "son_giris": "28 Aralık 2026",
+      "aile": "",
+      "kayit_tarihi": "29 Haziran 2019",
+      "kayit_donemi": "2019-06"
+    },
+    {
+      "karakter": "lysanthra",
+      "durum": "İnzivada",
+      "giris_tarihi": "2026-12-29",
+      "son_kasaba": "Whithorn",
+      "profil_konum": "Whithorn",
+      "son_giris": "29 Aralık 2026",
+      "aile": "",
+      "kayit_tarihi": "14 Ekim 2014",
+      "kayit_donemi": "2014-10"
+    },
+    {
+      "karakter": "rondrian",
+      "durum": "Arafta",
+      "giris_tarihi": "2026-12-29",
+      "son_kasaba": "Kirkcudbright",
+      "profil_konum": "Kirkcudbright",
+      "son_giris": "14 Aralık 2026",
+      "aile": "",
+      "kayit_tarihi": "07 Temmuz 2013",
+      "kayit_donemi": "2013-07"
     }
   ],
   "donusler": [
+    {
+      "karakter": "zehneya",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Glasgow",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "xxavierr",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Glasgow",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "wolfgangg",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Whithorn",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "whisperbane",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Girvan",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "warda",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Stirling",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "typhoonn",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Wigtown",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "tortugal",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Wigtown",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "tommytara",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Wigtown",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "tantalos",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Wigtown",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "sorchadusk",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Wigtown",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "sciascia",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Girvan",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "robison",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Ardencaple",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "robiot",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Ardencaple",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "rashford",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Glasgow",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "ranrok",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Wigtown",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "philippos.b",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Whithorn",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "olivery",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Ardencaple",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "noumama",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Whithorn",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "nojiko",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Wigtown",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "nihilant",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Ardencaple",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "mirsine",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Whithorn",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "mendor",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Whithorn",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "liontas",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Whithorn",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "kargath",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Wigtown",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "jeday",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Wigtown",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "jarg",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Wigtown",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "jameika",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Glasgow",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "ironfoot",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Ardencaple",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "hiriluk",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Ardencaple",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "helsinkii",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Stirling",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "grimwarden",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Girvan",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "gabriel.john",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Kirkcudbright",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "freshh",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Ardencaple",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "flantastic",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Wigtown",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "elcamino",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Glasgow",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "duncan_little",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Wigtown",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "deadclaw",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Ardencaple",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "davoss",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Glasgow",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "coptik",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Glasgow",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "chihla",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Whithorn",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "catapult",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Wigtown",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "betmen",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Ardencaple",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "beloz",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Wigtown",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "batrakov",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Girvan",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "bafetimbi",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Stirling",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "asagrim",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Whithorn",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "argaios",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Wigtown",
+      "kalinan_gun": ""
+    },
+    {
+      "karakter": "adrah",
+      "durum": "İnzivadan dönmüş (tahmini)",
+      "giris_tarihi": "",
+      "son_kasaba": "",
+      "profil_konum": "",
+      "son_giris": "",
+      "aile": "",
+      "kayit_tarihi": "",
+      "kayit_donemi": "",
+      "cikis_tarihi": "2026-12-29",
+      "donus_kasaba": "Wigtown",
+      "kalinan_gun": ""
+    },
     {
       "karakter": "zaniolo",
       "durum": "İnzivadan dönmüş (tahmini)",
@@ -1294,20 +3487,6 @@
       "kalinan_gun": ""
     },
     {
-      "karakter": "lysanthra",
-      "durum": "İnzivadan dönmüş (tahmini)",
-      "giris_tarihi": "",
-      "son_kasaba": "",
-      "profil_konum": "",
-      "son_giris": "",
-      "aile": "",
-      "kayit_tarihi": "",
-      "kayit_donemi": "",
-      "cikis_tarihi": "2026-12-28",
-      "donus_kasaba": "Whithorn",
-      "kalinan_gun": ""
-    },
-    {
       "karakter": "lumberjack",
       "durum": "İnzivadan dönmüş (tahmini)",
       "giris_tarihi": "",
@@ -1967,20 +4146,6 @@
     },
     {
       "karakter": "elle.campbell",
-      "durum": "İnzivadan dönmüş (tahmini)",
-      "giris_tarihi": "",
-      "son_kasaba": "",
-      "profil_konum": "",
-      "son_giris": "",
-      "aile": "",
-      "kayit_tarihi": "",
-      "kayit_donemi": "",
-      "cikis_tarihi": "2026-12-28",
-      "donus_kasaba": "Whithorn",
-      "kalinan_gun": ""
-    },
-    {
-      "karakter": "elhy.jane",
       "durum": "İnzivadan dönmüş (tahmini)",
       "giris_tarihi": "",
       "son_kasaba": "",
@@ -2756,7 +4921,7 @@
       "kisi2": "lannnister",
       "eslesme_sayisi": 0,
       "tam_eslesme": 0,
-      "skor": 46,
+      "skor": 50,
       "degerlendirme": "Orta",
       "ortak_donemler": [],
       "aile1": "",
@@ -2766,12 +4931,124 @@
       "ayni_aile": false,
       "ayni_kayit_donemi": false,
       "kayit_fark_gun": null,
-      "grup_bagi": "AYNI GRUPTA yer aldılar (Silahlı Grup (lider: gumus))",
+      "grup_bagi": "AYNI GRUPTA yer aldılar (Silahlı Grup (lider: gumus)); 2 ayrı gün aynı grupta görüldüler",
       "gerekceler": [
         "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)",
-        "AYNI GRUPTA yer aldılar (Silahlı Grup (lider: gumus))"
+        "AYNI GRUPTA yer aldılar (Silahlı Grup (lider: gumus)); 2 ayrı gün aynı grupta görüldüler"
       ],
-      "aciklama": "gumus ile lannnister: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini); AYNI GRUPTA yer aldılar (Silahlı Grup (lider: gumus)). İnziva dönemleri: ."
+      "aciklama": "gumus ile lannnister: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini); AYNI GRUPTA yer aldılar (Silahlı Grup (lider: gumus)); 2 ayrı gün aynı grupta görüldüler. İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "elhy.jane",
+      "kisi2": "lysanthra",
+      "eslesme_sayisi": 1,
+      "tam_eslesme": 0,
+      "skor": 44,
+      "degerlendirme": "Orta",
+      "ortak_donemler": [
+        {
+          "giris": "2026-12-29",
+          "giris2": "2026-12-29",
+          "giris_fark": 0,
+          "cikis": "",
+          "cikis2": "",
+          "ayni_cikis": false,
+          "cikis_fark": null,
+          "ayni_donus_kasabasi": false,
+          "ayni_cikis_kasabasi": true,
+          "donus_kasaba": "",
+          "kalinan_gun_a": "",
+          "kalinan_gun_b": "",
+          "tam": false
+        }
+      ],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "29 Haziran 2019",
+      "kayit2": "14 Ekim 2014",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": 1719,
+      "grup_bagi": "",
+      "gerekceler": [
+        "AYNI GÜN inzivaya geçtiler",
+        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "elhy.jane ile lysanthra: AYNI GÜN inzivaya geçtiler; aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: 2026-12-29 → (hâlâ inzivada)."
+    },
+    {
+      "kisi1": "devon.",
+      "kisi2": "elhy.jane",
+      "eslesme_sayisi": 1,
+      "tam_eslesme": 0,
+      "skor": 21,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [
+        {
+          "giris": "2026-12-28",
+          "giris2": "2026-12-29",
+          "giris_fark": 1,
+          "cikis": "",
+          "cikis2": "",
+          "ayni_cikis": false,
+          "cikis_fark": null,
+          "ayni_donus_kasabasi": false,
+          "ayni_cikis_kasabasi": false,
+          "donus_kasaba": "",
+          "kalinan_gun_a": "",
+          "kalinan_gun_b": "",
+          "tam": false
+        }
+      ],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "25 Mart 2026",
+      "kayit2": "29 Haziran 2019",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": 2461,
+      "grup_bagi": "",
+      "gerekceler": [
+        "1 gün arayla inzivaya geçtiler"
+      ],
+      "aciklama": "devon. ile elhy.jane: 1 gün arayla inzivaya geçtiler. İnziva dönemleri: 2026-12-28 → (hâlâ inzivada)."
+    },
+    {
+      "kisi1": "devon.",
+      "kisi2": "lysanthra",
+      "eslesme_sayisi": 1,
+      "tam_eslesme": 0,
+      "skor": 21,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [
+        {
+          "giris": "2026-12-28",
+          "giris2": "2026-12-29",
+          "giris_fark": 1,
+          "cikis": "",
+          "cikis2": "",
+          "ayni_cikis": false,
+          "cikis_fark": null,
+          "ayni_donus_kasabasi": false,
+          "ayni_cikis_kasabasi": false,
+          "donus_kasaba": "",
+          "kalinan_gun_a": "",
+          "kalinan_gun_b": "",
+          "tam": false
+        }
+      ],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "25 Mart 2026",
+      "kayit2": "14 Ekim 2014",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": 4180,
+      "grup_bagi": "",
+      "gerekceler": [
+        "1 gün arayla inzivaya geçtiler"
+      ],
+      "aciklama": "devon. ile lysanthra: 1 gün arayla inzivaya geçtiler. İnziva dönemleri: 2026-12-28 → (hâlâ inzivada)."
     },
     {
       "kisi1": ".lilith",
@@ -3897,7 +6174,7 @@
       "aile1": "",
       "aile2": "",
       "kayit1": "",
-      "kayit2": "",
+      "kayit2": "29 Haziran 2019",
       "ayni_aile": false,
       "ayni_kayit_donemi": false,
       "kayit_fark_gun": null,
@@ -4926,7 +7203,7 @@
       "aile1": "",
       "aile2": "",
       "kayit1": "",
-      "kayit2": "",
+      "kayit2": "14 Ekim 2014",
       "ayni_aile": false,
       "ayni_kayit_donemi": false,
       "kayit_fark_gun": null,
@@ -7425,7 +9702,7 @@
       "aile1": "",
       "aile2": "",
       "kayit1": "",
-      "kayit2": "",
+      "kayit2": "29 Haziran 2019",
       "ayni_aile": false,
       "ayni_kayit_donemi": false,
       "kayit_fark_gun": null,
@@ -8454,7 +10731,7 @@
       "aile1": "",
       "aile2": "",
       "kayit1": "",
-      "kayit2": "",
+      "kayit2": "14 Ekim 2014",
       "ayni_aile": false,
       "ayni_kayit_donemi": false,
       "kayit_fark_gun": null,
@@ -9851,6 +12128,993 @@
       "aciklama": "adonias ile zaniolo: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
     },
     {
+      "kisi1": "adrah",
+      "kisi2": "argaios",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile argaios: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "asagrim",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile asagrim: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "bafetimbi",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile bafetimbi: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "batrakov",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile batrakov: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "beloz",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile beloz: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "betmen",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile betmen: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "catapult",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile catapult: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "chihla",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile chihla: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "coptik",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile coptik: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "davoss",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile davoss: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "deadclaw",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile deadclaw: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "duncan_little",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile duncan_little: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "elcamino",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile elcamino: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "flantastic",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile flantastic: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "freshh",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile freshh: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "gabriel.john",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile gabriel.john: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "grimwarden",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile grimwarden: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "helsinkii",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile helsinkii: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "hiriluk",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile hiriluk: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "ironfoot",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile ironfoot: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "jameika",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile jameika: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "jarg",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile jarg: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "jeday",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile jeday: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "kargath",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile kargath: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "liontas",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile liontas: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "mendor",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile mendor: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "mirsine",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile mirsine: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "nihilant",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile nihilant: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "nojiko",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile nojiko: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "noumama",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile noumama: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "olivery",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile olivery: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "philippos.b",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile philippos.b: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "ranrok",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile ranrok: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "rashford",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile rashford: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "robiot",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile robiot: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "robison",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile robison: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "sciascia",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile sciascia: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "sorchadusk",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile sorchadusk: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "tantalos",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile tantalos: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "tommytara",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile tommytara: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "tortugal",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile tortugal: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "typhoonn",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile typhoonn: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "warda",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile warda: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "whisperbane",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile whisperbane: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "wolfgangg",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile wolfgangg: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "xxavierr",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile xxavierr: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
+      "kisi1": "adrah",
+      "kisi2": "zehneya",
+      "eslesme_sayisi": 0,
+      "tam_eslesme": 0,
+      "skor": 16,
+      "degerlendirme": "Zayıf",
+      "ortak_donemler": [],
+      "aile1": "",
+      "aile2": "",
+      "kayit1": "",
+      "kayit2": "",
+      "ayni_aile": false,
+      "ayni_kayit_donemi": false,
+      "kayit_fark_gun": null,
+      "grup_bagi": "",
+      "gerekceler": [
+        "aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini)"
+      ],
+      "aciklama": "adrah ile zehneya: aynı gün (2026-12-29) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
+    },
+    {
       "kisi1": "adria_m",
       "kisi2": "aife",
       "eslesme_sayisi": 0,
@@ -10932,7 +14196,7 @@
       "aile1": "",
       "aile2": "",
       "kayit1": "",
-      "kayit2": "",
+      "kayit2": "29 Haziran 2019",
       "ayni_aile": false,
       "ayni_kayit_donemi": false,
       "kayit_fark_gun": null,
@@ -11961,7 +15225,7 @@
       "aile1": "",
       "aile2": "",
       "kayit1": "",
-      "kayit2": "",
+      "kayit2": "14 Ekim 2014",
       "ayni_aile": false,
       "ayni_kayit_donemi": false,
       "kayit_fark_gun": null,
@@ -12201,1059 +15465,24 @@
         "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
       ],
       "aciklama": "adria_m ile michael_osterna: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "millady",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile millady: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "mimozay",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile mimozay: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "misby_haven",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile misby_haven: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "mohikan01",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile mohikan01: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "mollflanders",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile mollflanders: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "morvyn_james",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile morvyn_james: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "mr_crow",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile mr_crow: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "narses",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile narses: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "nessa_liah",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile nessa_liah: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "nightshader",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile nightshader: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "ningauble",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile ningauble: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "nonews",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile nonews: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "odar",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile odar: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "odigan",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile odigan: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "parlan",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile parlan: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "partofus",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile partofus: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "penaldo",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile penaldo: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "pict",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile pict: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "pontiac_bandit",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile pontiac_bandit: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "ragehammer.",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile ragehammer.: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "regan",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile regan: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "reign7008",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile reign7008: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "rendavar",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile rendavar: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "rhosyn",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile rhosyn: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "richard12",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile richard12: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "ricordo",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile ricordo: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "salomie",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile salomie: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "sansastarkk",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile sansastarkk: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "selamnaber",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile selamnaber: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "shayle",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile shayle: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "sinthas",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile sinthas: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "smithh",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile smithh: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "spibas",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile spibas: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "sumpon",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile sumpon: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "syfer",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile syfer: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "sywardus",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile sywardus: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "tavore",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile tavore: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "tawnywhispers",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile tawnywhispers: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "thehumanist",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile thehumanist: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "tilimsan",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile tilimsan: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "torokonbi",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile torokonbi: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "torreira",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile torreira: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "trkr",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile trkr: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "tugrul_",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile tugrul_: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "tzef",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile tzef: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "unipeg",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile unipeg: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "unus",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile unus: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "valeriha",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile valeriha: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "vallourec",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile vallourec: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
-    },
-    {
-      "kisi1": "adria_m",
-      "kisi2": "vehimicelebi",
-      "eslesme_sayisi": 0,
-      "tam_eslesme": 0,
-      "skor": 16,
-      "degerlendirme": "Zayıf",
-      "ortak_donemler": [],
-      "aile1": "",
-      "aile2": "",
-      "kayit1": "",
-      "kayit2": "",
-      "ayni_aile": false,
-      "ayni_kayit_donemi": false,
-      "kayit_fark_gun": null,
-      "grup_bagi": "",
-      "gerekceler": [
-        "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)"
-      ],
-      "aciklama": "adria_m ile vehimicelebi: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini). İnziva dönemleri: ."
     }
   ],
   "multi_kumeler": [
+    {
+      "uyeler": [
+        "devon.",
+        "elhy.jane",
+        "lysanthra"
+      ],
+      "kisi_sayisi": 3,
+      "cift_sayisi": 3,
+      "en_yuksek_skor": 44,
+      "tarihler": [
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "aciklama": "3 hesap birlikte İNZİVAYA giriyor: devon., elhy.jane, lysanthra — inzivaya geçtikleri tarih(ler): 2026-12-28, 2026-12-29."
+    },
     {
       "uyeler": [
         "gumus",
@@ -13261,7 +15490,7 @@
       ],
       "kisi_sayisi": 2,
       "cift_sayisi": 1,
-      "en_yuksek_skor": 46,
+      "en_yuksek_skor": 50,
       "tarihler": [],
       "aciklama": "2 hesap birlikte İNZİVAYA giriyor: gumus, lannnister."
     }
@@ -13293,6 +15522,11 @@
       "pr": 0
     },
     {
+      "karakter": "betmen",
+      "kasaba": "Ardencaple",
+      "pr": 67
+    },
+    {
       "karakter": "blayre",
       "kasaba": "Ardencaple",
       "pr": 205
@@ -13306,6 +15540,11 @@
       "karakter": "corlea",
       "kasaba": "Ardencaple",
       "pr": 255
+    },
+    {
+      "karakter": "deadclaw",
+      "kasaba": "Ardencaple",
+      "pr": 1
     },
     {
       "karakter": "deagle",
@@ -13328,6 +15567,11 @@
       "pr": 255
     },
     {
+      "karakter": "freshh",
+      "kasaba": "Ardencaple",
+      "pr": 48
+    },
+    {
       "karakter": "gaell",
       "kasaba": "Ardencaple",
       "pr": 35
@@ -13343,9 +15587,19 @@
       "pr": 255
     },
     {
+      "karakter": "hiriluk",
+      "kasaba": "Ardencaple",
+      "pr": 26
+    },
+    {
       "karakter": "icyol",
       "kasaba": "Ardencaple",
       "pr": 255
+    },
+    {
+      "karakter": "ironfoot",
+      "kasaba": "Ardencaple",
+      "pr": 94
     },
     {
       "karakter": "j34nny",
@@ -13383,6 +15637,31 @@
       "pr": 41
     },
     {
+      "karakter": "nihilant",
+      "kasaba": "Ardencaple",
+      "pr": 59
+    },
+    {
+      "karakter": "odar",
+      "kasaba": "Ardencaple",
+      "pr": 40
+    },
+    {
+      "karakter": "olivery",
+      "kasaba": "Ardencaple",
+      "pr": 49
+    },
+    {
+      "karakter": "robiot",
+      "kasaba": "Ardencaple",
+      "pr": 53
+    },
+    {
+      "karakter": "robison",
+      "kasaba": "Ardencaple",
+      "pr": 67
+    },
+    {
       "karakter": "sanctus.",
       "kasaba": "Ardencaple",
       "pr": 81
@@ -13391,11 +15670,6 @@
       "karakter": "scottio",
       "kasaba": "Ardencaple",
       "pr": 1
-    },
-    {
-      "karakter": "seldomseen",
-      "kasaba": "Ardencaple",
-      "pr": 255
     },
     {
       "karakter": "tedy_macalpine",
@@ -13438,9 +15712,14 @@
       "pr": 255
     },
     {
+      "karakter": "batrakov",
+      "kasaba": "Girvan",
+      "pr": 2
+    },
+    {
       "karakter": "baudoin_messonier",
       "kasaba": "Girvan",
-      "pr": 34
+      "pr": 35
     },
     {
       "karakter": "berengario",
@@ -13508,6 +15787,11 @@
       "pr": 255
     },
     {
+      "karakter": "grimwarden",
+      "kasaba": "Girvan",
+      "pr": 64
+    },
+    {
       "karakter": "innara",
       "kasaba": "Girvan",
       "pr": 115
@@ -13519,11 +15803,6 @@
     },
     {
       "karakter": "kravenmidnahaed",
-      "kasaba": "Girvan",
-      "pr": 255
-    },
-    {
-      "karakter": "loren.zo.",
       "kasaba": "Girvan",
       "pr": 255
     },
@@ -13551,6 +15830,11 @@
       "karakter": "rhosyn",
       "kasaba": "Girvan",
       "pr": 255
+    },
+    {
+      "karakter": "sciascia",
+      "kasaba": "Girvan",
+      "pr": 53
     },
     {
       "karakter": "serafo",
@@ -13585,7 +15869,7 @@
     {
       "karakter": "torokonbi",
       "kasaba": "Girvan",
-      "pr": 1
+      "pr": 2
     },
     {
       "karakter": "tugrul_",
@@ -13608,6 +15892,16 @@
       "pr": 255
     },
     {
+      "karakter": "whisperbane",
+      "kasaba": "Girvan",
+      "pr": 31
+    },
+    {
+      "karakter": "william_turner",
+      "kasaba": "Girvan",
+      "pr": 49
+    },
+    {
       "karakter": "atalante",
       "kasaba": "Glasgow",
       "pr": 255
@@ -13615,7 +15909,7 @@
     {
       "karakter": "bamsibeyrek",
       "kasaba": "Glasgow",
-      "pr": 144
+      "pr": 145
     },
     {
       "karakter": "binim",
@@ -13641,6 +15935,21 @@
       "karakter": "comtesj",
       "kasaba": "Glasgow",
       "pr": 17
+    },
+    {
+      "karakter": "coptik",
+      "kasaba": "Glasgow",
+      "pr": 127
+    },
+    {
+      "karakter": "davoss",
+      "kasaba": "Glasgow",
+      "pr": 116
+    },
+    {
+      "karakter": "elcamino",
+      "kasaba": "Glasgow",
+      "pr": 57
     },
     {
       "karakter": "emmalogan",
@@ -13688,6 +15997,11 @@
       "pr": 130
     },
     {
+      "karakter": "jameika",
+      "kasaba": "Glasgow",
+      "pr": 67
+    },
+    {
       "karakter": "jolavipotagnsze",
       "kasaba": "Glasgow",
       "pr": 72
@@ -13699,11 +16013,6 @@
     },
     {
       "karakter": "kingpin",
-      "kasaba": "Glasgow",
-      "pr": 255
-    },
-    {
-      "karakter": "lalenia",
       "kasaba": "Glasgow",
       "pr": 255
     },
@@ -13723,11 +16032,6 @@
       "pr": 37
     },
     {
-      "karakter": "odar",
-      "kasaba": "Glasgow",
-      "pr": 40
-    },
-    {
       "karakter": "odigan",
       "kasaba": "Glasgow",
       "pr": 255
@@ -13740,7 +16044,7 @@
     {
       "karakter": "penaldo",
       "kasaba": "Glasgow",
-      "pr": 69
+      "pr": 72
     },
     {
       "karakter": "pontiac_bandit",
@@ -13751,6 +16055,11 @@
       "karakter": "ragehammer.",
       "kasaba": "Glasgow",
       "pr": 255
+    },
+    {
+      "karakter": "rashford",
+      "kasaba": "Glasgow",
+      "pr": 40
     },
     {
       "karakter": "richard12",
@@ -13798,6 +16107,11 @@
       "pr": 255
     },
     {
+      "karakter": "xxavierr",
+      "kasaba": "Glasgow",
+      "pr": 18
+    },
+    {
       "karakter": "z3t3",
       "kasaba": "Glasgow",
       "pr": 255
@@ -13805,7 +16119,12 @@
     {
       "karakter": "zaniolo",
       "kasaba": "Glasgow",
-      "pr": 132
+      "pr": 133
+    },
+    {
+      "karakter": "zehneya",
+      "kasaba": "Glasgow",
+      "pr": 0
     },
     {
       "karakter": "avelith",
@@ -13858,6 +16177,11 @@
       "pr": 21
     },
     {
+      "karakter": "gabriel.john",
+      "kasaba": "Kirkcudbright",
+      "pr": 1
+    },
+    {
       "karakter": "gh0stsh3ll",
       "kasaba": "Kirkcudbright",
       "pr": 255
@@ -13883,19 +16207,9 @@
       "pr": 63
     },
     {
-      "karakter": "kangor",
-      "kasaba": "Kirkcudbright",
-      "pr": 24
-    },
-    {
       "karakter": "kenshinx2",
       "kasaba": "Kirkcudbright",
       "pr": 255
-    },
-    {
-      "karakter": "lumberjack",
-      "kasaba": "Kirkcudbright",
-      "pr": 4
     },
     {
       "karakter": "mungojerry",
@@ -13921,11 +16235,6 @@
       "karakter": "rendavar",
       "kasaba": "Kirkcudbright",
       "pr": 0
-    },
-    {
-      "karakter": "rondrian",
-      "kasaba": "Kirkcudbright",
-      "pr": 255
     },
     {
       "karakter": "seamus.dunbar",
@@ -13968,6 +16277,11 @@
       "pr": 26
     },
     {
+      "karakter": "bafetimbi",
+      "kasaba": "Stirling",
+      "pr": 103
+    },
+    {
       "karakter": "brannoch",
       "kasaba": "Stirling",
       "pr": 1
@@ -13998,6 +16312,11 @@
       "pr": 56
     },
     {
+      "karakter": "helsinkii",
+      "kasaba": "Stirling",
+      "pr": 61
+    },
+    {
       "karakter": "ilsevar",
       "kasaba": "Stirling",
       "pr": 29
@@ -14005,7 +16324,7 @@
     {
       "karakter": "jimgim",
       "kasaba": "Stirling",
-      "pr": 116
+      "pr": 117
     },
     {
       "karakter": "jock.jamieson",
@@ -14026,6 +16345,11 @@
       "karakter": "koonrad",
       "kasaba": "Stirling",
       "pr": 32
+    },
+    {
+      "karakter": "lalenia",
+      "kasaba": "Stirling",
+      "pr": 255
     },
     {
       "karakter": "latmila",
@@ -14073,6 +16397,11 @@
       "pr": 73
     },
     {
+      "karakter": "seldomseen",
+      "kasaba": "Stirling",
+      "pr": 255
+    },
+    {
       "karakter": "shayle",
       "kasaba": "Stirling",
       "pr": 90
@@ -14093,6 +16422,11 @@
       "pr": 166
     },
     {
+      "karakter": "warda",
+      "kasaba": "Stirling",
+      "pr": 56
+    },
+    {
       "karakter": "adonias",
       "kasaba": "Whithorn",
       "pr": 255
@@ -14105,7 +16439,7 @@
     {
       "karakter": "albaros",
       "kasaba": "Whithorn",
-      "pr": 203
+      "pr": 204
     },
     {
       "karakter": "alian.",
@@ -14145,7 +16479,12 @@
     {
       "karakter": "arefin",
       "kasaba": "Whithorn",
-      "pr": 114
+      "pr": 116
+    },
+    {
+      "karakter": "asagrim",
+      "kasaba": "Whithorn",
+      "pr": 48
     },
     {
       "karakter": "azizz",
@@ -14160,7 +16499,7 @@
     {
       "karakter": "bakardjev",
       "kasaba": "Whithorn",
-      "pr": 86
+      "pr": 87
     },
     {
       "karakter": "beatrice.prutt",
@@ -14183,9 +16522,14 @@
       "pr": 255
     },
     {
+      "karakter": "chihla",
+      "kasaba": "Whithorn",
+      "pr": 60
+    },
+    {
       "karakter": "dalaras",
       "kasaba": "Whithorn",
-      "pr": 98
+      "pr": 99
     },
     {
       "karakter": "davelish",
@@ -14195,22 +16539,22 @@
     {
       "karakter": "deli_as",
       "kasaba": "Whithorn",
-      "pr": 73
+      "pr": 74
     },
     {
       "karakter": "diadoxos",
       "kasaba": "Whithorn",
-      "pr": 69
+      "pr": 70
     },
     {
       "karakter": "dimitrios_megas",
       "kasaba": "Whithorn",
-      "pr": 90
+      "pr": 91
     },
     {
       "karakter": "drdeath",
       "kasaba": "Whithorn",
-      "pr": 117
+      "pr": 118
     },
     {
       "karakter": "dryax",
@@ -14221,11 +16565,6 @@
       "karakter": "dunc_macleod",
       "kasaba": "Whithorn",
       "pr": 254
-    },
-    {
-      "karakter": "elhy.jane",
-      "kasaba": "Whithorn",
-      "pr": 255
     },
     {
       "karakter": "elle.campbell",
@@ -14245,7 +16584,7 @@
     {
       "karakter": "helen.t",
       "kasaba": "Whithorn",
-      "pr": 149
+      "pr": 150
     },
     {
       "karakter": "irppu",
@@ -14265,7 +16604,7 @@
     {
       "karakter": "julius_maximus",
       "kasaba": "Whithorn",
-      "pr": 78
+      "pr": 79
     },
     {
       "karakter": "katinew",
@@ -14288,19 +16627,19 @@
       "pr": 255
     },
     {
-      "karakter": "lysanthra",
+      "karakter": "liontas",
       "kasaba": "Whithorn",
-      "pr": 255
+      "pr": 70
     },
     {
       "karakter": "manto",
       "kasaba": "Whithorn",
-      "pr": 84
+      "pr": 86
     },
     {
       "karakter": "marie_c",
       "kasaba": "Whithorn",
-      "pr": 83
+      "pr": 84
     },
     {
       "karakter": "matori",
@@ -14310,12 +16649,22 @@
     {
       "karakter": "mehmet4",
       "kasaba": "Whithorn",
-      "pr": 77
+      "pr": 79
     },
     {
       "karakter": "melantho",
       "kasaba": "Whithorn",
       "pr": 255
+    },
+    {
+      "karakter": "mendor",
+      "kasaba": "Whithorn",
+      "pr": 64
+    },
+    {
+      "karakter": "mirsine",
+      "kasaba": "Whithorn",
+      "pr": 62
     },
     {
       "karakter": "misby_haven",
@@ -14335,7 +16684,7 @@
     {
       "karakter": "mr_crow",
       "kasaba": "Whithorn",
-      "pr": 110
+      "pr": 111
     },
     {
       "karakter": "narses",
@@ -14355,7 +16704,12 @@
     {
       "karakter": "nonews",
       "kasaba": "Whithorn",
-      "pr": 156
+      "pr": 157
+    },
+    {
+      "karakter": "noumama",
+      "kasaba": "Whithorn",
+      "pr": 27
     },
     {
       "karakter": "parlan",
@@ -14366,6 +16720,11 @@
       "karakter": "partofus",
       "kasaba": "Whithorn",
       "pr": 76
+    },
+    {
+      "karakter": "philippos.b",
+      "kasaba": "Whithorn",
+      "pr": 67
     },
     {
       "karakter": "pict",
@@ -14385,7 +16744,7 @@
     {
       "karakter": "salomie",
       "kasaba": "Whithorn",
-      "pr": 77
+      "pr": 79
     },
     {
       "karakter": "smithh",
@@ -14395,12 +16754,22 @@
     {
       "karakter": "vei",
       "kasaba": "Whithorn",
-      "pr": 68
+      "pr": 69
     },
     {
       "karakter": "william_sinclair",
       "kasaba": "Whithorn",
       "pr": 255
+    },
+    {
+      "karakter": "wolfgangg",
+      "kasaba": "Whithorn",
+      "pr": 32
+    },
+    {
+      "karakter": "adrah",
+      "kasaba": "Wigtown",
+      "pr": 77
     },
     {
       "karakter": "agaton",
@@ -14423,6 +16792,16 @@
       "pr": 255
     },
     {
+      "karakter": "argaios",
+      "kasaba": "Wigtown",
+      "pr": 109
+    },
+    {
+      "karakter": "beloz",
+      "kasaba": "Wigtown",
+      "pr": 4
+    },
+    {
       "karakter": "calumdouglas",
       "kasaba": "Wigtown",
       "pr": 255
@@ -14431,6 +16810,11 @@
       "karakter": "cameliae",
       "kasaba": "Wigtown",
       "pr": 255
+    },
+    {
+      "karakter": "catapult",
+      "kasaba": "Wigtown",
+      "pr": 123
     },
     {
       "karakter": "charles.v",
@@ -14443,9 +16827,19 @@
       "pr": 38
     },
     {
+      "karakter": "duncan_little",
+      "kasaba": "Wigtown",
+      "pr": 89
+    },
+    {
       "karakter": "emerald23",
       "kasaba": "Wigtown",
       "pr": 255
+    },
+    {
+      "karakter": "flantastic",
+      "kasaba": "Wigtown",
+      "pr": 1
     },
     {
       "karakter": "gracelynn",
@@ -14463,6 +16857,16 @@
       "pr": 94
     },
     {
+      "karakter": "jarg",
+      "kasaba": "Wigtown",
+      "pr": 131
+    },
+    {
+      "karakter": "jeday",
+      "kasaba": "Wigtown",
+      "pr": 51
+    },
+    {
       "karakter": "jerryconnery",
       "kasaba": "Wigtown",
       "pr": 255
@@ -14476,6 +16880,16 @@
       "karakter": "ju",
       "kasaba": "Wigtown",
       "pr": 0
+    },
+    {
+      "karakter": "kangor",
+      "kasaba": "Wigtown",
+      "pr": 24
+    },
+    {
+      "karakter": "kargath",
+      "kasaba": "Wigtown",
+      "pr": 106
     },
     {
       "karakter": "kyrian.dunbar",
@@ -14493,9 +16907,24 @@
       "pr": 255
     },
     {
+      "karakter": "loren.zo.",
+      "kasaba": "Wigtown",
+      "pr": 255
+    },
+    {
+      "karakter": "lumberjack",
+      "kasaba": "Wigtown",
+      "pr": 4
+    },
+    {
       "karakter": "morgainne",
       "kasaba": "Wigtown",
       "pr": 117
+    },
+    {
+      "karakter": "nojiko",
+      "kasaba": "Wigtown",
+      "pr": 75
     },
     {
       "karakter": "opus5.5",
@@ -14513,6 +16942,11 @@
       "pr": 255
     },
     {
+      "karakter": "ranrok",
+      "kasaba": "Wigtown",
+      "pr": 45
+    },
+    {
       "karakter": "rhys.blackwood",
       "kasaba": "Wigtown",
       "pr": 5
@@ -14528,9 +16962,19 @@
       "pr": 255
     },
     {
+      "karakter": "sorchadusk",
+      "kasaba": "Wigtown",
+      "pr": 54
+    },
+    {
       "karakter": "soulofanange",
       "kasaba": "Wigtown",
       "pr": 255
+    },
+    {
+      "karakter": "tantalos",
+      "kasaba": "Wigtown",
+      "pr": 91
     },
     {
       "karakter": "telconta_r",
@@ -14538,44 +16982,37 @@
       "pr": 69
     },
     {
+      "karakter": "tommytara",
+      "kasaba": "Wigtown",
+      "pr": 85
+    },
+    {
+      "karakter": "tortugal",
+      "kasaba": "Wigtown",
+      "pr": 44
+    },
+    {
+      "karakter": "typhoonn",
+      "kasaba": "Wigtown",
+      "pr": 123
+    },
+    {
       "karakter": "varcolac",
       "kasaba": "Wigtown",
       "pr": 255
-    },
-    {
-      "karakter": "william_turner",
-      "kasaba": "Wigtown",
-      "pr": 49
     }
   ],
-  "gozcu_sakinler": [
-    {
-      "karakter": "Flantastic",
-      "kasaba": "📍 Wigtown",
-      "pr": -1,
-      "kaynak": "gozcu",
-      "not": "gözcü (kendisi)",
-      "gozcu": "Flantastic"
-    },
-    {
-      "karakter": "Zehneya",
-      "kasaba": "📍 Glasgow",
-      "pr": -1,
-      "kaynak": "gozcu",
-      "not": "gözcü (kendisi)",
-      "gozcu": "Zehneya"
-    }
-  ],
+  "gozcu_sakinler": [],
   "nufus": {
-    "Ardencaple": 52,
-    "Girvan": 47,
-    "Glasgow": 55,
+    "Ardencaple": 53,
+    "Girvan": 49,
+    "Glasgow": 56,
     "Kirkcudbright": 40,
-    "Stirling": 51,
-    "Whithorn": 81,
-    "Wigtown": 50
+    "Stirling": 52,
+    "Whithorn": 82,
+    "Wigtown": 53
   },
-  "sakin_tarihi": "2026-12-28",
+  "sakin_tarihi": "2026-12-29",
   "yeni_hesaplar": [
     {
       "ad": "bankys",
@@ -14584,7 +17021,7 @@
       "ilk_gorulme": "2026-12-15",
       "ilk_kasaba": "Ardencaple",
       "kasaba": "Ardencaple",
-      "gun_yasi": 13,
+      "gun_yasi": 14,
       "taze": false,
       "yer_degistirdi": false
     },
@@ -14595,6 +17032,17 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Stirling",
       "kasaba": "Stirling",
+      "gun_yasi": 1,
+      "taze": true,
+      "yer_degistirdi": false
+    },
+    {
+      "ad": "deadclaw",
+      "pr": 1,
+      "dogum_pr": 1,
+      "ilk_gorulme": "2026-12-29",
+      "ilk_kasaba": "Ardencaple",
+      "kasaba": "Ardencaple",
       "gun_yasi": 0,
       "taze": true,
       "yer_degistirdi": false
@@ -14606,7 +17054,7 @@
       "ilk_gorulme": "2026-12-22",
       "ilk_kasaba": "Kirkcudbright",
       "kasaba": "Kirkcudbright",
-      "gun_yasi": 6,
+      "gun_yasi": 7,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -14617,7 +17065,7 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Girvan",
       "kasaba": "Girvan",
-      "gun_yasi": 0,
+      "gun_yasi": 1,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -14628,7 +17076,7 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Glasgow",
       "kasaba": "Glasgow",
-      "gun_yasi": 0,
+      "gun_yasi": 1,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -14639,6 +17087,28 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Girvan",
       "kasaba": "Girvan",
+      "gun_yasi": 1,
+      "taze": true,
+      "yer_degistirdi": false
+    },
+    {
+      "ad": "flantastic",
+      "pr": 1,
+      "dogum_pr": 1,
+      "ilk_gorulme": "2026-12-29",
+      "ilk_kasaba": "Wigtown",
+      "kasaba": "Wigtown",
+      "gun_yasi": 0,
+      "taze": true,
+      "yer_degistirdi": false
+    },
+    {
+      "ad": "gabriel.john",
+      "pr": 1,
+      "dogum_pr": 1,
+      "ilk_gorulme": "2026-12-29",
+      "ilk_kasaba": "Kirkcudbright",
+      "kasaba": "Kirkcudbright",
       "gun_yasi": 0,
       "taze": true,
       "yer_degistirdi": false
@@ -14650,7 +17120,7 @@
       "ilk_gorulme": "2026-12-14",
       "ilk_kasaba": "Wigtown",
       "kasaba": "Wigtown",
-      "gun_yasi": 14,
+      "gun_yasi": 15,
       "taze": false,
       "yer_degistirdi": false
     },
@@ -14661,7 +17131,7 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Kirkcudbright",
       "kasaba": "Kirkcudbright",
-      "gun_yasi": 0,
+      "gun_yasi": 1,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -14672,7 +17142,7 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Whithorn",
       "kasaba": "Whithorn",
-      "gun_yasi": 0,
+      "gun_yasi": 1,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -14683,7 +17153,7 @@
       "ilk_gorulme": "2026-12-15",
       "ilk_kasaba": "Ardencaple",
       "kasaba": "Ardencaple",
-      "gun_yasi": 13,
+      "gun_yasi": 14,
       "taze": false,
       "yer_degistirdi": false
     },
@@ -14694,7 +17164,7 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Glasgow",
       "kasaba": "Glasgow",
-      "gun_yasi": 0,
+      "gun_yasi": 1,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -14705,7 +17175,7 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Girvan",
       "kasaba": "Girvan",
-      "gun_yasi": 0,
+      "gun_yasi": 1,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -14716,7 +17186,7 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Glasgow",
       "kasaba": "Glasgow",
-      "gun_yasi": 0,
+      "gun_yasi": 1,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -14727,18 +17197,18 @@
       "ilk_gorulme": "2026-12-01",
       "ilk_kasaba": "Ardencaple",
       "kasaba": "Ardencaple",
-      "gun_yasi": 27,
+      "gun_yasi": 28,
       "taze": false,
       "yer_degistirdi": false
     },
     {
       "ad": "torokonbi",
-      "pr": 1,
+      "pr": 2,
       "dogum_pr": 1,
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Girvan",
       "kasaba": "Girvan",
-      "gun_yasi": 0,
+      "gun_yasi": 1,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -14747,6 +17217,17 @@
       "pr": 0,
       "dogum_pr": 0,
       "ilk_gorulme": "2026-12-28",
+      "ilk_kasaba": "Glasgow",
+      "kasaba": "Glasgow",
+      "gun_yasi": 1,
+      "taze": true,
+      "yer_degistirdi": false
+    },
+    {
+      "ad": "zehneya",
+      "pr": 0,
+      "dogum_pr": 0,
+      "ilk_gorulme": "2026-12-29",
       "ilk_kasaba": "Glasgow",
       "kasaba": "Glasgow",
       "gun_yasi": 0,
@@ -14791,6 +17272,31 @@
     {
       "tur": "gun",
       "uyeler": [
+        "deadclaw",
+        "flantastic",
+        "gabriel.john",
+        "zehneya"
+      ],
+      "ilk": "2026-12-29",
+      "son": "2026-12-29",
+      "aralik_gun": 0,
+      "kasabalar": {
+        "Ardencaple": 1,
+        "Wigtown": 1,
+        "Kirkcudbright": 1,
+        "Glasgow": 1
+      },
+      "ayni_gun": true,
+      "ayni_kasabada_dogdu": false,
+      "bulusma": false,
+      "bulusma_kasabasi": "",
+      "bulusanlar": [],
+      "degerlendirme": "Orta",
+      "aciklama": "4 hesap AYNI GÜN (2026-12-29) farklı kasabalarda doğdu: deadclaw, flantastic, gabriel.john, zehneya. Henüz buluşmadılar; 25. seviyeden sonra aynı kasabada toplanırlarsa şüphe ağırlaşır."
+    },
+    {
+      "tur": "gun",
+      "uyeler": [
         "bankys",
         "scottio"
       ],
@@ -14811,23 +17317,38 @@
   ],
   "yeni_hesap_esik": 1,
   "bizim_sayilar": {
-    "Ardencaple": 7,
-    "Girvan": 6,
-    "Glasgow": 12,
+    "Ardencaple": 16,
+    "Girvan": 9,
+    "Glasgow": 19,
     "Kirkcudbright": 12,
-    "Stirling": 10,
-    "Whithorn": 2,
-    "Wigtown": 5
+    "Stirling": 12,
+    "Whithorn": 5,
+    "Wigtown": 21
   },
-  "bizim_toplam": 54,
-  "dilekce": "==============================================================================\nMULTI-ACCOUNT OBSERVATION REPORT / RAPPORT D'OBSERVATION DE MULTI-COMPTES\nDate / Date : 2026-12-28\n==============================================================================\n\n----------------------------- ENGLISH -----------------------------\n\nDear Administrators,\n\nI would like to submit for your review a number of accounts that entered\nseclusion on exactly the same day, and in several cases came back on\nexactly the same day as well.\n\nThese observations come from the publicly visible town resident lists,\nwhich I record once per day, together with the character pages, which I\nconsult to confirm that the character is indeed in seclusion. Accounts\nthat merely travelled to another town are NOT included here.\n\nI am not in a position to determine whether these accounts belong to the\nsame person, and I make no accusation. I am only providing the observed\ndates so that you can compare them with the data available to you.\n\n----------------------------- FRANÇAIS ----------------------------\n\nChers Administrateurs,\n\nJe souhaite soumettre à votre examen plusieurs comptes qui sont entrés\nen retraite exactement le même jour et qui, dans plusieurs cas, en sont\nrevenus exactement le même jour également.\n\nCes observations proviennent des listes publiques des habitants des\nvilles, que je relève une fois par jour, ainsi que des fiches de\npersonnage, que je consulte pour confirmer que le personnage est bien\nen retraite. Les comptes qui se sont simplement déplacés vers une autre\nville ne figurent PAS ici.\n\nIl ne m'appartient pas de déterminer si ces comptes appartiennent à la\nmême personne, et je ne porte aucune accusation. Je vous transmets\nuniquement les dates observées afin que vous puissiez les comparer aux\ndonnées dont vous disposez.\n\n==============================================================================\nOBSERVED DATA / DONNÉES OBSERVÉES\n==============================================================================\n\nCASE 1 / CAS 1 :  gumus   &   lannnister\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 2 / CAS 2 :  .lilith   &   adonias\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 3 / CAS 3 :  .lilith   &   adria_m\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 4 / CAS 4 :  .lilith   &   aife\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 5 / CAS 5 :  .lilith   &   albaros\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 6 / CAS 6 :  .lilith   &   alex_albion\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 7 / CAS 7 :  .lilith   &   alian.\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 8 / CAS 8 :  .lilith   &   allan.saltwater\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 9 / CAS 9 :  .lilith   &   alramis\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 10 / CAS 10 :  .lilith   &   anann\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 11 / CAS 11 :  .lilith   &   anastasel\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 12 / CAS 12 :  .lilith   &   angnes\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 13 / CAS 13 :  .lilith   &   anne_v\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 14 / CAS 14 :  .lilith   &   arawn\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 15 / CAS 15 :  .lilith   &   arden_campbell\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 16 / CAS 16 :  .lilith   &   arefin\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 17 / CAS 17 :  .lilith   &   asakira\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 18 / CAS 18 :  .lilith   &   atalante\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 19 / CAS 19 :  .lilith   &   avetik\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 20 / CAS 20 :  .lilith   &   azizz\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 21 / CAS 21 :  .lilith   &   baako\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 22 / CAS 22 :  .lilith   &   bakardjev\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 23 / CAS 23 :  .lilith   &   bamsibeyrek\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 24 / CAS 24 :  .lilith   &   baudoin_messonier\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 25 / CAS 25 :  .lilith   &   beatrice.prutt\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\n(+ 14340 further pairs observed; available on request. /\n   + 14340 autres paires observées ; disponibles sur demande.)\n\n==============================================================================\n\nThank you for your time and for looking into this matter.\n\nRespectfully yours,\n[YOUR CHARACTER NAME]\n\nJe vous remercie du temps que vous consacrerez à l'examen de ce rapport.\n\nRespectueusement,\n[NOM DE VOTRE PERSONNAGE]\n",
+  "bizim_toplam": 94,
+  "dilekce": "==============================================================================\nMULTI-ACCOUNT OBSERVATION REPORT / RAPPORT D'OBSERVATION DE MULTI-COMPTES\nDate / Date : 2026-12-29\n==============================================================================\n\n----------------------------- ENGLISH -----------------------------\n\nDear Administrators,\n\nI would like to submit for your review a number of accounts that entered\nseclusion on exactly the same day, and in several cases came back on\nexactly the same day as well.\n\nThese observations come from the publicly visible town resident lists,\nwhich I record once per day, together with the character pages, which I\nconsult to confirm that the character is indeed in seclusion. Accounts\nthat merely travelled to another town are NOT included here.\n\nI am not in a position to determine whether these accounts belong to the\nsame person, and I make no accusation. I am only providing the observed\ndates so that you can compare them with the data available to you.\n\n----------------------------- FRANÇAIS ----------------------------\n\nChers Administrateurs,\n\nJe souhaite soumettre à votre examen plusieurs comptes qui sont entrés\nen retraite exactement le même jour et qui, dans plusieurs cas, en sont\nrevenus exactement le même jour également.\n\nCes observations proviennent des listes publiques des habitants des\nvilles, que je relève une fois par jour, ainsi que des fiches de\npersonnage, que je consulte pour confirmer que le personnage est bien\nen retraite. Les comptes qui se sont simplement déplacés vers une autre\nville ne figurent PAS ici.\n\nIl ne m'appartient pas de déterminer si ces comptes appartiennent à la\nmême personne, et je ne porte aucune accusation. Je vous transmets\nuniquement les dates observées afin que vous puissiez les comparer aux\ndonnées dont vous disposez.\n\n==============================================================================\nOBSERVED DATA / DONNÉES OBSERVÉES\n==============================================================================\n\nCASE 1 / CAS 1 :  gumus   &   lannnister\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 2 / CAS 2 :  elhy.jane   &   lysanthra\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 29 Haziran 2019   |   14 Ekim 2014\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 3 / CAS 3 :  devon.   &   elhy.jane\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 25 Mart 2026   |   29 Haziran 2019\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-28 & 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 4 / CAS 4 :  devon.   &   lysanthra\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 25 Mart 2026   |   14 Ekim 2014\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-28 & 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 5 / CAS 5 :  .lilith   &   adonias\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 6 / CAS 6 :  .lilith   &   adria_m\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 7 / CAS 7 :  .lilith   &   aife\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 8 / CAS 8 :  .lilith   &   albaros\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 9 / CAS 9 :  .lilith   &   alex_albion\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 10 / CAS 10 :  .lilith   &   alian.\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 11 / CAS 11 :  .lilith   &   allan.saltwater\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 12 / CAS 12 :  .lilith   &   alramis\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 13 / CAS 13 :  .lilith   &   anann\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 14 / CAS 14 :  .lilith   &   anastasel\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 15 / CAS 15 :  .lilith   &   angnes\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 16 / CAS 16 :  .lilith   &   anne_v\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 17 / CAS 17 :  .lilith   &   arawn\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 18 / CAS 18 :  .lilith   &   arden_campbell\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 19 / CAS 19 :  .lilith   &   arefin\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 20 / CAS 20 :  .lilith   &   asakira\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 21 / CAS 21 :  .lilith   &   atalante\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 22 / CAS 22 :  .lilith   &   avetik\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 23 / CAS 23 :  .lilith   &   azizz\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 24 / CAS 24 :  .lilith   &   baako\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 25 / CAS 25 :  .lilith   &   bakardjev\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\n(+ 15470 further pairs observed; available on request. /\n   + 15470 autres paires observées ; disponibles sur demande.)\n\n==============================================================================\n\nThank you for your time and for looking into this matter.\n\nRespectfully yours,\n[YOUR CHARACTER NAME]\n\nJe vous remercie du temps que vous consacrerez à l'examen de ce rapport.\n\nRespectueusement,\n[NOM DE VOTRE PERSONNAGE]\n",
   "dilekce_parcalari": {
-    "giris": "==============================================================================\nMULTI-ACCOUNT OBSERVATION REPORT / RAPPORT D'OBSERVATION DE MULTI-COMPTES\nDate / Date : 2026-12-28\n==============================================================================\n\n----------------------------- ENGLISH -----------------------------\n\nDear Administrators,\n\nI would like to submit for your review a number of accounts that entered\nseclusion on exactly the same day, and in several cases came back on\nexactly the same day as well.\n\nThese observations come from the publicly visible town resident lists,\nwhich I record once per day, together with the character pages, which I\nconsult to confirm that the character is indeed in seclusion. Accounts\nthat merely travelled to another town are NOT included here.\n\nI am not in a position to determine whether these accounts belong to the\nsame person, and I make no accusation. I am only providing the observed\ndates so that you can compare them with the data available to you.\n\n----------------------------- FRANÇAIS ----------------------------\n\nChers Administrateurs,\n\nJe souhaite soumettre à votre examen plusieurs comptes qui sont entrés\nen retraite exactement le même jour et qui, dans plusieurs cas, en sont\nrevenus exactement le même jour également.\n\nCes observations proviennent des listes publiques des habitants des\nvilles, que je relève une fois par jour, ainsi que des fiches de\npersonnage, que je consulte pour confirmer que le personnage est bien\nen retraite. Les comptes qui se sont simplement déplacés vers une autre\nville ne figurent PAS ici.\n\nIl ne m'appartient pas de déterminer si ces comptes appartiennent à la\nmême personne, et je ne porte aucune accusation. Je vous transmets\nuniquement les dates observées afin que vous puissiez les comparer aux\ndonnées dont vous disposez.\n\n==============================================================================\nOBSERVED DATA / DONNÉES OBSERVÉES\n==============================================================================",
+    "giris": "2026-12-28 & 2026-12-29",
     "vakalar": [
       {
         "kisi1": "gumus",
         "kisi2": "lannnister",
         "govde": "   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique"
+      },
+      {
+        "kisi1": "elhy.jane",
+        "kisi2": "lysanthra",
+        "govde": "   Family / Famille        : -   |   -\n   Registered / Inscrit le : 29 Haziran 2019   |   14 Ekim 2014\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique"
+      },
+      {
+        "kisi1": "devon.",
+        "kisi2": "elhy.jane",
+        "govde": "   Family / Famille        : -   |   -\n   Registered / Inscrit le : 25 Mart 2026   |   29 Haziran 2019\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-28 & 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique"
+      },
+      {
+        "kisi1": "devon.",
+        "kisi2": "lysanthra",
+        "govde": "   Family / Famille        : -   |   -\n   Registered / Inscrit le : 25 Mart 2026   |   14 Ekim 2014\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-28 & 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique"
       },
       {
         "kisi1": ".lilith",
@@ -14932,21 +17453,6 @@
       {
         "kisi1": ".lilith",
         "kisi2": "bakardjev",
-        "govde": "   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique"
-      },
-      {
-        "kisi1": ".lilith",
-        "kisi2": "bamsibeyrek",
-        "govde": "   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique"
-      },
-      {
-        "kisi1": ".lilith",
-        "kisi2": "baudoin_messonier",
-        "govde": "   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique"
-      },
-      {
-        "kisi1": ".lilith",
-        "kisi2": "beatrice.prutt",
         "govde": "   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique"
       }
     ],
