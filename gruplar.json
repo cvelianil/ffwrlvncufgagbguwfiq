@@ -1,10 +1,14 @@
 {
-  "son_guncelleme": "2026-12-28 02:43",
-  "rapor_tarihi": "2026-12-27",
-  "onceki_tarih": "2026-12-26",
+  "son_guncelleme": "2026-12-29 05:58",
+  "rapor_tarihi": "2026-12-28",
+  "onceki_tarih": "2026-12-27",
   "taranan_kasabalar": [
     "Ardencaple",
+    "Girvan",
+    "Glasgow",
     "Kirkcudbright",
+    "Stirling",
+    "Whithorn",
     "Wigtown"
   ],
   "gruplar": [
@@ -20,7 +24,7 @@
       "katilim": "Kapatıldı",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 28,
+      "gun": 29,
       "degisim": ""
     },
     {
@@ -36,7 +40,189 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 28,
+      "gun": 29,
+      "degisim": ""
+    },
+    {
+      "id": "3966968",
+      "tur": "Silahlı Grup",
+      "kasaba": "Girvan",
+      "lider": "allan.saltwater",
+      "uyeler": [
+        "allan.saltwater"
+      ],
+      "kisi": 1,
+      "katilim": "Serbest Katılım",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
+      "degisim": ""
+    },
+    {
+      "id": "6303233",
+      "tur": "Silahlı Grup",
+      "kasaba": "Girvan",
+      "lider": "couston",
+      "uyeler": [
+        "couston"
+      ],
+      "kisi": 1,
+      "katilim": "Serbest Katılım",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
+      "degisim": ""
+    },
+    {
+      "id": "6220626",
+      "tur": "Silahlı Grup",
+      "kasaba": "Girvan",
+      "lider": "davlin",
+      "uyeler": [
+        "davlin"
+      ],
+      "kisi": 1,
+      "katilim": "Yetki Dahilinde",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
+      "degisim": ""
+    },
+    {
+      "id": "6287617",
+      "tur": "Silahlı Grup",
+      "kasaba": "Girvan",
+      "lider": "flaminia",
+      "uyeler": [
+        "flaminia"
+      ],
+      "kisi": 1,
+      "katilim": "Serbest Katılım",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
+      "degisim": ""
+    },
+    {
+      "id": "6335084",
+      "tur": "Silahlı Grup",
+      "kasaba": "Girvan",
+      "lider": "follador",
+      "uyeler": [
+        "follador"
+      ],
+      "kisi": 1,
+      "katilim": "Serbest Katılım",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
+      "degisim": ""
+    },
+    {
+      "id": "6274973",
+      "tur": "Silahlı Grup",
+      "kasaba": "Girvan",
+      "lider": "gallorini",
+      "uyeler": [
+        "gallorini"
+      ],
+      "kisi": 1,
+      "katilim": "Serbest Katılım",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
+      "degisim": ""
+    },
+    {
+      "id": "6258867",
+      "tur": "Silahlı Grup",
+      "kasaba": "Girvan",
+      "lider": "gianfredo",
+      "uyeler": [
+        "gianfredo"
+      ],
+      "kisi": 1,
+      "katilim": "Serbest Katılım",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
+      "degisim": ""
+    },
+    {
+      "id": "6305741",
+      "tur": "Silahlı Grup",
+      "kasaba": "Girvan",
+      "lider": "rhosyn",
+      "uyeler": [
+        "rhosyn"
+      ],
+      "kisi": 1,
+      "katilim": "Serbest Katılım",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
+      "degisim": ""
+    },
+    {
+      "id": "6329509",
+      "tur": "Silahlı Grup",
+      "kasaba": "Girvan",
+      "lider": "riomax",
+      "uyeler": [
+        "riomax"
+      ],
+      "kisi": 1,
+      "katilim": "Serbest Katılım",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
+      "degisim": ""
+    },
+    {
+      "id": "6324697",
+      "tur": "Silahlı Grup",
+      "kasaba": "Girvan",
+      "lider": "rosalina_",
+      "uyeler": [
+        "rosalina_",
+        "mandarina"
+      ],
+      "kisi": 2,
+      "katilim": "Serbest Katılım",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
+      "degisim": ""
+    },
+    {
+      "id": "6348653",
+      "tur": "Silahlı Grup",
+      "kasaba": "Glasgow",
+      "lider": "gumus",
+      "uyeler": [
+        "gumus",
+        "lannnister"
+      ],
+      "kisi": 2,
+      "katilim": "Serbest Katılım",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
+      "degisim": ""
+    },
+    {
+      "id": "6048704",
+      "tur": "Silahlı Grup",
+      "kasaba": "Glasgow",
+      "lider": "izaskun",
+      "uyeler": [
+        "izaskun"
+      ],
+      "kisi": 1,
+      "katilim": "Serbest Katılım",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
       "degisim": ""
     },
     {
@@ -51,7 +237,97 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 28,
+      "gun": 29,
+      "degisim": ""
+    },
+    {
+      "id": "6022978",
+      "tur": "Silahlı Grup",
+      "kasaba": "Whithorn",
+      "lider": "angnes",
+      "uyeler": [
+        "angnes"
+      ],
+      "kisi": 1,
+      "katilim": "Serbest Katılım",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
+      "degisim": ""
+    },
+    {
+      "id": "1856733",
+      "tur": "Silahlı Grup",
+      "kasaba": "Whithorn",
+      "lider": "bourismichalis",
+      "uyeler": [
+        "bourismichalis"
+      ],
+      "kisi": 1,
+      "katilim": "Serbest Katılım",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
+      "degisim": ""
+    },
+    {
+      "id": "5896837",
+      "tur": "Silahlı Grup",
+      "kasaba": "Whithorn",
+      "lider": "melantho",
+      "uyeler": [
+        "melantho"
+      ],
+      "kisi": 1,
+      "katilim": "Yetki Dahilinde",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
+      "degisim": ""
+    },
+    {
+      "id": "6365240",
+      "tur": "Silahlı Grup",
+      "kasaba": "Whithorn",
+      "lider": "misby_haven",
+      "uyeler": [
+        "misby_haven"
+      ],
+      "kisi": 1,
+      "katilim": "Yetki Dahilinde",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
+      "degisim": ""
+    },
+    {
+      "id": "6323936",
+      "tur": "Silahlı Grup",
+      "kasaba": "Whithorn",
+      "lider": "noumama",
+      "uyeler": [
+        "noumama"
+      ],
+      "kisi": 1,
+      "katilim": "Yetki Dahilinde",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
+      "degisim": ""
+    },
+    {
+      "id": "5530575",
+      "tur": "Silahlı Grup",
+      "kasaba": "Whithorn",
+      "lider": "nuthatch",
+      "uyeler": [
+        "nuthatch"
+      ],
+      "kisi": 1,
+      "katilim": "Serbest Katılım",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
       "degisim": ""
     },
     {
@@ -66,7 +342,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 28,
+      "gun": 29,
       "degisim": ""
     },
     {
@@ -81,7 +357,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 27,
+      "gun": 28,
       "degisim": ""
     },
     {
@@ -96,7 +372,7 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-11-30",
-      "gun": 28,
+      "gun": 29,
       "degisim": ""
     },
     {
@@ -112,10 +388,10 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-22",
-      "gun": 6,
+      "gun": 7,
       "degisim": ""
     }
   ],
   "ayrilanlar": [],
-  "yeni_sayisi": 0
+  "yeni_sayisi": 18
 }
