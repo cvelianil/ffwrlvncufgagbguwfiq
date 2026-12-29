@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-29 23:58",
+  "son_guncelleme": "2026-12-30 00:39",
   "tarih": "2026-12-29",
   "aralik_dk": 150,
   "kontroller": [
@@ -232,6 +232,54 @@
         }
       ],
       "farklar": []
+    },
+    {
+      "kasaba": "Wigtown",
+      "saat": "00:38",
+      "saat_tam": "2026-12-30T00:38:20",
+      "ordu_okundu": true,
+      "ordular": [
+        {
+          "ad": "Wigtown",
+          "kasaba": "Wigtown",
+          "komutan": "Kazasker: Catani",
+          "durum": "Şehir İçinde",
+          "ham_durum": "Ordu şehirde"
+        }
+      ],
+      "gruplar": [
+        {
+          "id": "6004075",
+          "tur": "Silahlı Grup",
+          "lider": "al_lan",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6282595",
+          "tur": "Silahlı Grup",
+          "lider": "cameliae",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6323950",
+          "tur": "Silahlı Grup",
+          "lider": "kargath",
+          "uyeler": [],
+          "katilim": "Yetki Dahilinde"
+        },
+        {
+          "id": "6362682",
+          "tur": "Silahlı Grup",
+          "lider": "soulofanange",
+          "uyeler": [
+            "gracelynn"
+          ],
+          "katilim": "Serbest Katılım"
+        }
+      ],
+      "farklar": []
     }
   ],
   "son_durum": {
@@ -268,8 +316,8 @@
       ]
     },
     "Wigtown": {
-      "saat": "23:06",
-      "saat_tam": "2026-12-29T23:06:53",
+      "saat": "00:38",
+      "saat_tam": "2026-12-30T00:38:20",
       "ordu_okundu": true,
       "ordular": [
         {
