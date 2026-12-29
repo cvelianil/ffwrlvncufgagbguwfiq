@@ -1,10 +1,10 @@
 {
-  "son_guncelleme": "2026-12-29 05:58",
-  "gun": "2026-12-28",
+  "son_guncelleme": "2026-12-29 21:33",
+  "gun": "2026-12-29",
   "gozculer": [
     {
       "hesap": "Fioreth",
-      "saat": "23:38",
+      "saat": "21:05",
       "yer_no": 836,
       "yer": "Girvan",
       "yer_adi": "Girvan",
@@ -100,6 +100,14 @@
           "lider_login": "follador",
           "uyeler": [],
           "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6366507",
+          "tur": "Silahlı Grup",
+          "lider": "Whisperbane",
+          "lider_login": "whisperbane",
+          "uyeler": [],
+          "katilim": "Yetki Dahilinde"
         }
       ],
       "ordular": [
@@ -114,7 +122,7 @@
     },
     {
       "hesap": "Flantastic",
-      "saat": "23:29",
+      "saat": "21:09",
       "yer_no": 760,
       "yer": "Wigtown",
       "yer_adi": "Wigtown",
@@ -176,7 +184,7 @@
     },
     {
       "hesap": "Rendavar",
-      "saat": "23:24",
+      "saat": "21:07",
       "yer_no": 758,
       "yer": "Kirkcudbright",
       "yer_adi": "Kirkcudbright",
@@ -201,7 +209,7 @@
     },
     {
       "hesap": "Zehneya",
-      "saat": "23:36",
+      "saat": "21:12",
       "yer_no": 1045,
       "yer": "Glasgow",
       "yer_adi": "Glasgow",
@@ -271,6 +279,34 @@
     },
     {
       "gun": "2026-12-28",
+      "hesap": "Zehneya",
+      "olu_giris": false,
+      "gorus_bugun": 0,
+      "yer": "📍 Glasgow"
+    },
+    {
+      "gun": "2026-12-29",
+      "hesap": "Fioreth",
+      "olu_giris": false,
+      "gorus_bugun": 0,
+      "yer": "📍 Girvan"
+    },
+    {
+      "gun": "2026-12-29",
+      "hesap": "Flantastic",
+      "olu_giris": false,
+      "gorus_bugun": 0,
+      "yer": "📍 Wigtown"
+    },
+    {
+      "gun": "2026-12-29",
+      "hesap": "Rendavar",
+      "olu_giris": false,
+      "gorus_bugun": 0,
+      "yer": "📍 Kirkcudbright"
+    },
+    {
+      "gun": "2026-12-29",
       "hesap": "Zehneya",
       "olu_giris": false,
       "gorus_bugun": 0,
