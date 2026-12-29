@@ -1,95 +1,6174 @@
 {
-  "son_guncelleme": "2026-12-28 02:43",
+  "son_guncelleme": "2026-12-29 05:58",
   "adim_hakki_normal": 2,
   "adim_hakki_jetonlu": 3,
-  "yolcular": [],
-  "kafileler": [],
-  "beklemede": [
+  "yolcular": [
     {
       "hesap": "Razielon",
       "tur": "seyahat",
+      "kaynak": "ayar",
+      "nereden": "Poligny",
+      "yolda": false,
+      "bot_kalan_gun": 16,
+      "nereden_id": 235,
       "hedef": "Saint Pol de Léon",
-      "nereden": "",
-      "sebep": "konum okunamadı (yolcu raporunda da yok)",
-      "kaynak": "ayar"
+      "hedef_id": 259,
+      "jetonlu": false,
+      "adim_hakki": 2,
+      "rota": [
+        {
+          "id": 235,
+          "isim": "Poligny"
+        },
+        {
+          "id": 234,
+          "isim": "Dole - Poligny arası"
+        },
+        {
+          "id": 225,
+          "isim": "Dole"
+        },
+        {
+          "id": 224,
+          "isim": "Dijon - Dole arası"
+        },
+        {
+          "id": 64,
+          "isim": "Dijon"
+        },
+        {
+          "id": 63,
+          "isim": "Sémur - Dijon arası"
+        },
+        {
+          "id": 62,
+          "isim": "Sémur"
+        },
+        {
+          "id": 60,
+          "isim": "Tonnerre - Sémur arası"
+        },
+        {
+          "id": 37,
+          "isim": "Tonnerre"
+        },
+        {
+          "id": 35,
+          "isim": "Conflans-lès-Sens - Tonnerre arası"
+        },
+        {
+          "id": 30,
+          "isim": "Conflans-lès-Sens"
+        },
+        {
+          "id": 393,
+          "isim": "Conflans-lès-Sens - Montargis arası"
+        },
+        {
+          "id": 388,
+          "isim": "Montargis"
+        },
+        {
+          "id": 387,
+          "isim": "Orléans - Montargis arası"
+        },
+        {
+          "id": 385,
+          "isim": "Orléans"
+        },
+        {
+          "id": 384,
+          "isim": "Patay - Orléans arası"
+        },
+        {
+          "id": 382,
+          "isim": "Patay"
+        },
+        {
+          "id": 383,
+          "isim": "Patay - Blois arası"
+        },
+        {
+          "id": 978,
+          "isim": "Patay - Verneuil arası"
+        },
+        {
+          "id": 979,
+          "isim": "Verneuil - Mortagne arası"
+        },
+        {
+          "id": 440,
+          "isim": "Verneuil"
+        },
+        {
+          "id": 441,
+          "isim": "Verneuil - Argentan arası"
+        },
+        {
+          "id": 442,
+          "isim": "Argentan"
+        },
+        {
+          "id": 2702,
+          "isim": "Avranches - Argentan arası"
+        },
+        {
+          "id": 78,
+          "isim": "Avranches"
+        },
+        {
+          "id": 2712,
+          "isim": "Avranches - Saint-Brieuc arası"
+        },
+        {
+          "id": 99,
+          "isim": "Saint-Brieuc"
+        },
+        {
+          "id": 100,
+          "isim": "Saint-Brieuc - Tréguier arası"
+        },
+        {
+          "id": 101,
+          "isim": "Tréguier"
+        },
+        {
+          "id": 257,
+          "isim": "Tréguier - Saint Pol de Léon arası"
+        },
+        {
+          "id": 258,
+          "isim": "Saint Pol de Léon - Tréguier arası"
+        },
+        {
+          "id": 259,
+          "isim": "Saint Pol de Léon"
+        }
+      ],
+      "kalan_adim": 31,
+      "kalan_gun": 16,
+      "gunler": [
+        {
+          "gun": 1,
+          "varis_id": 225,
+          "varis": "Dole",
+          "duraklar": [
+            {
+              "id": 234,
+              "isim": "Dole - Poligny arası"
+            },
+            {
+              "id": 225,
+              "isim": "Dole"
+            }
+          ]
+        },
+        {
+          "gun": 2,
+          "varis_id": 64,
+          "varis": "Dijon",
+          "duraklar": [
+            {
+              "id": 224,
+              "isim": "Dijon - Dole arası"
+            },
+            {
+              "id": 64,
+              "isim": "Dijon"
+            }
+          ]
+        },
+        {
+          "gun": 3,
+          "varis_id": 62,
+          "varis": "Sémur",
+          "duraklar": [
+            {
+              "id": 63,
+              "isim": "Sémur - Dijon arası"
+            },
+            {
+              "id": 62,
+              "isim": "Sémur"
+            }
+          ]
+        },
+        {
+          "gun": 4,
+          "varis_id": 37,
+          "varis": "Tonnerre",
+          "duraklar": [
+            {
+              "id": 60,
+              "isim": "Tonnerre - Sémur arası"
+            },
+            {
+              "id": 37,
+              "isim": "Tonnerre"
+            }
+          ]
+        },
+        {
+          "gun": 5,
+          "varis_id": 30,
+          "varis": "Conflans-lès-Sens",
+          "duraklar": [
+            {
+              "id": 35,
+              "isim": "Conflans-lès-Sens - Tonnerre arası"
+            },
+            {
+              "id": 30,
+              "isim": "Conflans-lès-Sens"
+            }
+          ]
+        },
+        {
+          "gun": 6,
+          "varis_id": 388,
+          "varis": "Montargis",
+          "duraklar": [
+            {
+              "id": 393,
+              "isim": "Conflans-lès-Sens - Montargis arası"
+            },
+            {
+              "id": 388,
+              "isim": "Montargis"
+            }
+          ]
+        },
+        {
+          "gun": 7,
+          "varis_id": 385,
+          "varis": "Orléans",
+          "duraklar": [
+            {
+              "id": 387,
+              "isim": "Orléans - Montargis arası"
+            },
+            {
+              "id": 385,
+              "isim": "Orléans"
+            }
+          ]
+        },
+        {
+          "gun": 8,
+          "varis_id": 382,
+          "varis": "Patay",
+          "duraklar": [
+            {
+              "id": 384,
+              "isim": "Patay - Orléans arası"
+            },
+            {
+              "id": 382,
+              "isim": "Patay"
+            }
+          ]
+        },
+        {
+          "gun": 9,
+          "varis_id": 978,
+          "varis": "Patay - Verneuil arası",
+          "duraklar": [
+            {
+              "id": 383,
+              "isim": "Patay - Blois arası"
+            },
+            {
+              "id": 978,
+              "isim": "Patay - Verneuil arası"
+            }
+          ]
+        },
+        {
+          "gun": 10,
+          "varis_id": 440,
+          "varis": "Verneuil",
+          "duraklar": [
+            {
+              "id": 979,
+              "isim": "Verneuil - Mortagne arası"
+            },
+            {
+              "id": 440,
+              "isim": "Verneuil"
+            }
+          ]
+        },
+        {
+          "gun": 11,
+          "varis_id": 442,
+          "varis": "Argentan",
+          "duraklar": [
+            {
+              "id": 441,
+              "isim": "Verneuil - Argentan arası"
+            },
+            {
+              "id": 442,
+              "isim": "Argentan"
+            }
+          ]
+        },
+        {
+          "gun": 12,
+          "varis_id": 78,
+          "varis": "Avranches",
+          "duraklar": [
+            {
+              "id": 2702,
+              "isim": "Avranches - Argentan arası"
+            },
+            {
+              "id": 78,
+              "isim": "Avranches"
+            }
+          ]
+        },
+        {
+          "gun": 13,
+          "varis_id": 99,
+          "varis": "Saint-Brieuc",
+          "duraklar": [
+            {
+              "id": 2712,
+              "isim": "Avranches - Saint-Brieuc arası"
+            },
+            {
+              "id": 99,
+              "isim": "Saint-Brieuc"
+            }
+          ]
+        },
+        {
+          "gun": 14,
+          "varis_id": 101,
+          "varis": "Tréguier",
+          "duraklar": [
+            {
+              "id": 100,
+              "isim": "Saint-Brieuc - Tréguier arası"
+            },
+            {
+              "id": 101,
+              "isim": "Tréguier"
+            }
+          ]
+        },
+        {
+          "gun": 15,
+          "varis_id": 258,
+          "varis": "Saint Pol de Léon - Tréguier arası",
+          "duraklar": [
+            {
+              "id": 257,
+              "isim": "Tréguier - Saint Pol de Léon arası"
+            },
+            {
+              "id": 258,
+              "isim": "Saint Pol de Léon - Tréguier arası"
+            }
+          ]
+        },
+        {
+          "gun": 16,
+          "varis_id": 259,
+          "varis": "Saint Pol de Léon",
+          "duraklar": [
+            {
+              "id": 259,
+              "isim": "Saint Pol de Léon"
+            }
+          ]
+        }
+      ],
+      "lider": "",
+      "rol": "tek"
     },
     {
       "hesap": "korhan",
       "tur": "seyahat",
+      "kaynak": "ayar",
+      "nereden": "Poligny",
+      "yolda": false,
+      "bot_kalan_gun": 16,
+      "nereden_id": 235,
       "hedef": "Saint Pol de Léon",
-      "nereden": "",
-      "sebep": "konum okunamadı (yolcu raporunda da yok)",
-      "kaynak": "ayar"
+      "hedef_id": 259,
+      "jetonlu": false,
+      "adim_hakki": 2,
+      "rota": [
+        {
+          "id": 235,
+          "isim": "Poligny"
+        },
+        {
+          "id": 234,
+          "isim": "Dole - Poligny arası"
+        },
+        {
+          "id": 225,
+          "isim": "Dole"
+        },
+        {
+          "id": 224,
+          "isim": "Dijon - Dole arası"
+        },
+        {
+          "id": 64,
+          "isim": "Dijon"
+        },
+        {
+          "id": 63,
+          "isim": "Sémur - Dijon arası"
+        },
+        {
+          "id": 62,
+          "isim": "Sémur"
+        },
+        {
+          "id": 60,
+          "isim": "Tonnerre - Sémur arası"
+        },
+        {
+          "id": 37,
+          "isim": "Tonnerre"
+        },
+        {
+          "id": 35,
+          "isim": "Conflans-lès-Sens - Tonnerre arası"
+        },
+        {
+          "id": 30,
+          "isim": "Conflans-lès-Sens"
+        },
+        {
+          "id": 393,
+          "isim": "Conflans-lès-Sens - Montargis arası"
+        },
+        {
+          "id": 388,
+          "isim": "Montargis"
+        },
+        {
+          "id": 387,
+          "isim": "Orléans - Montargis arası"
+        },
+        {
+          "id": 385,
+          "isim": "Orléans"
+        },
+        {
+          "id": 384,
+          "isim": "Patay - Orléans arası"
+        },
+        {
+          "id": 382,
+          "isim": "Patay"
+        },
+        {
+          "id": 383,
+          "isim": "Patay - Blois arası"
+        },
+        {
+          "id": 978,
+          "isim": "Patay - Verneuil arası"
+        },
+        {
+          "id": 979,
+          "isim": "Verneuil - Mortagne arası"
+        },
+        {
+          "id": 440,
+          "isim": "Verneuil"
+        },
+        {
+          "id": 441,
+          "isim": "Verneuil - Argentan arası"
+        },
+        {
+          "id": 442,
+          "isim": "Argentan"
+        },
+        {
+          "id": 2702,
+          "isim": "Avranches - Argentan arası"
+        },
+        {
+          "id": 78,
+          "isim": "Avranches"
+        },
+        {
+          "id": 2712,
+          "isim": "Avranches - Saint-Brieuc arası"
+        },
+        {
+          "id": 99,
+          "isim": "Saint-Brieuc"
+        },
+        {
+          "id": 100,
+          "isim": "Saint-Brieuc - Tréguier arası"
+        },
+        {
+          "id": 101,
+          "isim": "Tréguier"
+        },
+        {
+          "id": 257,
+          "isim": "Tréguier - Saint Pol de Léon arası"
+        },
+        {
+          "id": 258,
+          "isim": "Saint Pol de Léon - Tréguier arası"
+        },
+        {
+          "id": 259,
+          "isim": "Saint Pol de Léon"
+        }
+      ],
+      "kalan_adim": 31,
+      "kalan_gun": 16,
+      "gunler": [
+        {
+          "gun": 1,
+          "varis_id": 225,
+          "varis": "Dole",
+          "duraklar": [
+            {
+              "id": 234,
+              "isim": "Dole - Poligny arası"
+            },
+            {
+              "id": 225,
+              "isim": "Dole"
+            }
+          ]
+        },
+        {
+          "gun": 2,
+          "varis_id": 64,
+          "varis": "Dijon",
+          "duraklar": [
+            {
+              "id": 224,
+              "isim": "Dijon - Dole arası"
+            },
+            {
+              "id": 64,
+              "isim": "Dijon"
+            }
+          ]
+        },
+        {
+          "gun": 3,
+          "varis_id": 62,
+          "varis": "Sémur",
+          "duraklar": [
+            {
+              "id": 63,
+              "isim": "Sémur - Dijon arası"
+            },
+            {
+              "id": 62,
+              "isim": "Sémur"
+            }
+          ]
+        },
+        {
+          "gun": 4,
+          "varis_id": 37,
+          "varis": "Tonnerre",
+          "duraklar": [
+            {
+              "id": 60,
+              "isim": "Tonnerre - Sémur arası"
+            },
+            {
+              "id": 37,
+              "isim": "Tonnerre"
+            }
+          ]
+        },
+        {
+          "gun": 5,
+          "varis_id": 30,
+          "varis": "Conflans-lès-Sens",
+          "duraklar": [
+            {
+              "id": 35,
+              "isim": "Conflans-lès-Sens - Tonnerre arası"
+            },
+            {
+              "id": 30,
+              "isim": "Conflans-lès-Sens"
+            }
+          ]
+        },
+        {
+          "gun": 6,
+          "varis_id": 388,
+          "varis": "Montargis",
+          "duraklar": [
+            {
+              "id": 393,
+              "isim": "Conflans-lès-Sens - Montargis arası"
+            },
+            {
+              "id": 388,
+              "isim": "Montargis"
+            }
+          ]
+        },
+        {
+          "gun": 7,
+          "varis_id": 385,
+          "varis": "Orléans",
+          "duraklar": [
+            {
+              "id": 387,
+              "isim": "Orléans - Montargis arası"
+            },
+            {
+              "id": 385,
+              "isim": "Orléans"
+            }
+          ]
+        },
+        {
+          "gun": 8,
+          "varis_id": 382,
+          "varis": "Patay",
+          "duraklar": [
+            {
+              "id": 384,
+              "isim": "Patay - Orléans arası"
+            },
+            {
+              "id": 382,
+              "isim": "Patay"
+            }
+          ]
+        },
+        {
+          "gun": 9,
+          "varis_id": 978,
+          "varis": "Patay - Verneuil arası",
+          "duraklar": [
+            {
+              "id": 383,
+              "isim": "Patay - Blois arası"
+            },
+            {
+              "id": 978,
+              "isim": "Patay - Verneuil arası"
+            }
+          ]
+        },
+        {
+          "gun": 10,
+          "varis_id": 440,
+          "varis": "Verneuil",
+          "duraklar": [
+            {
+              "id": 979,
+              "isim": "Verneuil - Mortagne arası"
+            },
+            {
+              "id": 440,
+              "isim": "Verneuil"
+            }
+          ]
+        },
+        {
+          "gun": 11,
+          "varis_id": 442,
+          "varis": "Argentan",
+          "duraklar": [
+            {
+              "id": 441,
+              "isim": "Verneuil - Argentan arası"
+            },
+            {
+              "id": 442,
+              "isim": "Argentan"
+            }
+          ]
+        },
+        {
+          "gun": 12,
+          "varis_id": 78,
+          "varis": "Avranches",
+          "duraklar": [
+            {
+              "id": 2702,
+              "isim": "Avranches - Argentan arası"
+            },
+            {
+              "id": 78,
+              "isim": "Avranches"
+            }
+          ]
+        },
+        {
+          "gun": 13,
+          "varis_id": 99,
+          "varis": "Saint-Brieuc",
+          "duraklar": [
+            {
+              "id": 2712,
+              "isim": "Avranches - Saint-Brieuc arası"
+            },
+            {
+              "id": 99,
+              "isim": "Saint-Brieuc"
+            }
+          ]
+        },
+        {
+          "gun": 14,
+          "varis_id": 101,
+          "varis": "Tréguier",
+          "duraklar": [
+            {
+              "id": 100,
+              "isim": "Saint-Brieuc - Tréguier arası"
+            },
+            {
+              "id": 101,
+              "isim": "Tréguier"
+            }
+          ]
+        },
+        {
+          "gun": 15,
+          "varis_id": 258,
+          "varis": "Saint Pol de Léon - Tréguier arası",
+          "duraklar": [
+            {
+              "id": 257,
+              "isim": "Tréguier - Saint Pol de Léon arası"
+            },
+            {
+              "id": 258,
+              "isim": "Saint Pol de Léon - Tréguier arası"
+            }
+          ]
+        },
+        {
+          "gun": 16,
+          "varis_id": 259,
+          "varis": "Saint Pol de Léon",
+          "duraklar": [
+            {
+              "id": 259,
+              "isim": "Saint Pol de Léon"
+            }
+          ]
+        }
+      ],
+      "lider": "",
+      "rol": "tek"
     },
     {
       "hesap": "yellowsmith",
       "tur": "seyahat",
+      "kaynak": "ayar",
+      "nereden": "Poligny",
+      "yolda": false,
+      "bot_kalan_gun": 8,
+      "nereden_id": 235,
       "hedef": "Rennes",
-      "nereden": "",
-      "sebep": "konum okunamadı (yolcu raporunda da yok)",
-      "kaynak": "ayar"
+      "hedef_id": 90,
+      "jetonlu": false,
+      "adim_hakki": 2,
+      "rota": [
+        {
+          "id": 235,
+          "isim": "Poligny"
+        },
+        {
+          "id": 234,
+          "isim": "Dole - Poligny arası"
+        },
+        {
+          "id": 225,
+          "isim": "Dole"
+        },
+        {
+          "id": 224,
+          "isim": "Dijon - Dole arası"
+        },
+        {
+          "id": 64,
+          "isim": "Dijon"
+        },
+        {
+          "id": 63,
+          "isim": "Sémur - Dijon arası"
+        },
+        {
+          "id": 62,
+          "isim": "Sémur"
+        },
+        {
+          "id": 60,
+          "isim": "Tonnerre - Sémur arası"
+        },
+        {
+          "id": 37,
+          "isim": "Tonnerre"
+        },
+        {
+          "id": 35,
+          "isim": "Conflans-lès-Sens - Tonnerre arası"
+        },
+        {
+          "id": 30,
+          "isim": "Conflans-lès-Sens"
+        },
+        {
+          "id": 393,
+          "isim": "Conflans-lès-Sens - Montargis arası"
+        },
+        {
+          "id": 388,
+          "isim": "Montargis"
+        },
+        {
+          "id": 387,
+          "isim": "Orléans - Montargis arası"
+        },
+        {
+          "id": 385,
+          "isim": "Orléans"
+        },
+        {
+          "id": 384,
+          "isim": "Patay - Orléans arası"
+        },
+        {
+          "id": 382,
+          "isim": "Patay"
+        },
+        {
+          "id": 383,
+          "isim": "Patay - Blois arası"
+        },
+        {
+          "id": 978,
+          "isim": "Patay - Verneuil arası"
+        },
+        {
+          "id": 979,
+          "isim": "Verneuil - Mortagne arası"
+        },
+        {
+          "id": 440,
+          "isim": "Verneuil"
+        },
+        {
+          "id": 441,
+          "isim": "Verneuil - Argentan arası"
+        },
+        {
+          "id": 442,
+          "isim": "Argentan"
+        },
+        {
+          "id": 2702,
+          "isim": "Avranches - Argentan arası"
+        },
+        {
+          "id": 78,
+          "isim": "Avranches"
+        },
+        {
+          "id": 87,
+          "isim": "Avranches - Fougères arası"
+        },
+        {
+          "id": 88,
+          "isim": "Fougères"
+        },
+        {
+          "id": 89,
+          "isim": "Fougères - Rennes arası"
+        },
+        {
+          "id": 90,
+          "isim": "Rennes"
+        }
+      ],
+      "kalan_adim": 28,
+      "kalan_gun": 14,
+      "gunler": [
+        {
+          "gun": 1,
+          "varis_id": 225,
+          "varis": "Dole",
+          "duraklar": [
+            {
+              "id": 234,
+              "isim": "Dole - Poligny arası"
+            },
+            {
+              "id": 225,
+              "isim": "Dole"
+            }
+          ]
+        },
+        {
+          "gun": 2,
+          "varis_id": 64,
+          "varis": "Dijon",
+          "duraklar": [
+            {
+              "id": 224,
+              "isim": "Dijon - Dole arası"
+            },
+            {
+              "id": 64,
+              "isim": "Dijon"
+            }
+          ]
+        },
+        {
+          "gun": 3,
+          "varis_id": 62,
+          "varis": "Sémur",
+          "duraklar": [
+            {
+              "id": 63,
+              "isim": "Sémur - Dijon arası"
+            },
+            {
+              "id": 62,
+              "isim": "Sémur"
+            }
+          ]
+        },
+        {
+          "gun": 4,
+          "varis_id": 37,
+          "varis": "Tonnerre",
+          "duraklar": [
+            {
+              "id": 60,
+              "isim": "Tonnerre - Sémur arası"
+            },
+            {
+              "id": 37,
+              "isim": "Tonnerre"
+            }
+          ]
+        },
+        {
+          "gun": 5,
+          "varis_id": 30,
+          "varis": "Conflans-lès-Sens",
+          "duraklar": [
+            {
+              "id": 35,
+              "isim": "Conflans-lès-Sens - Tonnerre arası"
+            },
+            {
+              "id": 30,
+              "isim": "Conflans-lès-Sens"
+            }
+          ]
+        },
+        {
+          "gun": 6,
+          "varis_id": 388,
+          "varis": "Montargis",
+          "duraklar": [
+            {
+              "id": 393,
+              "isim": "Conflans-lès-Sens - Montargis arası"
+            },
+            {
+              "id": 388,
+              "isim": "Montargis"
+            }
+          ]
+        },
+        {
+          "gun": 7,
+          "varis_id": 385,
+          "varis": "Orléans",
+          "duraklar": [
+            {
+              "id": 387,
+              "isim": "Orléans - Montargis arası"
+            },
+            {
+              "id": 385,
+              "isim": "Orléans"
+            }
+          ]
+        },
+        {
+          "gun": 8,
+          "varis_id": 382,
+          "varis": "Patay",
+          "duraklar": [
+            {
+              "id": 384,
+              "isim": "Patay - Orléans arası"
+            },
+            {
+              "id": 382,
+              "isim": "Patay"
+            }
+          ]
+        },
+        {
+          "gun": 9,
+          "varis_id": 978,
+          "varis": "Patay - Verneuil arası",
+          "duraklar": [
+            {
+              "id": 383,
+              "isim": "Patay - Blois arası"
+            },
+            {
+              "id": 978,
+              "isim": "Patay - Verneuil arası"
+            }
+          ]
+        },
+        {
+          "gun": 10,
+          "varis_id": 440,
+          "varis": "Verneuil",
+          "duraklar": [
+            {
+              "id": 979,
+              "isim": "Verneuil - Mortagne arası"
+            },
+            {
+              "id": 440,
+              "isim": "Verneuil"
+            }
+          ]
+        },
+        {
+          "gun": 11,
+          "varis_id": 442,
+          "varis": "Argentan",
+          "duraklar": [
+            {
+              "id": 441,
+              "isim": "Verneuil - Argentan arası"
+            },
+            {
+              "id": 442,
+              "isim": "Argentan"
+            }
+          ]
+        },
+        {
+          "gun": 12,
+          "varis_id": 78,
+          "varis": "Avranches",
+          "duraklar": [
+            {
+              "id": 2702,
+              "isim": "Avranches - Argentan arası"
+            },
+            {
+              "id": 78,
+              "isim": "Avranches"
+            }
+          ]
+        },
+        {
+          "gun": 13,
+          "varis_id": 88,
+          "varis": "Fougères",
+          "duraklar": [
+            {
+              "id": 87,
+              "isim": "Avranches - Fougères arası"
+            },
+            {
+              "id": 88,
+              "isim": "Fougères"
+            }
+          ]
+        },
+        {
+          "gun": 14,
+          "varis_id": 90,
+          "varis": "Rennes",
+          "duraklar": [
+            {
+              "id": 89,
+              "isim": "Fougères - Rennes arası"
+            },
+            {
+              "id": 90,
+              "isim": "Rennes"
+            }
+          ]
+        }
+      ],
+      "lider": "",
+      "rol": "tek"
     },
     {
       "hesap": "cptcorsair",
       "tur": "seyahat",
+      "kaynak": "ayar",
+      "nereden": "Briançon",
+      "yolda": false,
+      "bot_kalan_gun": 18,
+      "nereden_id": 256,
       "hedef": "Rohan",
-      "nereden": "",
-      "sebep": "konum okunamadı (yolcu raporunda da yok)",
-      "kaynak": "ayar"
+      "hedef_id": 94,
+      "jetonlu": false,
+      "adim_hakki": 2,
+      "rota": [
+        {
+          "id": 256,
+          "isim": "Briançon"
+        },
+        {
+          "id": 2768,
+          "isim": "Briançon - Chambéry arası"
+        },
+        {
+          "id": 2767,
+          "isim": "Chambéry - Briançon arası"
+        },
+        {
+          "id": 266,
+          "isim": "Chambéry"
+        },
+        {
+          "id": 265,
+          "isim": "Belley - Chambéry arası"
+        },
+        {
+          "id": 264,
+          "isim": "Belley"
+        },
+        {
+          "id": 263,
+          "isim": "Bourg - Belley arası"
+        },
+        {
+          "id": 262,
+          "isim": "Bourg"
+        },
+        {
+          "id": 261,
+          "isim": "Mâcon - Bourg arası"
+        },
+        {
+          "id": 83,
+          "isim": "Mâcon"
+        },
+        {
+          "id": 2750,
+          "isim": "Mâcon - Montpensier arası"
+        },
+        {
+          "id": 133,
+          "isim": "Montpensier"
+        },
+        {
+          "id": 153,
+          "isim": "Montpensier - Montluçon arası"
+        },
+        {
+          "id": 152,
+          "isim": "Montluçon"
+        },
+        {
+          "id": 214,
+          "isim": "Montluçon - Guéret arası"
+        },
+        {
+          "id": 213,
+          "isim": "Guéret - Montluçon arası"
+        },
+        {
+          "id": 210,
+          "isim": "Guéret"
+        },
+        {
+          "id": 211,
+          "isim": "Guéret - Châteauroux arası"
+        },
+        {
+          "id": 212,
+          "isim": "Châteauroux - Guéret arası"
+        },
+        {
+          "id": 107,
+          "isim": "Châteauroux"
+        },
+        {
+          "id": 145,
+          "isim": "Châteauroux - Loches arası"
+        },
+        {
+          "id": 144,
+          "isim": "Loches - Châteauroux arası"
+        },
+        {
+          "id": 143,
+          "isim": "Loches"
+        },
+        {
+          "id": 150,
+          "isim": "Loches - Chinon arası"
+        },
+        {
+          "id": 149,
+          "isim": "Chinon"
+        },
+        {
+          "id": 154,
+          "isim": "Chinon - Saumur arası"
+        },
+        {
+          "id": 155,
+          "isim": "Saumur"
+        },
+        {
+          "id": 156,
+          "isim": "Saumur - Angers arası"
+        },
+        {
+          "id": 157,
+          "isim": "Angers"
+        },
+        {
+          "id": 160,
+          "isim": "Angers - Craon arası"
+        },
+        {
+          "id": 161,
+          "isim": "Craon"
+        },
+        {
+          "id": 2713,
+          "isim": "Craon - Rieux arası"
+        },
+        {
+          "id": 163,
+          "isim": "Rieux"
+        },
+        {
+          "id": 162,
+          "isim": "Vannes - Rieux arası"
+        },
+        {
+          "id": 96,
+          "isim": "Vannes"
+        },
+        {
+          "id": 95,
+          "isim": "Rohan - Vannes arası"
+        },
+        {
+          "id": 94,
+          "isim": "Rohan"
+        }
+      ],
+      "kalan_adim": 36,
+      "kalan_gun": 18,
+      "gunler": [
+        {
+          "gun": 1,
+          "varis_id": 2767,
+          "varis": "Chambéry - Briançon arası",
+          "duraklar": [
+            {
+              "id": 2768,
+              "isim": "Briançon - Chambéry arası"
+            },
+            {
+              "id": 2767,
+              "isim": "Chambéry - Briançon arası"
+            }
+          ]
+        },
+        {
+          "gun": 2,
+          "varis_id": 265,
+          "varis": "Belley - Chambéry arası",
+          "duraklar": [
+            {
+              "id": 266,
+              "isim": "Chambéry"
+            },
+            {
+              "id": 265,
+              "isim": "Belley - Chambéry arası"
+            }
+          ]
+        },
+        {
+          "gun": 3,
+          "varis_id": 263,
+          "varis": "Bourg - Belley arası",
+          "duraklar": [
+            {
+              "id": 264,
+              "isim": "Belley"
+            },
+            {
+              "id": 263,
+              "isim": "Bourg - Belley arası"
+            }
+          ]
+        },
+        {
+          "gun": 4,
+          "varis_id": 261,
+          "varis": "Mâcon - Bourg arası",
+          "duraklar": [
+            {
+              "id": 262,
+              "isim": "Bourg"
+            },
+            {
+              "id": 261,
+              "isim": "Mâcon - Bourg arası"
+            }
+          ]
+        },
+        {
+          "gun": 5,
+          "varis_id": 2750,
+          "varis": "Mâcon - Montpensier arası",
+          "duraklar": [
+            {
+              "id": 83,
+              "isim": "Mâcon"
+            },
+            {
+              "id": 2750,
+              "isim": "Mâcon - Montpensier arası"
+            }
+          ]
+        },
+        {
+          "gun": 6,
+          "varis_id": 153,
+          "varis": "Montpensier - Montluçon arası",
+          "duraklar": [
+            {
+              "id": 133,
+              "isim": "Montpensier"
+            },
+            {
+              "id": 153,
+              "isim": "Montpensier - Montluçon arası"
+            }
+          ]
+        },
+        {
+          "gun": 7,
+          "varis_id": 214,
+          "varis": "Montluçon - Guéret arası",
+          "duraklar": [
+            {
+              "id": 152,
+              "isim": "Montluçon"
+            },
+            {
+              "id": 214,
+              "isim": "Montluçon - Guéret arası"
+            }
+          ]
+        },
+        {
+          "gun": 8,
+          "varis_id": 210,
+          "varis": "Guéret",
+          "duraklar": [
+            {
+              "id": 213,
+              "isim": "Guéret - Montluçon arası"
+            },
+            {
+              "id": 210,
+              "isim": "Guéret"
+            }
+          ]
+        },
+        {
+          "gun": 9,
+          "varis_id": 212,
+          "varis": "Châteauroux - Guéret arası",
+          "duraklar": [
+            {
+              "id": 211,
+              "isim": "Guéret - Châteauroux arası"
+            },
+            {
+              "id": 212,
+              "isim": "Châteauroux - Guéret arası"
+            }
+          ]
+        },
+        {
+          "gun": 10,
+          "varis_id": 145,
+          "varis": "Châteauroux - Loches arası",
+          "duraklar": [
+            {
+              "id": 107,
+              "isim": "Châteauroux"
+            },
+            {
+              "id": 145,
+              "isim": "Châteauroux - Loches arası"
+            }
+          ]
+        },
+        {
+          "gun": 11,
+          "varis_id": 143,
+          "varis": "Loches",
+          "duraklar": [
+            {
+              "id": 144,
+              "isim": "Loches - Châteauroux arası"
+            },
+            {
+              "id": 143,
+              "isim": "Loches"
+            }
+          ]
+        },
+        {
+          "gun": 12,
+          "varis_id": 149,
+          "varis": "Chinon",
+          "duraklar": [
+            {
+              "id": 150,
+              "isim": "Loches - Chinon arası"
+            },
+            {
+              "id": 149,
+              "isim": "Chinon"
+            }
+          ]
+        },
+        {
+          "gun": 13,
+          "varis_id": 155,
+          "varis": "Saumur",
+          "duraklar": [
+            {
+              "id": 154,
+              "isim": "Chinon - Saumur arası"
+            },
+            {
+              "id": 155,
+              "isim": "Saumur"
+            }
+          ]
+        },
+        {
+          "gun": 14,
+          "varis_id": 157,
+          "varis": "Angers",
+          "duraklar": [
+            {
+              "id": 156,
+              "isim": "Saumur - Angers arası"
+            },
+            {
+              "id": 157,
+              "isim": "Angers"
+            }
+          ]
+        },
+        {
+          "gun": 15,
+          "varis_id": 161,
+          "varis": "Craon",
+          "duraklar": [
+            {
+              "id": 160,
+              "isim": "Angers - Craon arası"
+            },
+            {
+              "id": 161,
+              "isim": "Craon"
+            }
+          ]
+        },
+        {
+          "gun": 16,
+          "varis_id": 163,
+          "varis": "Rieux",
+          "duraklar": [
+            {
+              "id": 2713,
+              "isim": "Craon - Rieux arası"
+            },
+            {
+              "id": 163,
+              "isim": "Rieux"
+            }
+          ]
+        },
+        {
+          "gun": 17,
+          "varis_id": 96,
+          "varis": "Vannes",
+          "duraklar": [
+            {
+              "id": 162,
+              "isim": "Vannes - Rieux arası"
+            },
+            {
+              "id": 96,
+              "isim": "Vannes"
+            }
+          ]
+        },
+        {
+          "gun": 18,
+          "varis_id": 94,
+          "varis": "Rohan",
+          "duraklar": [
+            {
+              "id": 95,
+              "isim": "Rohan - Vannes arası"
+            },
+            {
+              "id": 94,
+              "isim": "Rohan"
+            }
+          ]
+        }
+      ],
+      "lider": "",
+      "rol": "tek"
     },
     {
       "hesap": "marchosias",
       "tur": "seyahat",
+      "kaynak": "ayar",
+      "nereden": "Genève",
+      "yolda": false,
+      "bot_kalan_gun": 10,
+      "nereden_id": 270,
       "hedef": "Rennes",
-      "nereden": "",
-      "sebep": "konum okunamadı (yolcu raporunda da yok)",
-      "kaynak": "ayar"
+      "hedef_id": 90,
+      "jetonlu": false,
+      "adim_hakki": 2,
+      "rota": [
+        {
+          "id": 270,
+          "isim": "Genève"
+        },
+        {
+          "id": 271,
+          "isim": "Saint Claude - Genève arası"
+        },
+        {
+          "id": 237,
+          "isim": "Saint Claude"
+        },
+        {
+          "id": 2749,
+          "isim": "Saint Claude - Bourg arası"
+        },
+        {
+          "id": 262,
+          "isim": "Bourg"
+        },
+        {
+          "id": 261,
+          "isim": "Mâcon - Bourg arası"
+        },
+        {
+          "id": 83,
+          "isim": "Mâcon"
+        },
+        {
+          "id": 2750,
+          "isim": "Mâcon - Montpensier arası"
+        },
+        {
+          "id": 133,
+          "isim": "Montpensier"
+        },
+        {
+          "id": 153,
+          "isim": "Montpensier - Montluçon arası"
+        },
+        {
+          "id": 152,
+          "isim": "Montluçon"
+        },
+        {
+          "id": 214,
+          "isim": "Montluçon - Guéret arası"
+        },
+        {
+          "id": 213,
+          "isim": "Guéret - Montluçon arası"
+        },
+        {
+          "id": 210,
+          "isim": "Guéret"
+        },
+        {
+          "id": 211,
+          "isim": "Guéret - Châteauroux arası"
+        },
+        {
+          "id": 212,
+          "isim": "Châteauroux - Guéret arası"
+        },
+        {
+          "id": 107,
+          "isim": "Châteauroux"
+        },
+        {
+          "id": 145,
+          "isim": "Châteauroux - Loches arası"
+        },
+        {
+          "id": 144,
+          "isim": "Loches - Châteauroux arası"
+        },
+        {
+          "id": 143,
+          "isim": "Loches"
+        },
+        {
+          "id": 150,
+          "isim": "Loches - Chinon arası"
+        },
+        {
+          "id": 149,
+          "isim": "Chinon"
+        },
+        {
+          "id": 154,
+          "isim": "Chinon - Saumur arası"
+        },
+        {
+          "id": 155,
+          "isim": "Saumur"
+        },
+        {
+          "id": 156,
+          "isim": "Saumur - Angers arası"
+        },
+        {
+          "id": 157,
+          "isim": "Angers"
+        },
+        {
+          "id": 160,
+          "isim": "Angers - Craon arası"
+        },
+        {
+          "id": 161,
+          "isim": "Craon"
+        },
+        {
+          "id": 2713,
+          "isim": "Craon - Rieux arası"
+        },
+        {
+          "id": 163,
+          "isim": "Rieux"
+        },
+        {
+          "id": 164,
+          "isim": "Rennes - Rieux arası"
+        },
+        {
+          "id": 90,
+          "isim": "Rennes"
+        }
+      ],
+      "kalan_adim": 31,
+      "kalan_gun": 16,
+      "gunler": [
+        {
+          "gun": 1,
+          "varis_id": 237,
+          "varis": "Saint Claude",
+          "duraklar": [
+            {
+              "id": 271,
+              "isim": "Saint Claude - Genève arası"
+            },
+            {
+              "id": 237,
+              "isim": "Saint Claude"
+            }
+          ]
+        },
+        {
+          "gun": 2,
+          "varis_id": 262,
+          "varis": "Bourg",
+          "duraklar": [
+            {
+              "id": 2749,
+              "isim": "Saint Claude - Bourg arası"
+            },
+            {
+              "id": 262,
+              "isim": "Bourg"
+            }
+          ]
+        },
+        {
+          "gun": 3,
+          "varis_id": 83,
+          "varis": "Mâcon",
+          "duraklar": [
+            {
+              "id": 261,
+              "isim": "Mâcon - Bourg arası"
+            },
+            {
+              "id": 83,
+              "isim": "Mâcon"
+            }
+          ]
+        },
+        {
+          "gun": 4,
+          "varis_id": 133,
+          "varis": "Montpensier",
+          "duraklar": [
+            {
+              "id": 2750,
+              "isim": "Mâcon - Montpensier arası"
+            },
+            {
+              "id": 133,
+              "isim": "Montpensier"
+            }
+          ]
+        },
+        {
+          "gun": 5,
+          "varis_id": 152,
+          "varis": "Montluçon",
+          "duraklar": [
+            {
+              "id": 153,
+              "isim": "Montpensier - Montluçon arası"
+            },
+            {
+              "id": 152,
+              "isim": "Montluçon"
+            }
+          ]
+        },
+        {
+          "gun": 6,
+          "varis_id": 213,
+          "varis": "Guéret - Montluçon arası",
+          "duraklar": [
+            {
+              "id": 214,
+              "isim": "Montluçon - Guéret arası"
+            },
+            {
+              "id": 213,
+              "isim": "Guéret - Montluçon arası"
+            }
+          ]
+        },
+        {
+          "gun": 7,
+          "varis_id": 211,
+          "varis": "Guéret - Châteauroux arası",
+          "duraklar": [
+            {
+              "id": 210,
+              "isim": "Guéret"
+            },
+            {
+              "id": 211,
+              "isim": "Guéret - Châteauroux arası"
+            }
+          ]
+        },
+        {
+          "gun": 8,
+          "varis_id": 107,
+          "varis": "Châteauroux",
+          "duraklar": [
+            {
+              "id": 212,
+              "isim": "Châteauroux - Guéret arası"
+            },
+            {
+              "id": 107,
+              "isim": "Châteauroux"
+            }
+          ]
+        },
+        {
+          "gun": 9,
+          "varis_id": 144,
+          "varis": "Loches - Châteauroux arası",
+          "duraklar": [
+            {
+              "id": 145,
+              "isim": "Châteauroux - Loches arası"
+            },
+            {
+              "id": 144,
+              "isim": "Loches - Châteauroux arası"
+            }
+          ]
+        },
+        {
+          "gun": 10,
+          "varis_id": 150,
+          "varis": "Loches - Chinon arası",
+          "duraklar": [
+            {
+              "id": 143,
+              "isim": "Loches"
+            },
+            {
+              "id": 150,
+              "isim": "Loches - Chinon arası"
+            }
+          ]
+        },
+        {
+          "gun": 11,
+          "varis_id": 154,
+          "varis": "Chinon - Saumur arası",
+          "duraklar": [
+            {
+              "id": 149,
+              "isim": "Chinon"
+            },
+            {
+              "id": 154,
+              "isim": "Chinon - Saumur arası"
+            }
+          ]
+        },
+        {
+          "gun": 12,
+          "varis_id": 156,
+          "varis": "Saumur - Angers arası",
+          "duraklar": [
+            {
+              "id": 155,
+              "isim": "Saumur"
+            },
+            {
+              "id": 156,
+              "isim": "Saumur - Angers arası"
+            }
+          ]
+        },
+        {
+          "gun": 13,
+          "varis_id": 160,
+          "varis": "Angers - Craon arası",
+          "duraklar": [
+            {
+              "id": 157,
+              "isim": "Angers"
+            },
+            {
+              "id": 160,
+              "isim": "Angers - Craon arası"
+            }
+          ]
+        },
+        {
+          "gun": 14,
+          "varis_id": 2713,
+          "varis": "Craon - Rieux arası",
+          "duraklar": [
+            {
+              "id": 161,
+              "isim": "Craon"
+            },
+            {
+              "id": 2713,
+              "isim": "Craon - Rieux arası"
+            }
+          ]
+        },
+        {
+          "gun": 15,
+          "varis_id": 164,
+          "varis": "Rennes - Rieux arası",
+          "duraklar": [
+            {
+              "id": 163,
+              "isim": "Rieux"
+            },
+            {
+              "id": 164,
+              "isim": "Rennes - Rieux arası"
+            }
+          ]
+        },
+        {
+          "gun": 16,
+          "varis_id": 90,
+          "varis": "Rennes",
+          "duraklar": [
+            {
+              "id": 90,
+              "isim": "Rennes"
+            }
+          ]
+        }
+      ],
+      "lider": "",
+      "rol": "tek"
     },
     {
       "hesap": "akbaba",
       "tur": "seyahat",
+      "kaynak": "ayar",
+      "nereden": "Annecy",
+      "yolda": false,
+      "bot_kalan_gun": 17,
+      "nereden_id": 268,
       "hedef": "Tréguier",
-      "nereden": "",
-      "sebep": "konum okunamadı (yolcu raporunda da yok)",
-      "kaynak": "ayar"
-    },
-    {
-      "hesap": "Adrah",
-      "tur": "seyahat",
-      "hedef": "Wigtown",
-      "nereden": "",
-      "sebep": "konum okunamadı (yolcu raporunda da yok)",
-      "kaynak": "gorev"
+      "hedef_id": 101,
+      "jetonlu": false,
+      "adim_hakki": 2,
+      "rota": [
+        {
+          "id": 268,
+          "isim": "Annecy"
+        },
+        {
+          "id": 269,
+          "isim": "Annecy - Genève arası"
+        },
+        {
+          "id": 270,
+          "isim": "Genève"
+        },
+        {
+          "id": 271,
+          "isim": "Saint Claude - Genève arası"
+        },
+        {
+          "id": 237,
+          "isim": "Saint Claude"
+        },
+        {
+          "id": 236,
+          "isim": "Poligny - Saint Claude arası"
+        },
+        {
+          "id": 235,
+          "isim": "Poligny"
+        },
+        {
+          "id": 234,
+          "isim": "Dole - Poligny arası"
+        },
+        {
+          "id": 225,
+          "isim": "Dole"
+        },
+        {
+          "id": 224,
+          "isim": "Dijon - Dole arası"
+        },
+        {
+          "id": 64,
+          "isim": "Dijon"
+        },
+        {
+          "id": 63,
+          "isim": "Sémur - Dijon arası"
+        },
+        {
+          "id": 62,
+          "isim": "Sémur"
+        },
+        {
+          "id": 60,
+          "isim": "Tonnerre - Sémur arası"
+        },
+        {
+          "id": 37,
+          "isim": "Tonnerre"
+        },
+        {
+          "id": 35,
+          "isim": "Conflans-lès-Sens - Tonnerre arası"
+        },
+        {
+          "id": 30,
+          "isim": "Conflans-lès-Sens"
+        },
+        {
+          "id": 393,
+          "isim": "Conflans-lès-Sens - Montargis arası"
+        },
+        {
+          "id": 388,
+          "isim": "Montargis"
+        },
+        {
+          "id": 387,
+          "isim": "Orléans - Montargis arası"
+        },
+        {
+          "id": 385,
+          "isim": "Orléans"
+        },
+        {
+          "id": 384,
+          "isim": "Patay - Orléans arası"
+        },
+        {
+          "id": 382,
+          "isim": "Patay"
+        },
+        {
+          "id": 383,
+          "isim": "Patay - Blois arası"
+        },
+        {
+          "id": 978,
+          "isim": "Patay - Verneuil arası"
+        },
+        {
+          "id": 979,
+          "isim": "Verneuil - Mortagne arası"
+        },
+        {
+          "id": 440,
+          "isim": "Verneuil"
+        },
+        {
+          "id": 441,
+          "isim": "Verneuil - Argentan arası"
+        },
+        {
+          "id": 442,
+          "isim": "Argentan"
+        },
+        {
+          "id": 2702,
+          "isim": "Avranches - Argentan arası"
+        },
+        {
+          "id": 78,
+          "isim": "Avranches"
+        },
+        {
+          "id": 2712,
+          "isim": "Avranches - Saint-Brieuc arası"
+        },
+        {
+          "id": 99,
+          "isim": "Saint-Brieuc"
+        },
+        {
+          "id": 100,
+          "isim": "Saint-Brieuc - Tréguier arası"
+        },
+        {
+          "id": 101,
+          "isim": "Tréguier"
+        }
+      ],
+      "kalan_adim": 34,
+      "kalan_gun": 17,
+      "gunler": [
+        {
+          "gun": 1,
+          "varis_id": 270,
+          "varis": "Genève",
+          "duraklar": [
+            {
+              "id": 269,
+              "isim": "Annecy - Genève arası"
+            },
+            {
+              "id": 270,
+              "isim": "Genève"
+            }
+          ]
+        },
+        {
+          "gun": 2,
+          "varis_id": 237,
+          "varis": "Saint Claude",
+          "duraklar": [
+            {
+              "id": 271,
+              "isim": "Saint Claude - Genève arası"
+            },
+            {
+              "id": 237,
+              "isim": "Saint Claude"
+            }
+          ]
+        },
+        {
+          "gun": 3,
+          "varis_id": 235,
+          "varis": "Poligny",
+          "duraklar": [
+            {
+              "id": 236,
+              "isim": "Poligny - Saint Claude arası"
+            },
+            {
+              "id": 235,
+              "isim": "Poligny"
+            }
+          ]
+        },
+        {
+          "gun": 4,
+          "varis_id": 225,
+          "varis": "Dole",
+          "duraklar": [
+            {
+              "id": 234,
+              "isim": "Dole - Poligny arası"
+            },
+            {
+              "id": 225,
+              "isim": "Dole"
+            }
+          ]
+        },
+        {
+          "gun": 5,
+          "varis_id": 64,
+          "varis": "Dijon",
+          "duraklar": [
+            {
+              "id": 224,
+              "isim": "Dijon - Dole arası"
+            },
+            {
+              "id": 64,
+              "isim": "Dijon"
+            }
+          ]
+        },
+        {
+          "gun": 6,
+          "varis_id": 62,
+          "varis": "Sémur",
+          "duraklar": [
+            {
+              "id": 63,
+              "isim": "Sémur - Dijon arası"
+            },
+            {
+              "id": 62,
+              "isim": "Sémur"
+            }
+          ]
+        },
+        {
+          "gun": 7,
+          "varis_id": 37,
+          "varis": "Tonnerre",
+          "duraklar": [
+            {
+              "id": 60,
+              "isim": "Tonnerre - Sémur arası"
+            },
+            {
+              "id": 37,
+              "isim": "Tonnerre"
+            }
+          ]
+        },
+        {
+          "gun": 8,
+          "varis_id": 30,
+          "varis": "Conflans-lès-Sens",
+          "duraklar": [
+            {
+              "id": 35,
+              "isim": "Conflans-lès-Sens - Tonnerre arası"
+            },
+            {
+              "id": 30,
+              "isim": "Conflans-lès-Sens"
+            }
+          ]
+        },
+        {
+          "gun": 9,
+          "varis_id": 388,
+          "varis": "Montargis",
+          "duraklar": [
+            {
+              "id": 393,
+              "isim": "Conflans-lès-Sens - Montargis arası"
+            },
+            {
+              "id": 388,
+              "isim": "Montargis"
+            }
+          ]
+        },
+        {
+          "gun": 10,
+          "varis_id": 385,
+          "varis": "Orléans",
+          "duraklar": [
+            {
+              "id": 387,
+              "isim": "Orléans - Montargis arası"
+            },
+            {
+              "id": 385,
+              "isim": "Orléans"
+            }
+          ]
+        },
+        {
+          "gun": 11,
+          "varis_id": 382,
+          "varis": "Patay",
+          "duraklar": [
+            {
+              "id": 384,
+              "isim": "Patay - Orléans arası"
+            },
+            {
+              "id": 382,
+              "isim": "Patay"
+            }
+          ]
+        },
+        {
+          "gun": 12,
+          "varis_id": 978,
+          "varis": "Patay - Verneuil arası",
+          "duraklar": [
+            {
+              "id": 383,
+              "isim": "Patay - Blois arası"
+            },
+            {
+              "id": 978,
+              "isim": "Patay - Verneuil arası"
+            }
+          ]
+        },
+        {
+          "gun": 13,
+          "varis_id": 440,
+          "varis": "Verneuil",
+          "duraklar": [
+            {
+              "id": 979,
+              "isim": "Verneuil - Mortagne arası"
+            },
+            {
+              "id": 440,
+              "isim": "Verneuil"
+            }
+          ]
+        },
+        {
+          "gun": 14,
+          "varis_id": 442,
+          "varis": "Argentan",
+          "duraklar": [
+            {
+              "id": 441,
+              "isim": "Verneuil - Argentan arası"
+            },
+            {
+              "id": 442,
+              "isim": "Argentan"
+            }
+          ]
+        },
+        {
+          "gun": 15,
+          "varis_id": 78,
+          "varis": "Avranches",
+          "duraklar": [
+            {
+              "id": 2702,
+              "isim": "Avranches - Argentan arası"
+            },
+            {
+              "id": 78,
+              "isim": "Avranches"
+            }
+          ]
+        },
+        {
+          "gun": 16,
+          "varis_id": 99,
+          "varis": "Saint-Brieuc",
+          "duraklar": [
+            {
+              "id": 2712,
+              "isim": "Avranches - Saint-Brieuc arası"
+            },
+            {
+              "id": 99,
+              "isim": "Saint-Brieuc"
+            }
+          ]
+        },
+        {
+          "gun": 17,
+          "varis_id": 101,
+          "varis": "Tréguier",
+          "duraklar": [
+            {
+              "id": 100,
+              "isim": "Saint-Brieuc - Tréguier arası"
+            },
+            {
+              "id": 101,
+              "isim": "Tréguier"
+            }
+          ]
+        }
+      ],
+      "lider": "",
+      "rol": "tek"
     },
     {
       "hesap": "drakania",
       "tur": "seyahat",
+      "kaynak": "ayar",
+      "nereden": "Briançon",
+      "yolda": false,
+      "bot_kalan_gun": 18,
+      "nereden_id": 256,
       "hedef": "Rohan",
-      "nereden": "",
-      "sebep": "konum okunamadı (yolcu raporunda da yok)",
-      "kaynak": "ayar"
+      "hedef_id": 94,
+      "jetonlu": false,
+      "adim_hakki": 2,
+      "rota": [
+        {
+          "id": 256,
+          "isim": "Briançon"
+        },
+        {
+          "id": 2768,
+          "isim": "Briançon - Chambéry arası"
+        },
+        {
+          "id": 2767,
+          "isim": "Chambéry - Briançon arası"
+        },
+        {
+          "id": 266,
+          "isim": "Chambéry"
+        },
+        {
+          "id": 265,
+          "isim": "Belley - Chambéry arası"
+        },
+        {
+          "id": 264,
+          "isim": "Belley"
+        },
+        {
+          "id": 263,
+          "isim": "Bourg - Belley arası"
+        },
+        {
+          "id": 262,
+          "isim": "Bourg"
+        },
+        {
+          "id": 261,
+          "isim": "Mâcon - Bourg arası"
+        },
+        {
+          "id": 83,
+          "isim": "Mâcon"
+        },
+        {
+          "id": 2750,
+          "isim": "Mâcon - Montpensier arası"
+        },
+        {
+          "id": 133,
+          "isim": "Montpensier"
+        },
+        {
+          "id": 153,
+          "isim": "Montpensier - Montluçon arası"
+        },
+        {
+          "id": 152,
+          "isim": "Montluçon"
+        },
+        {
+          "id": 214,
+          "isim": "Montluçon - Guéret arası"
+        },
+        {
+          "id": 213,
+          "isim": "Guéret - Montluçon arası"
+        },
+        {
+          "id": 210,
+          "isim": "Guéret"
+        },
+        {
+          "id": 211,
+          "isim": "Guéret - Châteauroux arası"
+        },
+        {
+          "id": 212,
+          "isim": "Châteauroux - Guéret arası"
+        },
+        {
+          "id": 107,
+          "isim": "Châteauroux"
+        },
+        {
+          "id": 145,
+          "isim": "Châteauroux - Loches arası"
+        },
+        {
+          "id": 144,
+          "isim": "Loches - Châteauroux arası"
+        },
+        {
+          "id": 143,
+          "isim": "Loches"
+        },
+        {
+          "id": 150,
+          "isim": "Loches - Chinon arası"
+        },
+        {
+          "id": 149,
+          "isim": "Chinon"
+        },
+        {
+          "id": 154,
+          "isim": "Chinon - Saumur arası"
+        },
+        {
+          "id": 155,
+          "isim": "Saumur"
+        },
+        {
+          "id": 156,
+          "isim": "Saumur - Angers arası"
+        },
+        {
+          "id": 157,
+          "isim": "Angers"
+        },
+        {
+          "id": 160,
+          "isim": "Angers - Craon arası"
+        },
+        {
+          "id": 161,
+          "isim": "Craon"
+        },
+        {
+          "id": 2713,
+          "isim": "Craon - Rieux arası"
+        },
+        {
+          "id": 163,
+          "isim": "Rieux"
+        },
+        {
+          "id": 162,
+          "isim": "Vannes - Rieux arası"
+        },
+        {
+          "id": 96,
+          "isim": "Vannes"
+        },
+        {
+          "id": 95,
+          "isim": "Rohan - Vannes arası"
+        },
+        {
+          "id": 94,
+          "isim": "Rohan"
+        }
+      ],
+      "kalan_adim": 36,
+      "kalan_gun": 18,
+      "gunler": [
+        {
+          "gun": 1,
+          "varis_id": 2767,
+          "varis": "Chambéry - Briançon arası",
+          "duraklar": [
+            {
+              "id": 2768,
+              "isim": "Briançon - Chambéry arası"
+            },
+            {
+              "id": 2767,
+              "isim": "Chambéry - Briançon arası"
+            }
+          ]
+        },
+        {
+          "gun": 2,
+          "varis_id": 265,
+          "varis": "Belley - Chambéry arası",
+          "duraklar": [
+            {
+              "id": 266,
+              "isim": "Chambéry"
+            },
+            {
+              "id": 265,
+              "isim": "Belley - Chambéry arası"
+            }
+          ]
+        },
+        {
+          "gun": 3,
+          "varis_id": 263,
+          "varis": "Bourg - Belley arası",
+          "duraklar": [
+            {
+              "id": 264,
+              "isim": "Belley"
+            },
+            {
+              "id": 263,
+              "isim": "Bourg - Belley arası"
+            }
+          ]
+        },
+        {
+          "gun": 4,
+          "varis_id": 261,
+          "varis": "Mâcon - Bourg arası",
+          "duraklar": [
+            {
+              "id": 262,
+              "isim": "Bourg"
+            },
+            {
+              "id": 261,
+              "isim": "Mâcon - Bourg arası"
+            }
+          ]
+        },
+        {
+          "gun": 5,
+          "varis_id": 2750,
+          "varis": "Mâcon - Montpensier arası",
+          "duraklar": [
+            {
+              "id": 83,
+              "isim": "Mâcon"
+            },
+            {
+              "id": 2750,
+              "isim": "Mâcon - Montpensier arası"
+            }
+          ]
+        },
+        {
+          "gun": 6,
+          "varis_id": 153,
+          "varis": "Montpensier - Montluçon arası",
+          "duraklar": [
+            {
+              "id": 133,
+              "isim": "Montpensier"
+            },
+            {
+              "id": 153,
+              "isim": "Montpensier - Montluçon arası"
+            }
+          ]
+        },
+        {
+          "gun": 7,
+          "varis_id": 214,
+          "varis": "Montluçon - Guéret arası",
+          "duraklar": [
+            {
+              "id": 152,
+              "isim": "Montluçon"
+            },
+            {
+              "id": 214,
+              "isim": "Montluçon - Guéret arası"
+            }
+          ]
+        },
+        {
+          "gun": 8,
+          "varis_id": 210,
+          "varis": "Guéret",
+          "duraklar": [
+            {
+              "id": 213,
+              "isim": "Guéret - Montluçon arası"
+            },
+            {
+              "id": 210,
+              "isim": "Guéret"
+            }
+          ]
+        },
+        {
+          "gun": 9,
+          "varis_id": 212,
+          "varis": "Châteauroux - Guéret arası",
+          "duraklar": [
+            {
+              "id": 211,
+              "isim": "Guéret - Châteauroux arası"
+            },
+            {
+              "id": 212,
+              "isim": "Châteauroux - Guéret arası"
+            }
+          ]
+        },
+        {
+          "gun": 10,
+          "varis_id": 145,
+          "varis": "Châteauroux - Loches arası",
+          "duraklar": [
+            {
+              "id": 107,
+              "isim": "Châteauroux"
+            },
+            {
+              "id": 145,
+              "isim": "Châteauroux - Loches arası"
+            }
+          ]
+        },
+        {
+          "gun": 11,
+          "varis_id": 143,
+          "varis": "Loches",
+          "duraklar": [
+            {
+              "id": 144,
+              "isim": "Loches - Châteauroux arası"
+            },
+            {
+              "id": 143,
+              "isim": "Loches"
+            }
+          ]
+        },
+        {
+          "gun": 12,
+          "varis_id": 149,
+          "varis": "Chinon",
+          "duraklar": [
+            {
+              "id": 150,
+              "isim": "Loches - Chinon arası"
+            },
+            {
+              "id": 149,
+              "isim": "Chinon"
+            }
+          ]
+        },
+        {
+          "gun": 13,
+          "varis_id": 155,
+          "varis": "Saumur",
+          "duraklar": [
+            {
+              "id": 154,
+              "isim": "Chinon - Saumur arası"
+            },
+            {
+              "id": 155,
+              "isim": "Saumur"
+            }
+          ]
+        },
+        {
+          "gun": 14,
+          "varis_id": 157,
+          "varis": "Angers",
+          "duraklar": [
+            {
+              "id": 156,
+              "isim": "Saumur - Angers arası"
+            },
+            {
+              "id": 157,
+              "isim": "Angers"
+            }
+          ]
+        },
+        {
+          "gun": 15,
+          "varis_id": 161,
+          "varis": "Craon",
+          "duraklar": [
+            {
+              "id": 160,
+              "isim": "Angers - Craon arası"
+            },
+            {
+              "id": 161,
+              "isim": "Craon"
+            }
+          ]
+        },
+        {
+          "gun": 16,
+          "varis_id": 163,
+          "varis": "Rieux",
+          "duraklar": [
+            {
+              "id": 2713,
+              "isim": "Craon - Rieux arası"
+            },
+            {
+              "id": 163,
+              "isim": "Rieux"
+            }
+          ]
+        },
+        {
+          "gun": 17,
+          "varis_id": 96,
+          "varis": "Vannes",
+          "duraklar": [
+            {
+              "id": 162,
+              "isim": "Vannes - Rieux arası"
+            },
+            {
+              "id": 96,
+              "isim": "Vannes"
+            }
+          ]
+        },
+        {
+          "gun": 18,
+          "varis_id": 94,
+          "varis": "Rohan",
+          "duraklar": [
+            {
+              "id": 95,
+              "isim": "Rohan - Vannes arası"
+            },
+            {
+              "id": 94,
+              "isim": "Rohan"
+            }
+          ]
+        }
+      ],
+      "lider": "",
+      "rol": "tek"
     },
     {
       "hesap": "nindalf",
       "tur": "seyahat",
+      "kaynak": "ayar",
+      "nereden": "Poligny",
+      "yolda": false,
+      "bot_kalan_gun": 16,
+      "nereden_id": 235,
       "hedef": "Saint Pol de Léon",
-      "nereden": "",
-      "sebep": "konum okunamadı (yolcu raporunda da yok)",
-      "kaynak": "ayar"
+      "hedef_id": 259,
+      "jetonlu": false,
+      "adim_hakki": 2,
+      "rota": [
+        {
+          "id": 235,
+          "isim": "Poligny"
+        },
+        {
+          "id": 234,
+          "isim": "Dole - Poligny arası"
+        },
+        {
+          "id": 225,
+          "isim": "Dole"
+        },
+        {
+          "id": 224,
+          "isim": "Dijon - Dole arası"
+        },
+        {
+          "id": 64,
+          "isim": "Dijon"
+        },
+        {
+          "id": 63,
+          "isim": "Sémur - Dijon arası"
+        },
+        {
+          "id": 62,
+          "isim": "Sémur"
+        },
+        {
+          "id": 60,
+          "isim": "Tonnerre - Sémur arası"
+        },
+        {
+          "id": 37,
+          "isim": "Tonnerre"
+        },
+        {
+          "id": 35,
+          "isim": "Conflans-lès-Sens - Tonnerre arası"
+        },
+        {
+          "id": 30,
+          "isim": "Conflans-lès-Sens"
+        },
+        {
+          "id": 393,
+          "isim": "Conflans-lès-Sens - Montargis arası"
+        },
+        {
+          "id": 388,
+          "isim": "Montargis"
+        },
+        {
+          "id": 387,
+          "isim": "Orléans - Montargis arası"
+        },
+        {
+          "id": 385,
+          "isim": "Orléans"
+        },
+        {
+          "id": 384,
+          "isim": "Patay - Orléans arası"
+        },
+        {
+          "id": 382,
+          "isim": "Patay"
+        },
+        {
+          "id": 383,
+          "isim": "Patay - Blois arası"
+        },
+        {
+          "id": 978,
+          "isim": "Patay - Verneuil arası"
+        },
+        {
+          "id": 979,
+          "isim": "Verneuil - Mortagne arası"
+        },
+        {
+          "id": 440,
+          "isim": "Verneuil"
+        },
+        {
+          "id": 441,
+          "isim": "Verneuil - Argentan arası"
+        },
+        {
+          "id": 442,
+          "isim": "Argentan"
+        },
+        {
+          "id": 2702,
+          "isim": "Avranches - Argentan arası"
+        },
+        {
+          "id": 78,
+          "isim": "Avranches"
+        },
+        {
+          "id": 2712,
+          "isim": "Avranches - Saint-Brieuc arası"
+        },
+        {
+          "id": 99,
+          "isim": "Saint-Brieuc"
+        },
+        {
+          "id": 100,
+          "isim": "Saint-Brieuc - Tréguier arası"
+        },
+        {
+          "id": 101,
+          "isim": "Tréguier"
+        },
+        {
+          "id": 257,
+          "isim": "Tréguier - Saint Pol de Léon arası"
+        },
+        {
+          "id": 258,
+          "isim": "Saint Pol de Léon - Tréguier arası"
+        },
+        {
+          "id": 259,
+          "isim": "Saint Pol de Léon"
+        }
+      ],
+      "kalan_adim": 31,
+      "kalan_gun": 16,
+      "gunler": [
+        {
+          "gun": 1,
+          "varis_id": 225,
+          "varis": "Dole",
+          "duraklar": [
+            {
+              "id": 234,
+              "isim": "Dole - Poligny arası"
+            },
+            {
+              "id": 225,
+              "isim": "Dole"
+            }
+          ]
+        },
+        {
+          "gun": 2,
+          "varis_id": 64,
+          "varis": "Dijon",
+          "duraklar": [
+            {
+              "id": 224,
+              "isim": "Dijon - Dole arası"
+            },
+            {
+              "id": 64,
+              "isim": "Dijon"
+            }
+          ]
+        },
+        {
+          "gun": 3,
+          "varis_id": 62,
+          "varis": "Sémur",
+          "duraklar": [
+            {
+              "id": 63,
+              "isim": "Sémur - Dijon arası"
+            },
+            {
+              "id": 62,
+              "isim": "Sémur"
+            }
+          ]
+        },
+        {
+          "gun": 4,
+          "varis_id": 37,
+          "varis": "Tonnerre",
+          "duraklar": [
+            {
+              "id": 60,
+              "isim": "Tonnerre - Sémur arası"
+            },
+            {
+              "id": 37,
+              "isim": "Tonnerre"
+            }
+          ]
+        },
+        {
+          "gun": 5,
+          "varis_id": 30,
+          "varis": "Conflans-lès-Sens",
+          "duraklar": [
+            {
+              "id": 35,
+              "isim": "Conflans-lès-Sens - Tonnerre arası"
+            },
+            {
+              "id": 30,
+              "isim": "Conflans-lès-Sens"
+            }
+          ]
+        },
+        {
+          "gun": 6,
+          "varis_id": 388,
+          "varis": "Montargis",
+          "duraklar": [
+            {
+              "id": 393,
+              "isim": "Conflans-lès-Sens - Montargis arası"
+            },
+            {
+              "id": 388,
+              "isim": "Montargis"
+            }
+          ]
+        },
+        {
+          "gun": 7,
+          "varis_id": 385,
+          "varis": "Orléans",
+          "duraklar": [
+            {
+              "id": 387,
+              "isim": "Orléans - Montargis arası"
+            },
+            {
+              "id": 385,
+              "isim": "Orléans"
+            }
+          ]
+        },
+        {
+          "gun": 8,
+          "varis_id": 382,
+          "varis": "Patay",
+          "duraklar": [
+            {
+              "id": 384,
+              "isim": "Patay - Orléans arası"
+            },
+            {
+              "id": 382,
+              "isim": "Patay"
+            }
+          ]
+        },
+        {
+          "gun": 9,
+          "varis_id": 978,
+          "varis": "Patay - Verneuil arası",
+          "duraklar": [
+            {
+              "id": 383,
+              "isim": "Patay - Blois arası"
+            },
+            {
+              "id": 978,
+              "isim": "Patay - Verneuil arası"
+            }
+          ]
+        },
+        {
+          "gun": 10,
+          "varis_id": 440,
+          "varis": "Verneuil",
+          "duraklar": [
+            {
+              "id": 979,
+              "isim": "Verneuil - Mortagne arası"
+            },
+            {
+              "id": 440,
+              "isim": "Verneuil"
+            }
+          ]
+        },
+        {
+          "gun": 11,
+          "varis_id": 442,
+          "varis": "Argentan",
+          "duraklar": [
+            {
+              "id": 441,
+              "isim": "Verneuil - Argentan arası"
+            },
+            {
+              "id": 442,
+              "isim": "Argentan"
+            }
+          ]
+        },
+        {
+          "gun": 12,
+          "varis_id": 78,
+          "varis": "Avranches",
+          "duraklar": [
+            {
+              "id": 2702,
+              "isim": "Avranches - Argentan arası"
+            },
+            {
+              "id": 78,
+              "isim": "Avranches"
+            }
+          ]
+        },
+        {
+          "gun": 13,
+          "varis_id": 99,
+          "varis": "Saint-Brieuc",
+          "duraklar": [
+            {
+              "id": 2712,
+              "isim": "Avranches - Saint-Brieuc arası"
+            },
+            {
+              "id": 99,
+              "isim": "Saint-Brieuc"
+            }
+          ]
+        },
+        {
+          "gun": 14,
+          "varis_id": 101,
+          "varis": "Tréguier",
+          "duraklar": [
+            {
+              "id": 100,
+              "isim": "Saint-Brieuc - Tréguier arası"
+            },
+            {
+              "id": 101,
+              "isim": "Tréguier"
+            }
+          ]
+        },
+        {
+          "gun": 15,
+          "varis_id": 258,
+          "varis": "Saint Pol de Léon - Tréguier arası",
+          "duraklar": [
+            {
+              "id": 257,
+              "isim": "Tréguier - Saint Pol de Léon arası"
+            },
+            {
+              "id": 258,
+              "isim": "Saint Pol de Léon - Tréguier arası"
+            }
+          ]
+        },
+        {
+          "gun": 16,
+          "varis_id": 259,
+          "varis": "Saint Pol de Léon",
+          "duraklar": [
+            {
+              "id": 259,
+              "isim": "Saint Pol de Léon"
+            }
+          ]
+        }
+      ],
+      "lider": "",
+      "rol": "tek"
     },
     {
       "hesap": "onlyblack",
       "tur": "seyahat",
+      "kaynak": "ayar",
+      "nereden": "Annecy",
+      "yolda": false,
+      "bot_kalan_gun": 19,
+      "nereden_id": 268,
       "hedef": "Saint Pol de Léon",
-      "nereden": "",
-      "sebep": "konum okunamadı (yolcu raporunda da yok)",
-      "kaynak": "ayar"
+      "hedef_id": 259,
+      "jetonlu": false,
+      "adim_hakki": 2,
+      "rota": [
+        {
+          "id": 268,
+          "isim": "Annecy"
+        },
+        {
+          "id": 269,
+          "isim": "Annecy - Genève arası"
+        },
+        {
+          "id": 270,
+          "isim": "Genève"
+        },
+        {
+          "id": 271,
+          "isim": "Saint Claude - Genève arası"
+        },
+        {
+          "id": 237,
+          "isim": "Saint Claude"
+        },
+        {
+          "id": 236,
+          "isim": "Poligny - Saint Claude arası"
+        },
+        {
+          "id": 235,
+          "isim": "Poligny"
+        },
+        {
+          "id": 234,
+          "isim": "Dole - Poligny arası"
+        },
+        {
+          "id": 225,
+          "isim": "Dole"
+        },
+        {
+          "id": 224,
+          "isim": "Dijon - Dole arası"
+        },
+        {
+          "id": 64,
+          "isim": "Dijon"
+        },
+        {
+          "id": 63,
+          "isim": "Sémur - Dijon arası"
+        },
+        {
+          "id": 62,
+          "isim": "Sémur"
+        },
+        {
+          "id": 60,
+          "isim": "Tonnerre - Sémur arası"
+        },
+        {
+          "id": 37,
+          "isim": "Tonnerre"
+        },
+        {
+          "id": 35,
+          "isim": "Conflans-lès-Sens - Tonnerre arası"
+        },
+        {
+          "id": 30,
+          "isim": "Conflans-lès-Sens"
+        },
+        {
+          "id": 393,
+          "isim": "Conflans-lès-Sens - Montargis arası"
+        },
+        {
+          "id": 388,
+          "isim": "Montargis"
+        },
+        {
+          "id": 387,
+          "isim": "Orléans - Montargis arası"
+        },
+        {
+          "id": 385,
+          "isim": "Orléans"
+        },
+        {
+          "id": 384,
+          "isim": "Patay - Orléans arası"
+        },
+        {
+          "id": 382,
+          "isim": "Patay"
+        },
+        {
+          "id": 383,
+          "isim": "Patay - Blois arası"
+        },
+        {
+          "id": 978,
+          "isim": "Patay - Verneuil arası"
+        },
+        {
+          "id": 979,
+          "isim": "Verneuil - Mortagne arası"
+        },
+        {
+          "id": 440,
+          "isim": "Verneuil"
+        },
+        {
+          "id": 441,
+          "isim": "Verneuil - Argentan arası"
+        },
+        {
+          "id": 442,
+          "isim": "Argentan"
+        },
+        {
+          "id": 2702,
+          "isim": "Avranches - Argentan arası"
+        },
+        {
+          "id": 78,
+          "isim": "Avranches"
+        },
+        {
+          "id": 2712,
+          "isim": "Avranches - Saint-Brieuc arası"
+        },
+        {
+          "id": 99,
+          "isim": "Saint-Brieuc"
+        },
+        {
+          "id": 100,
+          "isim": "Saint-Brieuc - Tréguier arası"
+        },
+        {
+          "id": 101,
+          "isim": "Tréguier"
+        },
+        {
+          "id": 257,
+          "isim": "Tréguier - Saint Pol de Léon arası"
+        },
+        {
+          "id": 258,
+          "isim": "Saint Pol de Léon - Tréguier arası"
+        },
+        {
+          "id": 259,
+          "isim": "Saint Pol de Léon"
+        }
+      ],
+      "kalan_adim": 37,
+      "kalan_gun": 19,
+      "gunler": [
+        {
+          "gun": 1,
+          "varis_id": 270,
+          "varis": "Genève",
+          "duraklar": [
+            {
+              "id": 269,
+              "isim": "Annecy - Genève arası"
+            },
+            {
+              "id": 270,
+              "isim": "Genève"
+            }
+          ]
+        },
+        {
+          "gun": 2,
+          "varis_id": 237,
+          "varis": "Saint Claude",
+          "duraklar": [
+            {
+              "id": 271,
+              "isim": "Saint Claude - Genève arası"
+            },
+            {
+              "id": 237,
+              "isim": "Saint Claude"
+            }
+          ]
+        },
+        {
+          "gun": 3,
+          "varis_id": 235,
+          "varis": "Poligny",
+          "duraklar": [
+            {
+              "id": 236,
+              "isim": "Poligny - Saint Claude arası"
+            },
+            {
+              "id": 235,
+              "isim": "Poligny"
+            }
+          ]
+        },
+        {
+          "gun": 4,
+          "varis_id": 225,
+          "varis": "Dole",
+          "duraklar": [
+            {
+              "id": 234,
+              "isim": "Dole - Poligny arası"
+            },
+            {
+              "id": 225,
+              "isim": "Dole"
+            }
+          ]
+        },
+        {
+          "gun": 5,
+          "varis_id": 64,
+          "varis": "Dijon",
+          "duraklar": [
+            {
+              "id": 224,
+              "isim": "Dijon - Dole arası"
+            },
+            {
+              "id": 64,
+              "isim": "Dijon"
+            }
+          ]
+        },
+        {
+          "gun": 6,
+          "varis_id": 62,
+          "varis": "Sémur",
+          "duraklar": [
+            {
+              "id": 63,
+              "isim": "Sémur - Dijon arası"
+            },
+            {
+              "id": 62,
+              "isim": "Sémur"
+            }
+          ]
+        },
+        {
+          "gun": 7,
+          "varis_id": 37,
+          "varis": "Tonnerre",
+          "duraklar": [
+            {
+              "id": 60,
+              "isim": "Tonnerre - Sémur arası"
+            },
+            {
+              "id": 37,
+              "isim": "Tonnerre"
+            }
+          ]
+        },
+        {
+          "gun": 8,
+          "varis_id": 30,
+          "varis": "Conflans-lès-Sens",
+          "duraklar": [
+            {
+              "id": 35,
+              "isim": "Conflans-lès-Sens - Tonnerre arası"
+            },
+            {
+              "id": 30,
+              "isim": "Conflans-lès-Sens"
+            }
+          ]
+        },
+        {
+          "gun": 9,
+          "varis_id": 388,
+          "varis": "Montargis",
+          "duraklar": [
+            {
+              "id": 393,
+              "isim": "Conflans-lès-Sens - Montargis arası"
+            },
+            {
+              "id": 388,
+              "isim": "Montargis"
+            }
+          ]
+        },
+        {
+          "gun": 10,
+          "varis_id": 385,
+          "varis": "Orléans",
+          "duraklar": [
+            {
+              "id": 387,
+              "isim": "Orléans - Montargis arası"
+            },
+            {
+              "id": 385,
+              "isim": "Orléans"
+            }
+          ]
+        },
+        {
+          "gun": 11,
+          "varis_id": 382,
+          "varis": "Patay",
+          "duraklar": [
+            {
+              "id": 384,
+              "isim": "Patay - Orléans arası"
+            },
+            {
+              "id": 382,
+              "isim": "Patay"
+            }
+          ]
+        },
+        {
+          "gun": 12,
+          "varis_id": 978,
+          "varis": "Patay - Verneuil arası",
+          "duraklar": [
+            {
+              "id": 383,
+              "isim": "Patay - Blois arası"
+            },
+            {
+              "id": 978,
+              "isim": "Patay - Verneuil arası"
+            }
+          ]
+        },
+        {
+          "gun": 13,
+          "varis_id": 440,
+          "varis": "Verneuil",
+          "duraklar": [
+            {
+              "id": 979,
+              "isim": "Verneuil - Mortagne arası"
+            },
+            {
+              "id": 440,
+              "isim": "Verneuil"
+            }
+          ]
+        },
+        {
+          "gun": 14,
+          "varis_id": 442,
+          "varis": "Argentan",
+          "duraklar": [
+            {
+              "id": 441,
+              "isim": "Verneuil - Argentan arası"
+            },
+            {
+              "id": 442,
+              "isim": "Argentan"
+            }
+          ]
+        },
+        {
+          "gun": 15,
+          "varis_id": 78,
+          "varis": "Avranches",
+          "duraklar": [
+            {
+              "id": 2702,
+              "isim": "Avranches - Argentan arası"
+            },
+            {
+              "id": 78,
+              "isim": "Avranches"
+            }
+          ]
+        },
+        {
+          "gun": 16,
+          "varis_id": 99,
+          "varis": "Saint-Brieuc",
+          "duraklar": [
+            {
+              "id": 2712,
+              "isim": "Avranches - Saint-Brieuc arası"
+            },
+            {
+              "id": 99,
+              "isim": "Saint-Brieuc"
+            }
+          ]
+        },
+        {
+          "gun": 17,
+          "varis_id": 101,
+          "varis": "Tréguier",
+          "duraklar": [
+            {
+              "id": 100,
+              "isim": "Saint-Brieuc - Tréguier arası"
+            },
+            {
+              "id": 101,
+              "isim": "Tréguier"
+            }
+          ]
+        },
+        {
+          "gun": 18,
+          "varis_id": 258,
+          "varis": "Saint Pol de Léon - Tréguier arası",
+          "duraklar": [
+            {
+              "id": 257,
+              "isim": "Tréguier - Saint Pol de Léon arası"
+            },
+            {
+              "id": 258,
+              "isim": "Saint Pol de Léon - Tréguier arası"
+            }
+          ]
+        },
+        {
+          "gun": 19,
+          "varis_id": 259,
+          "varis": "Saint Pol de Léon",
+          "duraklar": [
+            {
+              "id": 259,
+              "isim": "Saint Pol de Léon"
+            }
+          ]
+        }
+      ],
+      "lider": "",
+      "rol": "tek"
+    }
+  ],
+  "kafileler": [
+    {
+      "anahtar": "235|259|2",
+      "nereden": "Poligny",
+      "nereden_id": 235,
+      "hedef": "Saint Pol de Léon",
+      "hedef_id": 259,
+      "yolda": false,
+      "adim_hakki": 2,
+      "jetonlu": false,
+      "kalan_adim": 31,
+      "kalan_gun": 16,
+      "gunler": [
+        {
+          "gun": 1,
+          "varis_id": 225,
+          "varis": "Dole",
+          "duraklar": [
+            {
+              "id": 234,
+              "isim": "Dole - Poligny arası"
+            },
+            {
+              "id": 225,
+              "isim": "Dole"
+            }
+          ]
+        },
+        {
+          "gun": 2,
+          "varis_id": 64,
+          "varis": "Dijon",
+          "duraklar": [
+            {
+              "id": 224,
+              "isim": "Dijon - Dole arası"
+            },
+            {
+              "id": 64,
+              "isim": "Dijon"
+            }
+          ]
+        },
+        {
+          "gun": 3,
+          "varis_id": 62,
+          "varis": "Sémur",
+          "duraklar": [
+            {
+              "id": 63,
+              "isim": "Sémur - Dijon arası"
+            },
+            {
+              "id": 62,
+              "isim": "Sémur"
+            }
+          ]
+        },
+        {
+          "gun": 4,
+          "varis_id": 37,
+          "varis": "Tonnerre",
+          "duraklar": [
+            {
+              "id": 60,
+              "isim": "Tonnerre - Sémur arası"
+            },
+            {
+              "id": 37,
+              "isim": "Tonnerre"
+            }
+          ]
+        },
+        {
+          "gun": 5,
+          "varis_id": 30,
+          "varis": "Conflans-lès-Sens",
+          "duraklar": [
+            {
+              "id": 35,
+              "isim": "Conflans-lès-Sens - Tonnerre arası"
+            },
+            {
+              "id": 30,
+              "isim": "Conflans-lès-Sens"
+            }
+          ]
+        },
+        {
+          "gun": 6,
+          "varis_id": 388,
+          "varis": "Montargis",
+          "duraklar": [
+            {
+              "id": 393,
+              "isim": "Conflans-lès-Sens - Montargis arası"
+            },
+            {
+              "id": 388,
+              "isim": "Montargis"
+            }
+          ]
+        },
+        {
+          "gun": 7,
+          "varis_id": 385,
+          "varis": "Orléans",
+          "duraklar": [
+            {
+              "id": 387,
+              "isim": "Orléans - Montargis arası"
+            },
+            {
+              "id": 385,
+              "isim": "Orléans"
+            }
+          ]
+        },
+        {
+          "gun": 8,
+          "varis_id": 382,
+          "varis": "Patay",
+          "duraklar": [
+            {
+              "id": 384,
+              "isim": "Patay - Orléans arası"
+            },
+            {
+              "id": 382,
+              "isim": "Patay"
+            }
+          ]
+        },
+        {
+          "gun": 9,
+          "varis_id": 978,
+          "varis": "Patay - Verneuil arası",
+          "duraklar": [
+            {
+              "id": 383,
+              "isim": "Patay - Blois arası"
+            },
+            {
+              "id": 978,
+              "isim": "Patay - Verneuil arası"
+            }
+          ]
+        },
+        {
+          "gun": 10,
+          "varis_id": 440,
+          "varis": "Verneuil",
+          "duraklar": [
+            {
+              "id": 979,
+              "isim": "Verneuil - Mortagne arası"
+            },
+            {
+              "id": 440,
+              "isim": "Verneuil"
+            }
+          ]
+        },
+        {
+          "gun": 11,
+          "varis_id": 442,
+          "varis": "Argentan",
+          "duraklar": [
+            {
+              "id": 441,
+              "isim": "Verneuil - Argentan arası"
+            },
+            {
+              "id": 442,
+              "isim": "Argentan"
+            }
+          ]
+        },
+        {
+          "gun": 12,
+          "varis_id": 78,
+          "varis": "Avranches",
+          "duraklar": [
+            {
+              "id": 2702,
+              "isim": "Avranches - Argentan arası"
+            },
+            {
+              "id": 78,
+              "isim": "Avranches"
+            }
+          ]
+        },
+        {
+          "gun": 13,
+          "varis_id": 99,
+          "varis": "Saint-Brieuc",
+          "duraklar": [
+            {
+              "id": 2712,
+              "isim": "Avranches - Saint-Brieuc arası"
+            },
+            {
+              "id": 99,
+              "isim": "Saint-Brieuc"
+            }
+          ]
+        },
+        {
+          "gun": 14,
+          "varis_id": 101,
+          "varis": "Tréguier",
+          "duraklar": [
+            {
+              "id": 100,
+              "isim": "Saint-Brieuc - Tréguier arası"
+            },
+            {
+              "id": 101,
+              "isim": "Tréguier"
+            }
+          ]
+        },
+        {
+          "gun": 15,
+          "varis_id": 258,
+          "varis": "Saint Pol de Léon - Tréguier arası",
+          "duraklar": [
+            {
+              "id": 257,
+              "isim": "Tréguier - Saint Pol de Léon arası"
+            },
+            {
+              "id": 258,
+              "isim": "Saint Pol de Léon - Tréguier arası"
+            }
+          ]
+        },
+        {
+          "gun": 16,
+          "varis_id": 259,
+          "varis": "Saint Pol de Léon",
+          "duraklar": [
+            {
+              "id": 259,
+              "isim": "Saint Pol de Léon"
+            }
+          ]
+        }
+      ],
+      "rota": [
+        {
+          "id": 235,
+          "isim": "Poligny"
+        },
+        {
+          "id": 234,
+          "isim": "Dole - Poligny arası"
+        },
+        {
+          "id": 225,
+          "isim": "Dole"
+        },
+        {
+          "id": 224,
+          "isim": "Dijon - Dole arası"
+        },
+        {
+          "id": 64,
+          "isim": "Dijon"
+        },
+        {
+          "id": 63,
+          "isim": "Sémur - Dijon arası"
+        },
+        {
+          "id": 62,
+          "isim": "Sémur"
+        },
+        {
+          "id": 60,
+          "isim": "Tonnerre - Sémur arası"
+        },
+        {
+          "id": 37,
+          "isim": "Tonnerre"
+        },
+        {
+          "id": 35,
+          "isim": "Conflans-lès-Sens - Tonnerre arası"
+        },
+        {
+          "id": 30,
+          "isim": "Conflans-lès-Sens"
+        },
+        {
+          "id": 393,
+          "isim": "Conflans-lès-Sens - Montargis arası"
+        },
+        {
+          "id": 388,
+          "isim": "Montargis"
+        },
+        {
+          "id": 387,
+          "isim": "Orléans - Montargis arası"
+        },
+        {
+          "id": 385,
+          "isim": "Orléans"
+        },
+        {
+          "id": 384,
+          "isim": "Patay - Orléans arası"
+        },
+        {
+          "id": 382,
+          "isim": "Patay"
+        },
+        {
+          "id": 383,
+          "isim": "Patay - Blois arası"
+        },
+        {
+          "id": 978,
+          "isim": "Patay - Verneuil arası"
+        },
+        {
+          "id": 979,
+          "isim": "Verneuil - Mortagne arası"
+        },
+        {
+          "id": 440,
+          "isim": "Verneuil"
+        },
+        {
+          "id": 441,
+          "isim": "Verneuil - Argentan arası"
+        },
+        {
+          "id": 442,
+          "isim": "Argentan"
+        },
+        {
+          "id": 2702,
+          "isim": "Avranches - Argentan arası"
+        },
+        {
+          "id": 78,
+          "isim": "Avranches"
+        },
+        {
+          "id": 2712,
+          "isim": "Avranches - Saint-Brieuc arası"
+        },
+        {
+          "id": 99,
+          "isim": "Saint-Brieuc"
+        },
+        {
+          "id": 100,
+          "isim": "Saint-Brieuc - Tréguier arası"
+        },
+        {
+          "id": 101,
+          "isim": "Tréguier"
+        },
+        {
+          "id": 257,
+          "isim": "Tréguier - Saint Pol de Léon arası"
+        },
+        {
+          "id": 258,
+          "isim": "Saint Pol de Léon - Tréguier arası"
+        },
+        {
+          "id": 259,
+          "isim": "Saint Pol de Léon"
+        }
+      ],
+      "hesaplar": [
+        {
+          "hesap": "Razielon",
+          "tur": "seyahat",
+          "lider": "",
+          "kaynak": "",
+          "tahmin": false,
+          "rol": "tek"
+        },
+        {
+          "hesap": "korhan",
+          "tur": "seyahat",
+          "lider": "",
+          "kaynak": "",
+          "tahmin": false,
+          "rol": "tek"
+        },
+        {
+          "hesap": "nindalf",
+          "tur": "seyahat",
+          "lider": "",
+          "kaynak": "",
+          "tahmin": false,
+          "rol": "tek"
+        }
+      ],
+      "liderler": [],
+      "kisi": 3,
+      "yalniz": false,
+      "grup": false,
+      "lider": "",
+      "olculdu": true,
+      "kaynaklar": []
     },
+    {
+      "anahtar": "256|94|2",
+      "nereden": "Briançon",
+      "nereden_id": 256,
+      "hedef": "Rohan",
+      "hedef_id": 94,
+      "yolda": false,
+      "adim_hakki": 2,
+      "jetonlu": false,
+      "kalan_adim": 36,
+      "kalan_gun": 18,
+      "gunler": [
+        {
+          "gun": 1,
+          "varis_id": 2767,
+          "varis": "Chambéry - Briançon arası",
+          "duraklar": [
+            {
+              "id": 2768,
+              "isim": "Briançon - Chambéry arası"
+            },
+            {
+              "id": 2767,
+              "isim": "Chambéry - Briançon arası"
+            }
+          ]
+        },
+        {
+          "gun": 2,
+          "varis_id": 265,
+          "varis": "Belley - Chambéry arası",
+          "duraklar": [
+            {
+              "id": 266,
+              "isim": "Chambéry"
+            },
+            {
+              "id": 265,
+              "isim": "Belley - Chambéry arası"
+            }
+          ]
+        },
+        {
+          "gun": 3,
+          "varis_id": 263,
+          "varis": "Bourg - Belley arası",
+          "duraklar": [
+            {
+              "id": 264,
+              "isim": "Belley"
+            },
+            {
+              "id": 263,
+              "isim": "Bourg - Belley arası"
+            }
+          ]
+        },
+        {
+          "gun": 4,
+          "varis_id": 261,
+          "varis": "Mâcon - Bourg arası",
+          "duraklar": [
+            {
+              "id": 262,
+              "isim": "Bourg"
+            },
+            {
+              "id": 261,
+              "isim": "Mâcon - Bourg arası"
+            }
+          ]
+        },
+        {
+          "gun": 5,
+          "varis_id": 2750,
+          "varis": "Mâcon - Montpensier arası",
+          "duraklar": [
+            {
+              "id": 83,
+              "isim": "Mâcon"
+            },
+            {
+              "id": 2750,
+              "isim": "Mâcon - Montpensier arası"
+            }
+          ]
+        },
+        {
+          "gun": 6,
+          "varis_id": 153,
+          "varis": "Montpensier - Montluçon arası",
+          "duraklar": [
+            {
+              "id": 133,
+              "isim": "Montpensier"
+            },
+            {
+              "id": 153,
+              "isim": "Montpensier - Montluçon arası"
+            }
+          ]
+        },
+        {
+          "gun": 7,
+          "varis_id": 214,
+          "varis": "Montluçon - Guéret arası",
+          "duraklar": [
+            {
+              "id": 152,
+              "isim": "Montluçon"
+            },
+            {
+              "id": 214,
+              "isim": "Montluçon - Guéret arası"
+            }
+          ]
+        },
+        {
+          "gun": 8,
+          "varis_id": 210,
+          "varis": "Guéret",
+          "duraklar": [
+            {
+              "id": 213,
+              "isim": "Guéret - Montluçon arası"
+            },
+            {
+              "id": 210,
+              "isim": "Guéret"
+            }
+          ]
+        },
+        {
+          "gun": 9,
+          "varis_id": 212,
+          "varis": "Châteauroux - Guéret arası",
+          "duraklar": [
+            {
+              "id": 211,
+              "isim": "Guéret - Châteauroux arası"
+            },
+            {
+              "id": 212,
+              "isim": "Châteauroux - Guéret arası"
+            }
+          ]
+        },
+        {
+          "gun": 10,
+          "varis_id": 145,
+          "varis": "Châteauroux - Loches arası",
+          "duraklar": [
+            {
+              "id": 107,
+              "isim": "Châteauroux"
+            },
+            {
+              "id": 145,
+              "isim": "Châteauroux - Loches arası"
+            }
+          ]
+        },
+        {
+          "gun": 11,
+          "varis_id": 143,
+          "varis": "Loches",
+          "duraklar": [
+            {
+              "id": 144,
+              "isim": "Loches - Châteauroux arası"
+            },
+            {
+              "id": 143,
+              "isim": "Loches"
+            }
+          ]
+        },
+        {
+          "gun": 12,
+          "varis_id": 149,
+          "varis": "Chinon",
+          "duraklar": [
+            {
+              "id": 150,
+              "isim": "Loches - Chinon arası"
+            },
+            {
+              "id": 149,
+              "isim": "Chinon"
+            }
+          ]
+        },
+        {
+          "gun": 13,
+          "varis_id": 155,
+          "varis": "Saumur",
+          "duraklar": [
+            {
+              "id": 154,
+              "isim": "Chinon - Saumur arası"
+            },
+            {
+              "id": 155,
+              "isim": "Saumur"
+            }
+          ]
+        },
+        {
+          "gun": 14,
+          "varis_id": 157,
+          "varis": "Angers",
+          "duraklar": [
+            {
+              "id": 156,
+              "isim": "Saumur - Angers arası"
+            },
+            {
+              "id": 157,
+              "isim": "Angers"
+            }
+          ]
+        },
+        {
+          "gun": 15,
+          "varis_id": 161,
+          "varis": "Craon",
+          "duraklar": [
+            {
+              "id": 160,
+              "isim": "Angers - Craon arası"
+            },
+            {
+              "id": 161,
+              "isim": "Craon"
+            }
+          ]
+        },
+        {
+          "gun": 16,
+          "varis_id": 163,
+          "varis": "Rieux",
+          "duraklar": [
+            {
+              "id": 2713,
+              "isim": "Craon - Rieux arası"
+            },
+            {
+              "id": 163,
+              "isim": "Rieux"
+            }
+          ]
+        },
+        {
+          "gun": 17,
+          "varis_id": 96,
+          "varis": "Vannes",
+          "duraklar": [
+            {
+              "id": 162,
+              "isim": "Vannes - Rieux arası"
+            },
+            {
+              "id": 96,
+              "isim": "Vannes"
+            }
+          ]
+        },
+        {
+          "gun": 18,
+          "varis_id": 94,
+          "varis": "Rohan",
+          "duraklar": [
+            {
+              "id": 95,
+              "isim": "Rohan - Vannes arası"
+            },
+            {
+              "id": 94,
+              "isim": "Rohan"
+            }
+          ]
+        }
+      ],
+      "rota": [
+        {
+          "id": 256,
+          "isim": "Briançon"
+        },
+        {
+          "id": 2768,
+          "isim": "Briançon - Chambéry arası"
+        },
+        {
+          "id": 2767,
+          "isim": "Chambéry - Briançon arası"
+        },
+        {
+          "id": 266,
+          "isim": "Chambéry"
+        },
+        {
+          "id": 265,
+          "isim": "Belley - Chambéry arası"
+        },
+        {
+          "id": 264,
+          "isim": "Belley"
+        },
+        {
+          "id": 263,
+          "isim": "Bourg - Belley arası"
+        },
+        {
+          "id": 262,
+          "isim": "Bourg"
+        },
+        {
+          "id": 261,
+          "isim": "Mâcon - Bourg arası"
+        },
+        {
+          "id": 83,
+          "isim": "Mâcon"
+        },
+        {
+          "id": 2750,
+          "isim": "Mâcon - Montpensier arası"
+        },
+        {
+          "id": 133,
+          "isim": "Montpensier"
+        },
+        {
+          "id": 153,
+          "isim": "Montpensier - Montluçon arası"
+        },
+        {
+          "id": 152,
+          "isim": "Montluçon"
+        },
+        {
+          "id": 214,
+          "isim": "Montluçon - Guéret arası"
+        },
+        {
+          "id": 213,
+          "isim": "Guéret - Montluçon arası"
+        },
+        {
+          "id": 210,
+          "isim": "Guéret"
+        },
+        {
+          "id": 211,
+          "isim": "Guéret - Châteauroux arası"
+        },
+        {
+          "id": 212,
+          "isim": "Châteauroux - Guéret arası"
+        },
+        {
+          "id": 107,
+          "isim": "Châteauroux"
+        },
+        {
+          "id": 145,
+          "isim": "Châteauroux - Loches arası"
+        },
+        {
+          "id": 144,
+          "isim": "Loches - Châteauroux arası"
+        },
+        {
+          "id": 143,
+          "isim": "Loches"
+        },
+        {
+          "id": 150,
+          "isim": "Loches - Chinon arası"
+        },
+        {
+          "id": 149,
+          "isim": "Chinon"
+        },
+        {
+          "id": 154,
+          "isim": "Chinon - Saumur arası"
+        },
+        {
+          "id": 155,
+          "isim": "Saumur"
+        },
+        {
+          "id": 156,
+          "isim": "Saumur - Angers arası"
+        },
+        {
+          "id": 157,
+          "isim": "Angers"
+        },
+        {
+          "id": 160,
+          "isim": "Angers - Craon arası"
+        },
+        {
+          "id": 161,
+          "isim": "Craon"
+        },
+        {
+          "id": 2713,
+          "isim": "Craon - Rieux arası"
+        },
+        {
+          "id": 163,
+          "isim": "Rieux"
+        },
+        {
+          "id": 162,
+          "isim": "Vannes - Rieux arası"
+        },
+        {
+          "id": 96,
+          "isim": "Vannes"
+        },
+        {
+          "id": 95,
+          "isim": "Rohan - Vannes arası"
+        },
+        {
+          "id": 94,
+          "isim": "Rohan"
+        }
+      ],
+      "hesaplar": [
+        {
+          "hesap": "cptcorsair",
+          "tur": "seyahat",
+          "lider": "",
+          "kaynak": "",
+          "tahmin": false,
+          "rol": "tek"
+        },
+        {
+          "hesap": "drakania",
+          "tur": "seyahat",
+          "lider": "",
+          "kaynak": "",
+          "tahmin": false,
+          "rol": "tek"
+        }
+      ],
+      "liderler": [],
+      "kisi": 2,
+      "yalniz": false,
+      "grup": false,
+      "lider": "",
+      "olculdu": true,
+      "kaynaklar": []
+    },
+    {
+      "anahtar": "235|90|2",
+      "nereden": "Poligny",
+      "nereden_id": 235,
+      "hedef": "Rennes",
+      "hedef_id": 90,
+      "yolda": false,
+      "adim_hakki": 2,
+      "jetonlu": false,
+      "kalan_adim": 28,
+      "kalan_gun": 14,
+      "gunler": [
+        {
+          "gun": 1,
+          "varis_id": 225,
+          "varis": "Dole",
+          "duraklar": [
+            {
+              "id": 234,
+              "isim": "Dole - Poligny arası"
+            },
+            {
+              "id": 225,
+              "isim": "Dole"
+            }
+          ]
+        },
+        {
+          "gun": 2,
+          "varis_id": 64,
+          "varis": "Dijon",
+          "duraklar": [
+            {
+              "id": 224,
+              "isim": "Dijon - Dole arası"
+            },
+            {
+              "id": 64,
+              "isim": "Dijon"
+            }
+          ]
+        },
+        {
+          "gun": 3,
+          "varis_id": 62,
+          "varis": "Sémur",
+          "duraklar": [
+            {
+              "id": 63,
+              "isim": "Sémur - Dijon arası"
+            },
+            {
+              "id": 62,
+              "isim": "Sémur"
+            }
+          ]
+        },
+        {
+          "gun": 4,
+          "varis_id": 37,
+          "varis": "Tonnerre",
+          "duraklar": [
+            {
+              "id": 60,
+              "isim": "Tonnerre - Sémur arası"
+            },
+            {
+              "id": 37,
+              "isim": "Tonnerre"
+            }
+          ]
+        },
+        {
+          "gun": 5,
+          "varis_id": 30,
+          "varis": "Conflans-lès-Sens",
+          "duraklar": [
+            {
+              "id": 35,
+              "isim": "Conflans-lès-Sens - Tonnerre arası"
+            },
+            {
+              "id": 30,
+              "isim": "Conflans-lès-Sens"
+            }
+          ]
+        },
+        {
+          "gun": 6,
+          "varis_id": 388,
+          "varis": "Montargis",
+          "duraklar": [
+            {
+              "id": 393,
+              "isim": "Conflans-lès-Sens - Montargis arası"
+            },
+            {
+              "id": 388,
+              "isim": "Montargis"
+            }
+          ]
+        },
+        {
+          "gun": 7,
+          "varis_id": 385,
+          "varis": "Orléans",
+          "duraklar": [
+            {
+              "id": 387,
+              "isim": "Orléans - Montargis arası"
+            },
+            {
+              "id": 385,
+              "isim": "Orléans"
+            }
+          ]
+        },
+        {
+          "gun": 8,
+          "varis_id": 382,
+          "varis": "Patay",
+          "duraklar": [
+            {
+              "id": 384,
+              "isim": "Patay - Orléans arası"
+            },
+            {
+              "id": 382,
+              "isim": "Patay"
+            }
+          ]
+        },
+        {
+          "gun": 9,
+          "varis_id": 978,
+          "varis": "Patay - Verneuil arası",
+          "duraklar": [
+            {
+              "id": 383,
+              "isim": "Patay - Blois arası"
+            },
+            {
+              "id": 978,
+              "isim": "Patay - Verneuil arası"
+            }
+          ]
+        },
+        {
+          "gun": 10,
+          "varis_id": 440,
+          "varis": "Verneuil",
+          "duraklar": [
+            {
+              "id": 979,
+              "isim": "Verneuil - Mortagne arası"
+            },
+            {
+              "id": 440,
+              "isim": "Verneuil"
+            }
+          ]
+        },
+        {
+          "gun": 11,
+          "varis_id": 442,
+          "varis": "Argentan",
+          "duraklar": [
+            {
+              "id": 441,
+              "isim": "Verneuil - Argentan arası"
+            },
+            {
+              "id": 442,
+              "isim": "Argentan"
+            }
+          ]
+        },
+        {
+          "gun": 12,
+          "varis_id": 78,
+          "varis": "Avranches",
+          "duraklar": [
+            {
+              "id": 2702,
+              "isim": "Avranches - Argentan arası"
+            },
+            {
+              "id": 78,
+              "isim": "Avranches"
+            }
+          ]
+        },
+        {
+          "gun": 13,
+          "varis_id": 88,
+          "varis": "Fougères",
+          "duraklar": [
+            {
+              "id": 87,
+              "isim": "Avranches - Fougères arası"
+            },
+            {
+              "id": 88,
+              "isim": "Fougères"
+            }
+          ]
+        },
+        {
+          "gun": 14,
+          "varis_id": 90,
+          "varis": "Rennes",
+          "duraklar": [
+            {
+              "id": 89,
+              "isim": "Fougères - Rennes arası"
+            },
+            {
+              "id": 90,
+              "isim": "Rennes"
+            }
+          ]
+        }
+      ],
+      "rota": [
+        {
+          "id": 235,
+          "isim": "Poligny"
+        },
+        {
+          "id": 234,
+          "isim": "Dole - Poligny arası"
+        },
+        {
+          "id": 225,
+          "isim": "Dole"
+        },
+        {
+          "id": 224,
+          "isim": "Dijon - Dole arası"
+        },
+        {
+          "id": 64,
+          "isim": "Dijon"
+        },
+        {
+          "id": 63,
+          "isim": "Sémur - Dijon arası"
+        },
+        {
+          "id": 62,
+          "isim": "Sémur"
+        },
+        {
+          "id": 60,
+          "isim": "Tonnerre - Sémur arası"
+        },
+        {
+          "id": 37,
+          "isim": "Tonnerre"
+        },
+        {
+          "id": 35,
+          "isim": "Conflans-lès-Sens - Tonnerre arası"
+        },
+        {
+          "id": 30,
+          "isim": "Conflans-lès-Sens"
+        },
+        {
+          "id": 393,
+          "isim": "Conflans-lès-Sens - Montargis arası"
+        },
+        {
+          "id": 388,
+          "isim": "Montargis"
+        },
+        {
+          "id": 387,
+          "isim": "Orléans - Montargis arası"
+        },
+        {
+          "id": 385,
+          "isim": "Orléans"
+        },
+        {
+          "id": 384,
+          "isim": "Patay - Orléans arası"
+        },
+        {
+          "id": 382,
+          "isim": "Patay"
+        },
+        {
+          "id": 383,
+          "isim": "Patay - Blois arası"
+        },
+        {
+          "id": 978,
+          "isim": "Patay - Verneuil arası"
+        },
+        {
+          "id": 979,
+          "isim": "Verneuil - Mortagne arası"
+        },
+        {
+          "id": 440,
+          "isim": "Verneuil"
+        },
+        {
+          "id": 441,
+          "isim": "Verneuil - Argentan arası"
+        },
+        {
+          "id": 442,
+          "isim": "Argentan"
+        },
+        {
+          "id": 2702,
+          "isim": "Avranches - Argentan arası"
+        },
+        {
+          "id": 78,
+          "isim": "Avranches"
+        },
+        {
+          "id": 87,
+          "isim": "Avranches - Fougères arası"
+        },
+        {
+          "id": 88,
+          "isim": "Fougères"
+        },
+        {
+          "id": 89,
+          "isim": "Fougères - Rennes arası"
+        },
+        {
+          "id": 90,
+          "isim": "Rennes"
+        }
+      ],
+      "hesaplar": [
+        {
+          "hesap": "yellowsmith",
+          "tur": "seyahat",
+          "lider": "",
+          "kaynak": "",
+          "tahmin": false,
+          "rol": "tek"
+        }
+      ],
+      "liderler": [],
+      "kisi": 1,
+      "yalniz": true,
+      "grup": false,
+      "lider": "",
+      "olculdu": true,
+      "kaynaklar": []
+    },
+    {
+      "anahtar": "270|90|2",
+      "nereden": "Genève",
+      "nereden_id": 270,
+      "hedef": "Rennes",
+      "hedef_id": 90,
+      "yolda": false,
+      "adim_hakki": 2,
+      "jetonlu": false,
+      "kalan_adim": 31,
+      "kalan_gun": 16,
+      "gunler": [
+        {
+          "gun": 1,
+          "varis_id": 237,
+          "varis": "Saint Claude",
+          "duraklar": [
+            {
+              "id": 271,
+              "isim": "Saint Claude - Genève arası"
+            },
+            {
+              "id": 237,
+              "isim": "Saint Claude"
+            }
+          ]
+        },
+        {
+          "gun": 2,
+          "varis_id": 262,
+          "varis": "Bourg",
+          "duraklar": [
+            {
+              "id": 2749,
+              "isim": "Saint Claude - Bourg arası"
+            },
+            {
+              "id": 262,
+              "isim": "Bourg"
+            }
+          ]
+        },
+        {
+          "gun": 3,
+          "varis_id": 83,
+          "varis": "Mâcon",
+          "duraklar": [
+            {
+              "id": 261,
+              "isim": "Mâcon - Bourg arası"
+            },
+            {
+              "id": 83,
+              "isim": "Mâcon"
+            }
+          ]
+        },
+        {
+          "gun": 4,
+          "varis_id": 133,
+          "varis": "Montpensier",
+          "duraklar": [
+            {
+              "id": 2750,
+              "isim": "Mâcon - Montpensier arası"
+            },
+            {
+              "id": 133,
+              "isim": "Montpensier"
+            }
+          ]
+        },
+        {
+          "gun": 5,
+          "varis_id": 152,
+          "varis": "Montluçon",
+          "duraklar": [
+            {
+              "id": 153,
+              "isim": "Montpensier - Montluçon arası"
+            },
+            {
+              "id": 152,
+              "isim": "Montluçon"
+            }
+          ]
+        },
+        {
+          "gun": 6,
+          "varis_id": 213,
+          "varis": "Guéret - Montluçon arası",
+          "duraklar": [
+            {
+              "id": 214,
+              "isim": "Montluçon - Guéret arası"
+            },
+            {
+              "id": 213,
+              "isim": "Guéret - Montluçon arası"
+            }
+          ]
+        },
+        {
+          "gun": 7,
+          "varis_id": 211,
+          "varis": "Guéret - Châteauroux arası",
+          "duraklar": [
+            {
+              "id": 210,
+              "isim": "Guéret"
+            },
+            {
+              "id": 211,
+              "isim": "Guéret - Châteauroux arası"
+            }
+          ]
+        },
+        {
+          "gun": 8,
+          "varis_id": 107,
+          "varis": "Châteauroux",
+          "duraklar": [
+            {
+              "id": 212,
+              "isim": "Châteauroux - Guéret arası"
+            },
+            {
+              "id": 107,
+              "isim": "Châteauroux"
+            }
+          ]
+        },
+        {
+          "gun": 9,
+          "varis_id": 144,
+          "varis": "Loches - Châteauroux arası",
+          "duraklar": [
+            {
+              "id": 145,
+              "isim": "Châteauroux - Loches arası"
+            },
+            {
+              "id": 144,
+              "isim": "Loches - Châteauroux arası"
+            }
+          ]
+        },
+        {
+          "gun": 10,
+          "varis_id": 150,
+          "varis": "Loches - Chinon arası",
+          "duraklar": [
+            {
+              "id": 143,
+              "isim": "Loches"
+            },
+            {
+              "id": 150,
+              "isim": "Loches - Chinon arası"
+            }
+          ]
+        },
+        {
+          "gun": 11,
+          "varis_id": 154,
+          "varis": "Chinon - Saumur arası",
+          "duraklar": [
+            {
+              "id": 149,
+              "isim": "Chinon"
+            },
+            {
+              "id": 154,
+              "isim": "Chinon - Saumur arası"
+            }
+          ]
+        },
+        {
+          "gun": 12,
+          "varis_id": 156,
+          "varis": "Saumur - Angers arası",
+          "duraklar": [
+            {
+              "id": 155,
+              "isim": "Saumur"
+            },
+            {
+              "id": 156,
+              "isim": "Saumur - Angers arası"
+            }
+          ]
+        },
+        {
+          "gun": 13,
+          "varis_id": 160,
+          "varis": "Angers - Craon arası",
+          "duraklar": [
+            {
+              "id": 157,
+              "isim": "Angers"
+            },
+            {
+              "id": 160,
+              "isim": "Angers - Craon arası"
+            }
+          ]
+        },
+        {
+          "gun": 14,
+          "varis_id": 2713,
+          "varis": "Craon - Rieux arası",
+          "duraklar": [
+            {
+              "id": 161,
+              "isim": "Craon"
+            },
+            {
+              "id": 2713,
+              "isim": "Craon - Rieux arası"
+            }
+          ]
+        },
+        {
+          "gun": 15,
+          "varis_id": 164,
+          "varis": "Rennes - Rieux arası",
+          "duraklar": [
+            {
+              "id": 163,
+              "isim": "Rieux"
+            },
+            {
+              "id": 164,
+              "isim": "Rennes - Rieux arası"
+            }
+          ]
+        },
+        {
+          "gun": 16,
+          "varis_id": 90,
+          "varis": "Rennes",
+          "duraklar": [
+            {
+              "id": 90,
+              "isim": "Rennes"
+            }
+          ]
+        }
+      ],
+      "rota": [
+        {
+          "id": 270,
+          "isim": "Genève"
+        },
+        {
+          "id": 271,
+          "isim": "Saint Claude - Genève arası"
+        },
+        {
+          "id": 237,
+          "isim": "Saint Claude"
+        },
+        {
+          "id": 2749,
+          "isim": "Saint Claude - Bourg arası"
+        },
+        {
+          "id": 262,
+          "isim": "Bourg"
+        },
+        {
+          "id": 261,
+          "isim": "Mâcon - Bourg arası"
+        },
+        {
+          "id": 83,
+          "isim": "Mâcon"
+        },
+        {
+          "id": 2750,
+          "isim": "Mâcon - Montpensier arası"
+        },
+        {
+          "id": 133,
+          "isim": "Montpensier"
+        },
+        {
+          "id": 153,
+          "isim": "Montpensier - Montluçon arası"
+        },
+        {
+          "id": 152,
+          "isim": "Montluçon"
+        },
+        {
+          "id": 214,
+          "isim": "Montluçon - Guéret arası"
+        },
+        {
+          "id": 213,
+          "isim": "Guéret - Montluçon arası"
+        },
+        {
+          "id": 210,
+          "isim": "Guéret"
+        },
+        {
+          "id": 211,
+          "isim": "Guéret - Châteauroux arası"
+        },
+        {
+          "id": 212,
+          "isim": "Châteauroux - Guéret arası"
+        },
+        {
+          "id": 107,
+          "isim": "Châteauroux"
+        },
+        {
+          "id": 145,
+          "isim": "Châteauroux - Loches arası"
+        },
+        {
+          "id": 144,
+          "isim": "Loches - Châteauroux arası"
+        },
+        {
+          "id": 143,
+          "isim": "Loches"
+        },
+        {
+          "id": 150,
+          "isim": "Loches - Chinon arası"
+        },
+        {
+          "id": 149,
+          "isim": "Chinon"
+        },
+        {
+          "id": 154,
+          "isim": "Chinon - Saumur arası"
+        },
+        {
+          "id": 155,
+          "isim": "Saumur"
+        },
+        {
+          "id": 156,
+          "isim": "Saumur - Angers arası"
+        },
+        {
+          "id": 157,
+          "isim": "Angers"
+        },
+        {
+          "id": 160,
+          "isim": "Angers - Craon arası"
+        },
+        {
+          "id": 161,
+          "isim": "Craon"
+        },
+        {
+          "id": 2713,
+          "isim": "Craon - Rieux arası"
+        },
+        {
+          "id": 163,
+          "isim": "Rieux"
+        },
+        {
+          "id": 164,
+          "isim": "Rennes - Rieux arası"
+        },
+        {
+          "id": 90,
+          "isim": "Rennes"
+        }
+      ],
+      "hesaplar": [
+        {
+          "hesap": "marchosias",
+          "tur": "seyahat",
+          "lider": "",
+          "kaynak": "",
+          "tahmin": false,
+          "rol": "tek"
+        }
+      ],
+      "liderler": [],
+      "kisi": 1,
+      "yalniz": true,
+      "grup": false,
+      "lider": "",
+      "olculdu": true,
+      "kaynaklar": []
+    },
+    {
+      "anahtar": "268|101|2",
+      "nereden": "Annecy",
+      "nereden_id": 268,
+      "hedef": "Tréguier",
+      "hedef_id": 101,
+      "yolda": false,
+      "adim_hakki": 2,
+      "jetonlu": false,
+      "kalan_adim": 34,
+      "kalan_gun": 17,
+      "gunler": [
+        {
+          "gun": 1,
+          "varis_id": 270,
+          "varis": "Genève",
+          "duraklar": [
+            {
+              "id": 269,
+              "isim": "Annecy - Genève arası"
+            },
+            {
+              "id": 270,
+              "isim": "Genève"
+            }
+          ]
+        },
+        {
+          "gun": 2,
+          "varis_id": 237,
+          "varis": "Saint Claude",
+          "duraklar": [
+            {
+              "id": 271,
+              "isim": "Saint Claude - Genève arası"
+            },
+            {
+              "id": 237,
+              "isim": "Saint Claude"
+            }
+          ]
+        },
+        {
+          "gun": 3,
+          "varis_id": 235,
+          "varis": "Poligny",
+          "duraklar": [
+            {
+              "id": 236,
+              "isim": "Poligny - Saint Claude arası"
+            },
+            {
+              "id": 235,
+              "isim": "Poligny"
+            }
+          ]
+        },
+        {
+          "gun": 4,
+          "varis_id": 225,
+          "varis": "Dole",
+          "duraklar": [
+            {
+              "id": 234,
+              "isim": "Dole - Poligny arası"
+            },
+            {
+              "id": 225,
+              "isim": "Dole"
+            }
+          ]
+        },
+        {
+          "gun": 5,
+          "varis_id": 64,
+          "varis": "Dijon",
+          "duraklar": [
+            {
+              "id": 224,
+              "isim": "Dijon - Dole arası"
+            },
+            {
+              "id": 64,
+              "isim": "Dijon"
+            }
+          ]
+        },
+        {
+          "gun": 6,
+          "varis_id": 62,
+          "varis": "Sémur",
+          "duraklar": [
+            {
+              "id": 63,
+              "isim": "Sémur - Dijon arası"
+            },
+            {
+              "id": 62,
+              "isim": "Sémur"
+            }
+          ]
+        },
+        {
+          "gun": 7,
+          "varis_id": 37,
+          "varis": "Tonnerre",
+          "duraklar": [
+            {
+              "id": 60,
+              "isim": "Tonnerre - Sémur arası"
+            },
+            {
+              "id": 37,
+              "isim": "Tonnerre"
+            }
+          ]
+        },
+        {
+          "gun": 8,
+          "varis_id": 30,
+          "varis": "Conflans-lès-Sens",
+          "duraklar": [
+            {
+              "id": 35,
+              "isim": "Conflans-lès-Sens - Tonnerre arası"
+            },
+            {
+              "id": 30,
+              "isim": "Conflans-lès-Sens"
+            }
+          ]
+        },
+        {
+          "gun": 9,
+          "varis_id": 388,
+          "varis": "Montargis",
+          "duraklar": [
+            {
+              "id": 393,
+              "isim": "Conflans-lès-Sens - Montargis arası"
+            },
+            {
+              "id": 388,
+              "isim": "Montargis"
+            }
+          ]
+        },
+        {
+          "gun": 10,
+          "varis_id": 385,
+          "varis": "Orléans",
+          "duraklar": [
+            {
+              "id": 387,
+              "isim": "Orléans - Montargis arası"
+            },
+            {
+              "id": 385,
+              "isim": "Orléans"
+            }
+          ]
+        },
+        {
+          "gun": 11,
+          "varis_id": 382,
+          "varis": "Patay",
+          "duraklar": [
+            {
+              "id": 384,
+              "isim": "Patay - Orléans arası"
+            },
+            {
+              "id": 382,
+              "isim": "Patay"
+            }
+          ]
+        },
+        {
+          "gun": 12,
+          "varis_id": 978,
+          "varis": "Patay - Verneuil arası",
+          "duraklar": [
+            {
+              "id": 383,
+              "isim": "Patay - Blois arası"
+            },
+            {
+              "id": 978,
+              "isim": "Patay - Verneuil arası"
+            }
+          ]
+        },
+        {
+          "gun": 13,
+          "varis_id": 440,
+          "varis": "Verneuil",
+          "duraklar": [
+            {
+              "id": 979,
+              "isim": "Verneuil - Mortagne arası"
+            },
+            {
+              "id": 440,
+              "isim": "Verneuil"
+            }
+          ]
+        },
+        {
+          "gun": 14,
+          "varis_id": 442,
+          "varis": "Argentan",
+          "duraklar": [
+            {
+              "id": 441,
+              "isim": "Verneuil - Argentan arası"
+            },
+            {
+              "id": 442,
+              "isim": "Argentan"
+            }
+          ]
+        },
+        {
+          "gun": 15,
+          "varis_id": 78,
+          "varis": "Avranches",
+          "duraklar": [
+            {
+              "id": 2702,
+              "isim": "Avranches - Argentan arası"
+            },
+            {
+              "id": 78,
+              "isim": "Avranches"
+            }
+          ]
+        },
+        {
+          "gun": 16,
+          "varis_id": 99,
+          "varis": "Saint-Brieuc",
+          "duraklar": [
+            {
+              "id": 2712,
+              "isim": "Avranches - Saint-Brieuc arası"
+            },
+            {
+              "id": 99,
+              "isim": "Saint-Brieuc"
+            }
+          ]
+        },
+        {
+          "gun": 17,
+          "varis_id": 101,
+          "varis": "Tréguier",
+          "duraklar": [
+            {
+              "id": 100,
+              "isim": "Saint-Brieuc - Tréguier arası"
+            },
+            {
+              "id": 101,
+              "isim": "Tréguier"
+            }
+          ]
+        }
+      ],
+      "rota": [
+        {
+          "id": 268,
+          "isim": "Annecy"
+        },
+        {
+          "id": 269,
+          "isim": "Annecy - Genève arası"
+        },
+        {
+          "id": 270,
+          "isim": "Genève"
+        },
+        {
+          "id": 271,
+          "isim": "Saint Claude - Genève arası"
+        },
+        {
+          "id": 237,
+          "isim": "Saint Claude"
+        },
+        {
+          "id": 236,
+          "isim": "Poligny - Saint Claude arası"
+        },
+        {
+          "id": 235,
+          "isim": "Poligny"
+        },
+        {
+          "id": 234,
+          "isim": "Dole - Poligny arası"
+        },
+        {
+          "id": 225,
+          "isim": "Dole"
+        },
+        {
+          "id": 224,
+          "isim": "Dijon - Dole arası"
+        },
+        {
+          "id": 64,
+          "isim": "Dijon"
+        },
+        {
+          "id": 63,
+          "isim": "Sémur - Dijon arası"
+        },
+        {
+          "id": 62,
+          "isim": "Sémur"
+        },
+        {
+          "id": 60,
+          "isim": "Tonnerre - Sémur arası"
+        },
+        {
+          "id": 37,
+          "isim": "Tonnerre"
+        },
+        {
+          "id": 35,
+          "isim": "Conflans-lès-Sens - Tonnerre arası"
+        },
+        {
+          "id": 30,
+          "isim": "Conflans-lès-Sens"
+        },
+        {
+          "id": 393,
+          "isim": "Conflans-lès-Sens - Montargis arası"
+        },
+        {
+          "id": 388,
+          "isim": "Montargis"
+        },
+        {
+          "id": 387,
+          "isim": "Orléans - Montargis arası"
+        },
+        {
+          "id": 385,
+          "isim": "Orléans"
+        },
+        {
+          "id": 384,
+          "isim": "Patay - Orléans arası"
+        },
+        {
+          "id": 382,
+          "isim": "Patay"
+        },
+        {
+          "id": 383,
+          "isim": "Patay - Blois arası"
+        },
+        {
+          "id": 978,
+          "isim": "Patay - Verneuil arası"
+        },
+        {
+          "id": 979,
+          "isim": "Verneuil - Mortagne arası"
+        },
+        {
+          "id": 440,
+          "isim": "Verneuil"
+        },
+        {
+          "id": 441,
+          "isim": "Verneuil - Argentan arası"
+        },
+        {
+          "id": 442,
+          "isim": "Argentan"
+        },
+        {
+          "id": 2702,
+          "isim": "Avranches - Argentan arası"
+        },
+        {
+          "id": 78,
+          "isim": "Avranches"
+        },
+        {
+          "id": 2712,
+          "isim": "Avranches - Saint-Brieuc arası"
+        },
+        {
+          "id": 99,
+          "isim": "Saint-Brieuc"
+        },
+        {
+          "id": 100,
+          "isim": "Saint-Brieuc - Tréguier arası"
+        },
+        {
+          "id": 101,
+          "isim": "Tréguier"
+        }
+      ],
+      "hesaplar": [
+        {
+          "hesap": "akbaba",
+          "tur": "seyahat",
+          "lider": "",
+          "kaynak": "",
+          "tahmin": false,
+          "rol": "tek"
+        }
+      ],
+      "liderler": [],
+      "kisi": 1,
+      "yalniz": true,
+      "grup": false,
+      "lider": "",
+      "olculdu": true,
+      "kaynaklar": []
+    },
+    {
+      "anahtar": "268|259|2",
+      "nereden": "Annecy",
+      "nereden_id": 268,
+      "hedef": "Saint Pol de Léon",
+      "hedef_id": 259,
+      "yolda": false,
+      "adim_hakki": 2,
+      "jetonlu": false,
+      "kalan_adim": 37,
+      "kalan_gun": 19,
+      "gunler": [
+        {
+          "gun": 1,
+          "varis_id": 270,
+          "varis": "Genève",
+          "duraklar": [
+            {
+              "id": 269,
+              "isim": "Annecy - Genève arası"
+            },
+            {
+              "id": 270,
+              "isim": "Genève"
+            }
+          ]
+        },
+        {
+          "gun": 2,
+          "varis_id": 237,
+          "varis": "Saint Claude",
+          "duraklar": [
+            {
+              "id": 271,
+              "isim": "Saint Claude - Genève arası"
+            },
+            {
+              "id": 237,
+              "isim": "Saint Claude"
+            }
+          ]
+        },
+        {
+          "gun": 3,
+          "varis_id": 235,
+          "varis": "Poligny",
+          "duraklar": [
+            {
+              "id": 236,
+              "isim": "Poligny - Saint Claude arası"
+            },
+            {
+              "id": 235,
+              "isim": "Poligny"
+            }
+          ]
+        },
+        {
+          "gun": 4,
+          "varis_id": 225,
+          "varis": "Dole",
+          "duraklar": [
+            {
+              "id": 234,
+              "isim": "Dole - Poligny arası"
+            },
+            {
+              "id": 225,
+              "isim": "Dole"
+            }
+          ]
+        },
+        {
+          "gun": 5,
+          "varis_id": 64,
+          "varis": "Dijon",
+          "duraklar": [
+            {
+              "id": 224,
+              "isim": "Dijon - Dole arası"
+            },
+            {
+              "id": 64,
+              "isim": "Dijon"
+            }
+          ]
+        },
+        {
+          "gun": 6,
+          "varis_id": 62,
+          "varis": "Sémur",
+          "duraklar": [
+            {
+              "id": 63,
+              "isim": "Sémur - Dijon arası"
+            },
+            {
+              "id": 62,
+              "isim": "Sémur"
+            }
+          ]
+        },
+        {
+          "gun": 7,
+          "varis_id": 37,
+          "varis": "Tonnerre",
+          "duraklar": [
+            {
+              "id": 60,
+              "isim": "Tonnerre - Sémur arası"
+            },
+            {
+              "id": 37,
+              "isim": "Tonnerre"
+            }
+          ]
+        },
+        {
+          "gun": 8,
+          "varis_id": 30,
+          "varis": "Conflans-lès-Sens",
+          "duraklar": [
+            {
+              "id": 35,
+              "isim": "Conflans-lès-Sens - Tonnerre arası"
+            },
+            {
+              "id": 30,
+              "isim": "Conflans-lès-Sens"
+            }
+          ]
+        },
+        {
+          "gun": 9,
+          "varis_id": 388,
+          "varis": "Montargis",
+          "duraklar": [
+            {
+              "id": 393,
+              "isim": "Conflans-lès-Sens - Montargis arası"
+            },
+            {
+              "id": 388,
+              "isim": "Montargis"
+            }
+          ]
+        },
+        {
+          "gun": 10,
+          "varis_id": 385,
+          "varis": "Orléans",
+          "duraklar": [
+            {
+              "id": 387,
+              "isim": "Orléans - Montargis arası"
+            },
+            {
+              "id": 385,
+              "isim": "Orléans"
+            }
+          ]
+        },
+        {
+          "gun": 11,
+          "varis_id": 382,
+          "varis": "Patay",
+          "duraklar": [
+            {
+              "id": 384,
+              "isim": "Patay - Orléans arası"
+            },
+            {
+              "id": 382,
+              "isim": "Patay"
+            }
+          ]
+        },
+        {
+          "gun": 12,
+          "varis_id": 978,
+          "varis": "Patay - Verneuil arası",
+          "duraklar": [
+            {
+              "id": 383,
+              "isim": "Patay - Blois arası"
+            },
+            {
+              "id": 978,
+              "isim": "Patay - Verneuil arası"
+            }
+          ]
+        },
+        {
+          "gun": 13,
+          "varis_id": 440,
+          "varis": "Verneuil",
+          "duraklar": [
+            {
+              "id": 979,
+              "isim": "Verneuil - Mortagne arası"
+            },
+            {
+              "id": 440,
+              "isim": "Verneuil"
+            }
+          ]
+        },
+        {
+          "gun": 14,
+          "varis_id": 442,
+          "varis": "Argentan",
+          "duraklar": [
+            {
+              "id": 441,
+              "isim": "Verneuil - Argentan arası"
+            },
+            {
+              "id": 442,
+              "isim": "Argentan"
+            }
+          ]
+        },
+        {
+          "gun": 15,
+          "varis_id": 78,
+          "varis": "Avranches",
+          "duraklar": [
+            {
+              "id": 2702,
+              "isim": "Avranches - Argentan arası"
+            },
+            {
+              "id": 78,
+              "isim": "Avranches"
+            }
+          ]
+        },
+        {
+          "gun": 16,
+          "varis_id": 99,
+          "varis": "Saint-Brieuc",
+          "duraklar": [
+            {
+              "id": 2712,
+              "isim": "Avranches - Saint-Brieuc arası"
+            },
+            {
+              "id": 99,
+              "isim": "Saint-Brieuc"
+            }
+          ]
+        },
+        {
+          "gun": 17,
+          "varis_id": 101,
+          "varis": "Tréguier",
+          "duraklar": [
+            {
+              "id": 100,
+              "isim": "Saint-Brieuc - Tréguier arası"
+            },
+            {
+              "id": 101,
+              "isim": "Tréguier"
+            }
+          ]
+        },
+        {
+          "gun": 18,
+          "varis_id": 258,
+          "varis": "Saint Pol de Léon - Tréguier arası",
+          "duraklar": [
+            {
+              "id": 257,
+              "isim": "Tréguier - Saint Pol de Léon arası"
+            },
+            {
+              "id": 258,
+              "isim": "Saint Pol de Léon - Tréguier arası"
+            }
+          ]
+        },
+        {
+          "gun": 19,
+          "varis_id": 259,
+          "varis": "Saint Pol de Léon",
+          "duraklar": [
+            {
+              "id": 259,
+              "isim": "Saint Pol de Léon"
+            }
+          ]
+        }
+      ],
+      "rota": [
+        {
+          "id": 268,
+          "isim": "Annecy"
+        },
+        {
+          "id": 269,
+          "isim": "Annecy - Genève arası"
+        },
+        {
+          "id": 270,
+          "isim": "Genève"
+        },
+        {
+          "id": 271,
+          "isim": "Saint Claude - Genève arası"
+        },
+        {
+          "id": 237,
+          "isim": "Saint Claude"
+        },
+        {
+          "id": 236,
+          "isim": "Poligny - Saint Claude arası"
+        },
+        {
+          "id": 235,
+          "isim": "Poligny"
+        },
+        {
+          "id": 234,
+          "isim": "Dole - Poligny arası"
+        },
+        {
+          "id": 225,
+          "isim": "Dole"
+        },
+        {
+          "id": 224,
+          "isim": "Dijon - Dole arası"
+        },
+        {
+          "id": 64,
+          "isim": "Dijon"
+        },
+        {
+          "id": 63,
+          "isim": "Sémur - Dijon arası"
+        },
+        {
+          "id": 62,
+          "isim": "Sémur"
+        },
+        {
+          "id": 60,
+          "isim": "Tonnerre - Sémur arası"
+        },
+        {
+          "id": 37,
+          "isim": "Tonnerre"
+        },
+        {
+          "id": 35,
+          "isim": "Conflans-lès-Sens - Tonnerre arası"
+        },
+        {
+          "id": 30,
+          "isim": "Conflans-lès-Sens"
+        },
+        {
+          "id": 393,
+          "isim": "Conflans-lès-Sens - Montargis arası"
+        },
+        {
+          "id": 388,
+          "isim": "Montargis"
+        },
+        {
+          "id": 387,
+          "isim": "Orléans - Montargis arası"
+        },
+        {
+          "id": 385,
+          "isim": "Orléans"
+        },
+        {
+          "id": 384,
+          "isim": "Patay - Orléans arası"
+        },
+        {
+          "id": 382,
+          "isim": "Patay"
+        },
+        {
+          "id": 383,
+          "isim": "Patay - Blois arası"
+        },
+        {
+          "id": 978,
+          "isim": "Patay - Verneuil arası"
+        },
+        {
+          "id": 979,
+          "isim": "Verneuil - Mortagne arası"
+        },
+        {
+          "id": 440,
+          "isim": "Verneuil"
+        },
+        {
+          "id": 441,
+          "isim": "Verneuil - Argentan arası"
+        },
+        {
+          "id": 442,
+          "isim": "Argentan"
+        },
+        {
+          "id": 2702,
+          "isim": "Avranches - Argentan arası"
+        },
+        {
+          "id": 78,
+          "isim": "Avranches"
+        },
+        {
+          "id": 2712,
+          "isim": "Avranches - Saint-Brieuc arası"
+        },
+        {
+          "id": 99,
+          "isim": "Saint-Brieuc"
+        },
+        {
+          "id": 100,
+          "isim": "Saint-Brieuc - Tréguier arası"
+        },
+        {
+          "id": 101,
+          "isim": "Tréguier"
+        },
+        {
+          "id": 257,
+          "isim": "Tréguier - Saint Pol de Léon arası"
+        },
+        {
+          "id": 258,
+          "isim": "Saint Pol de Léon - Tréguier arası"
+        },
+        {
+          "id": 259,
+          "isim": "Saint Pol de Léon"
+        }
+      ],
+      "hesaplar": [
+        {
+          "hesap": "onlyblack",
+          "tur": "seyahat",
+          "lider": "",
+          "kaynak": "",
+          "tahmin": false,
+          "rol": "tek"
+        }
+      ],
+      "liderler": [],
+      "kisi": 1,
+      "yalniz": true,
+      "grup": false,
+      "lider": "",
+      "olculdu": true,
+      "kaynaklar": []
+    }
+  ],
+  "beklemede": [
     {
       "hesap": "Fredyy",
       "tur": "takip",
       "hedef": "",
-      "nereden": "",
+      "nereden": "Glasgow (Şehirde)",
       "ayar_grup_takip": true,
       "takip_modu": "Ordu Takip",
       "sebep": "ayarı 'Ordu Takip' ama lideri belirlenemedi (gruptan düşmüş de olabilir) — ayarda lider yazmıyor, oyun kaydında da yok, aynı noktada yolcu da yok"
@@ -98,7 +6177,7 @@
       "hesap": "Zaniolo",
       "tur": "takip",
       "hedef": "",
-      "nereden": "",
+      "nereden": "Glasgow (Şehirde)",
       "ayar_grup_takip": true,
       "takip_modu": "Ordu Takip",
       "sebep": "ayarı 'Ordu Takip' ama lideri belirlenemedi (gruptan düşmüş de olabilir) — ayarda lider yazmıyor, oyun kaydında da yok, aynı noktada yolcu da yok"
