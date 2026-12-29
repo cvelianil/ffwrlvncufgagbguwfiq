@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-29 04:57",
+  "son_guncelleme": "2026-12-29 05:58",
   "rapor_tarihi": "2026-12-28",
   "onceki_tarih": "2026-12-27",
   "ordular": [
@@ -17,6 +17,8 @@
       "degisim": "yeni",
       "onceki_kasaba": "",
       "onceki_durum": "",
+      "birlesme": false,
+      "birlesme_gorus": "2026-12-29 05:12",
       "anlik_saat": "04:13",
       "sabah_kasaba": "Girvan",
       "sabah_durum": "Şehir İçinde"
@@ -35,7 +37,7 @@
       "degisim": "yeni",
       "onceki_kasaba": "",
       "onceki_durum": "",
-      "anlik_saat": "02:03",
+      "anlik_saat": "05:46",
       "sabah_kasaba": "Glasgow",
       "sabah_durum": "Şehir Dışında"
     },
@@ -83,7 +85,7 @@
   "not": "alim_modu/danisman 17.09.2026'dan itibaren toplanıyor; daha eski günlerde null (bilinmiyor) görünür.",
   "nobet_saatleri": {
     "Girvan": "04:13",
-    "Glasgow": "02:03",
+    "Glasgow": "05:46",
     "Stirling": "04:54",
     "Wigtown": "04:02"
   }
