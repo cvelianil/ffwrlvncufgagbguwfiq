@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-28 02:43",
+  "son_guncelleme": "2026-12-29 05:58",
   "sistem": {
     "maden_kasabalari": [
       "Glasgow",
@@ -68,106 +68,7 @@
       "Kereviz Dalı"
     ],
     "bulut_hesaplari": [
-      "Kealor",
-      "Cyberattack",
-      "Counstantino_mendes",
-      "Astonvilla",
-      "Opus5.5",
-      "Halual",
-      "Selina_iron",
-      "Gargantua",
-      "Pespaye",
-      "Eskici",
-      "Trinkor",
-      "Istila",
-      "Barry_allen",
-      "Tastam",
-      "Askos",
-      "Princescercie",
-      "Deus_wult",
-      "Mohikan01",
-      "queenanna",
-      "Torreira",
-      "Coni",
-      "spibas",
-      "Tugrul_",
-      "Greatmin",
-      "Alteredcarbon",
-      "Longboe",
-      "Leaoo",
-      "Icarusz",
-      "Casedy",
-      "Asslani",
-      "Dursun",
-      "Pimento",
-      "Catoly",
-      "dramar",
-      "Tilimsan",
-      "Spann",
-      "Angewin",
-      "Smithh",
-      "Ferrera",
-      "Koonrad",
-      "Baronn",
-      "Hermanos_",
-      "Watkins",
-      "Captain_scotland",
-      "Totumto",
-      "Tim_brown",
-      "Zedrin",
-      "Silverfork",
-      "Varry",
-      "Erwerb",
-      "Dogmeat",
-      "Marvethis",
-      "Braveman",
-      "eden_martin",
-      "Lastboy",
-      "Uywarka",
-      "Asakira",
-      "Ronaldoking",
-      "Fiyong",
-      "Estonian",
-      "Kalradyan",
-      "Awerta",
-      "Ertwar",
-      "Azirveth",
-      "Gundrel",
-      "Imref",
-      "ilsevar",
-      "Grangerr",
-      "Hestiana",
-      "Honkaa",
-      "Causal",
-      "Thehumanist",
-      "Caldrith",
-      "Dekhatis",
-      "Hasdur",
-      "Brannoch",
-      "Sumpon",
-      "Tavris",
-      "Solmaran",
-      "Merrisant",
-      "Beinns",
-      "Calwenor",
-      "Jaskerin",
-      "Falvoreth",
-      "Galdorin",
-      "Avelith",
-      "Binim",
-      "Penaldo",
-      "Gorgoyle",
-      "Millady",
-      "Oostervolde",
-      "Asensioo",
-      "Favore",
-      "Wolftrap",
-      "Gaell",
-      "Neromancer",
-      "Bainhalt",
-      "Arous",
-      "Telconta_r",
-      "Serachin"
+      "hepsi"
     ],
     "alim_gozculeri": [
       "Whithorn=Noumama",
@@ -326,7 +227,10 @@
       "ad": "Adrah",
       "ayar": {
         "gorev": "seyahat:Wigtown"
-      }
+      },
+      "bekleyen": [
+        "gorev"
+      ]
     },
     {
       "ad": "Serachin",
@@ -1097,8 +1001,38 @@
       "ayar": {
         "takip": "Hızlı Cami"
       }
+    },
+    {
+      "ad": "Batrakov",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Beloz",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Deadclaw",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Werosta",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
+    },
+    {
+      "ad": "Xerosar",
+      "ayar": {
+        "takip": "Hızlı Cami"
+      }
     }
   ],
-  "toplam_hesap": 166,
+  "toplam_hesap": 171,
   "sistem_gecmis": []
 }
