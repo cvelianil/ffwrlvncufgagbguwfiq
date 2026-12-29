@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-29 05:58",
-  "rapor_tarihi": "2026-12-28",
+  "son_guncelleme": "2026-12-29 21:33",
+  "rapor_tarihi": "2026-12-29",
   "limanlar": [
     {
       "liman": "Ardencaple",
@@ -18,6 +18,13 @@
           "tur": "Ceneviz Gemisi",
           "taraf": "yabanci",
           "durum": ""
+        },
+        {
+          "armator": "Larkcsever",
+          "gemi": "Duncan",
+          "tur": "",
+          "taraf": "yabanci",
+          "durum": "tamirde"
         },
         {
           "armator": "partal",
@@ -72,7 +79,7 @@
       "sayim": {
         "bizim": 0,
         "dost": 0,
-        "yabanci": 9
+        "yabanci": 10
       }
     },
     {
