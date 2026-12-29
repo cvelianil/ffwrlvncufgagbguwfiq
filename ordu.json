@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-30 00:39",
+  "son_guncelleme": "2026-12-30 01:00",
   "rapor_tarihi": "2026-12-29",
   "onceki_tarih": "2026-12-28",
   "ordular": [
@@ -55,7 +55,7 @@
       "degisim": "ayni",
       "onceki_kasaba": "Stirling",
       "onceki_durum": "Şehir Dışında",
-      "anlik_saat": "23:27",
+      "anlik_saat": "00:55",
       "sabah_kasaba": "Stirling",
       "sabah_durum": "Şehir Dışında"
     },
@@ -86,7 +86,7 @@
   "nobet_saatleri": {
     "Girvan": "23:14",
     "Glasgow": "23:57",
-    "Stirling": "23:27",
+    "Stirling": "00:55",
     "Wigtown": "00:38"
   }
 }
