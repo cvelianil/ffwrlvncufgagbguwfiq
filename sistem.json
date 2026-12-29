@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-29 05:58",
+  "son_guncelleme": "2026-12-29 20:46",
   "sistem": {
     "maden_kasabalari": [
       "Glasgow",
@@ -225,12 +225,7 @@
     },
     {
       "ad": "Adrah",
-      "ayar": {
-        "gorev": "seyahat:Wigtown"
-      },
-      "bekleyen": [
-        "gorev"
-      ]
+      "ayar": {}
     },
     {
       "ad": "Serachin",
