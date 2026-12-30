@@ -1,10 +1,10 @@
 {
-  "son_guncelleme": "2026-12-30 01:46",
-  "gun": "2026-12-29",
+  "son_guncelleme": "2026-12-31 01:31",
+  "gun": "2026-12-30",
   "gozculer": [
     {
       "hesap": "Fioreth",
-      "saat": "21:05",
+      "saat": "01:16",
       "yer_no": 836,
       "yer": "Girvan",
       "yer_adi": "Girvan",
@@ -122,7 +122,7 @@
     },
     {
       "hesap": "Flantastic",
-      "saat": "21:09",
+      "saat": "01:16",
       "yer_no": 760,
       "yer": "Wigtown",
       "yer_adi": "Wigtown",
@@ -184,7 +184,7 @@
     },
     {
       "hesap": "Rendavar",
-      "saat": "21:07",
+      "saat": "01:15",
       "yer_no": 758,
       "yer": "Kirkcudbright",
       "yer_adi": "Kirkcudbright",
@@ -209,7 +209,7 @@
     },
     {
       "hesap": "Zehneya",
-      "saat": "21:12",
+      "saat": "01:13",
       "yer_no": 1045,
       "yer": "Glasgow",
       "yer_adi": "Glasgow",
@@ -307,6 +307,34 @@
     },
     {
       "gun": "2026-12-29",
+      "hesap": "Zehneya",
+      "olu_giris": false,
+      "gorus_bugun": 0,
+      "yer": "📍 Glasgow"
+    },
+    {
+      "gun": "2026-12-30",
+      "hesap": "Fioreth",
+      "olu_giris": false,
+      "gorus_bugun": 0,
+      "yer": "📍 Girvan"
+    },
+    {
+      "gun": "2026-12-30",
+      "hesap": "Flantastic",
+      "olu_giris": false,
+      "gorus_bugun": 0,
+      "yer": "📍 Wigtown"
+    },
+    {
+      "gun": "2026-12-30",
+      "hesap": "Rendavar",
+      "olu_giris": false,
+      "gorus_bugun": 0,
+      "yer": "📍 Kirkcudbright"
+    },
+    {
+      "gun": "2026-12-30",
       "hesap": "Zehneya",
       "olu_giris": false,
       "gorus_bugun": 0,
