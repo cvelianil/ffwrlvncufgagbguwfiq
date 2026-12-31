@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-31 03:33",
+  "son_guncelleme": "2026-12-31 03:40",
   "tarih": "2026-12-30",
   "aralik_dk": 150,
   "kontroller": [
@@ -181,6 +181,23 @@
         }
       ],
       "farklar": []
+    },
+    {
+      "kasaba": "Stirling",
+      "saat": "03:38",
+      "saat_tam": "2026-12-31T03:38:24",
+      "ordu_okundu": true,
+      "ordular": [
+        {
+          "ad": "Glasgow",
+          "kasaba": "Stirling",
+          "komutan": "Kazasker: Mavisari",
+          "durum": "Şehir Dışında",
+          "ham_durum": "Ordu, Şehir kapılarına dayandı."
+        }
+      ],
+      "gruplar": [],
+      "farklar": []
     }
   ],
   "son_durum": {
@@ -356,6 +373,21 @@
           "katilim": "Yetki Dahilinde"
         }
       ]
+    },
+    "Stirling": {
+      "saat": "03:38",
+      "saat_tam": "2026-12-31T03:38:24",
+      "ordu_okundu": true,
+      "ordular": [
+        {
+          "ad": "Glasgow",
+          "kasaba": "Stirling",
+          "komutan": "Kazasker: Mavisari",
+          "durum": "Şehir Dışında",
+          "ham_durum": "Ordu, Şehir kapılarına dayandı."
+        }
+      ],
+      "gruplar": []
     }
   },
   "ordulu_kasabalar": [
