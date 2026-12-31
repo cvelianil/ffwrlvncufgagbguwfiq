@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-31 01:00",
+  "son_guncelleme": "2026-12-31 05:09",
   "sistem": {
     "maden_kasabalari": [
       "Glasgow",
@@ -621,8 +621,7 @@
     {
       "ad": "Zehneya",
       "ayar": {
-        "takip": "Hızlı Maden",
-        "oy_hazirla": true
+        "takip": "Hızlı Maden"
       }
     },
     {
