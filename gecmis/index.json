@@ -1,5 +1,5 @@
 {
- "son_guncelleme": "2026-12-31 05:09",
+ "son_guncelleme": "2026-12-31 18:39",
  "azami_gun": 180,
  "kasabalar": [
   "Ardencaple",
@@ -11,7 +11,7 @@
   "Wigtown"
  ],
  "ilk": "2026-11-30",
- "son": "2026-12-30",
+ "son": "2026-12-31",
  "gunler": [
   {
    "tarih": "2026-11-30",
@@ -593,6 +593,32 @@
    "ordu": 4,
    "grup": 26,
    "nobet": 5,
+   "rapor": true
+  },
+  {
+   "tarih": "2026-12-31",
+   "toplam": 306,
+   "sayilar": {
+    "Ardencaple": 38,
+    "Girvan": 43,
+    "Glasgow": 46,
+    "Kirkcudbright": 27,
+    "Stirling": 35,
+    "Whithorn": 71,
+    "Wigtown": 46
+   },
+   "resmi": {
+    "Ardencaple": 53,
+    "Girvan": 48,
+    "Glasgow": 56,
+    "Kirkcudbright": 41,
+    "Stirling": 51,
+    "Whithorn": 82,
+    "Wigtown": 54
+   },
+   "ordu": 4,
+   "grup": 26,
+   "nobet": 0,
    "rapor": true
   }
  ]
