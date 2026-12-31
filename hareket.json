@@ -1,12 +1,12 @@
 {
-  "son_guncelleme": "2026-12-31 05:09",
+  "son_guncelleme": "2026-12-31 18:39",
   "gun_sayisi": 6,
-  "ilk_gun": "2026-12-25",
-  "son_gun": "2026-12-30",
+  "ilk_gun": "2026-12-26",
+  "son_gun": "2026-12-31",
   "kayitlar": [
     {
       "karakter": "william_turner",
-      "su_anki_konum": "Glasgow-Girvan arası",
+      "su_anki_konum": "Glasgow",
       "rota": [
         {
           "konum": "Kirkcudbright",
@@ -23,9 +23,13 @@
         {
           "konum": "Glasgow-Girvan arası",
           "tarih": "2026-12-30"
+        },
+        {
+          "konum": "Glasgow",
+          "tarih": "2026-12-31"
         }
       ],
-      "hareket_sayisi": 3,
+      "hareket_sayisi": 4,
       "gunluk": [
         {
           "tarih": "2026-12-27",
@@ -42,9 +46,51 @@
         {
           "tarih": "2026-12-30",
           "konum": "Glasgow-Girvan arası"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Glasgow"
         }
       ],
-      "durum": "İngiltere'de (Lewes, Sussex)"
+      "durum": ""
+    },
+    {
+      "karakter": "andrea_zen",
+      "su_anki_konum": "Wigtown",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Whithorn",
+          "tarih": "2026-12-30"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-31"
+        }
+      ],
+      "hareket_sayisi": 2,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-30",
+          "konum": "Whithorn"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Wigtown"
+        }
+      ],
+      "durum": ""
     },
     {
       "karakter": "loren.zo.",
@@ -75,6 +121,48 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Girvan"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Girvan"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "lumberjack",
+      "su_anki_konum": "Girvan",
+      "rota": [
+        {
+          "konum": "Kirkcudbright",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-29"
+        },
+        {
+          "konum": "Girvan",
+          "tarih": "2026-12-31"
+        }
+      ],
+      "hareket_sayisi": 2,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-30",
+          "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Girvan"
         }
       ],
@@ -110,44 +198,136 @@
         {
           "tarih": "2026-12-30",
           "konum": "Stirling"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Stirling"
         }
       ],
       "durum": ""
     },
     {
-      "karakter": "rhyse",
+      "karakter": "partal",
       "su_anki_konum": "Ardencaple",
       "rota": [
         {
           "konum": "Ardencaple",
-          "tarih": "2026-12-25"
+          "tarih": "2026-12-26"
         },
         {
-          "konum": "Şehir Dışı",
+          "konum": "Glasgow",
           "tarih": "2026-12-28"
         },
         {
           "konum": "Ardencaple",
-          "tarih": "2026-12-30"
+          "tarih": "2026-12-31"
         }
       ],
       "hareket_sayisi": 2,
       "gunluk": [
         {
-          "tarih": "2026-12-25",
+          "tarih": "2026-12-26",
           "konum": "Ardencaple"
         },
         {
           "tarih": "2026-12-28",
-          "konum": "Şehir Dışı"
+          "konum": "Glasgow"
         },
         {
           "tarih": "2026-12-29",
-          "konum": "Şehir Dışı"
+          "konum": "Glasgow"
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Glasgow"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Ardencaple"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "rondrian",
+      "su_anki_konum": "Kirkcudbright",
+      "rota": [
+        {
+          "konum": "Kirkcudbright",
+          "tarih": "2026-12-26"
+        },
+        {
+          "konum": "Arafta",
+          "tarih": "2026-12-29"
+        },
+        {
+          "konum": "Kirkcudbright",
+          "tarih": "2026-12-31"
+        }
+      ],
+      "hareket_sayisi": 2,
+      "gunluk": [
+        {
+          "tarih": "2026-12-26",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-27",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-28",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Arafta"
+        },
+        {
+          "tarih": "2026-12-30",
+          "konum": "Arafta"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Kirkcudbright"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "sywardus",
+      "su_anki_konum": "Whithorn",
+      "rota": [
+        {
+          "konum": "Girvan",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-30"
+        },
+        {
+          "konum": "Whithorn",
+          "tarih": "2026-12-31"
+        }
+      ],
+      "hareket_sayisi": 2,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Girvan"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Girvan"
+        },
+        {
+          "tarih": "2026-12-30",
+          "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Whithorn"
         }
       ],
       "durum": ""
@@ -178,36 +358,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Wigtown"
-        }
-      ],
-      "durum": ""
-    },
-    {
-      "karakter": "andrea_zen",
-      "su_anki_konum": "Whithorn",
-      "rota": [
-        {
-          "konum": "Şehir Dışı",
-          "tarih": "2026-12-28"
         },
         {
-          "konum": "Whithorn",
-          "tarih": "2026-12-30"
-        }
-      ],
-      "hareket_sayisi": 1,
-      "gunluk": [
-        {
-          "tarih": "2026-12-28",
-          "konum": "Şehir Dışı"
-        },
-        {
-          "tarih": "2026-12-29",
-          "konum": "Şehir Dışı"
-        },
-        {
-          "tarih": "2026-12-30",
-          "konum": "Whithorn"
+          "tarih": "2026-12-31",
+          "konum": "Wigtown"
         }
       ],
       "durum": ""
@@ -237,6 +391,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Wigtown"
         }
       ],
@@ -268,6 +426,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Whithorn"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Whithorn"
         }
       ],
       "durum": ""
@@ -298,6 +460,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Stirling"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Stirling"
         }
       ],
       "durum": ""
@@ -308,7 +474,7 @@
       "rota": [
         {
           "konum": "Ardencaple",
-          "tarih": "2026-12-25"
+          "tarih": "2026-12-26"
         },
         {
           "konum": "İnzivada",
@@ -317,10 +483,6 @@
       ],
       "hareket_sayisi": 1,
       "gunluk": [
-        {
-          "tarih": "2026-12-25",
-          "konum": "Ardencaple"
-        },
         {
           "tarih": "2026-12-26",
           "konum": "Ardencaple"
@@ -339,6 +501,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "İnzivada"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "İnzivada"
         }
       ],
@@ -370,6 +536,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Girvan"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Girvan"
         }
       ],
       "durum": ""
@@ -399,6 +569,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Wigtown"
         }
       ],
@@ -430,6 +604,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Ardencaple"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Ardencaple"
         }
       ],
       "durum": ""
@@ -459,6 +637,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Wigtown"
         }
       ],
@@ -490,6 +672,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Whithorn"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Whithorn"
         }
       ],
       "durum": ""
@@ -519,6 +705,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Glasgow"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Glasgow"
         }
       ],
@@ -550,6 +740,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Glasgow"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Glasgow"
         }
       ],
       "durum": ""
@@ -579,6 +773,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Ardencaple"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Ardencaple"
         }
       ],
@@ -614,6 +812,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "İnzivada"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "İnzivada"
         }
       ],
       "durum": "İnzivada"
@@ -644,40 +846,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Wigtown"
-        }
-      ],
-      "durum": ""
-    },
-    {
-      "karakter": "duron.fr24",
-      "su_anki_konum": "İngiltere yolu",
-      "rota": [
-        {
-          "konum": "Kirkcudbright",
-          "tarih": "2026-12-25"
         },
         {
-          "konum": "İngiltere yolu",
-          "tarih": "2026-12-28"
-        }
-      ],
-      "hareket_sayisi": 1,
-      "gunluk": [
-        {
-          "tarih": "2026-12-25",
-          "konum": "Kirkcudbright"
-        },
-        {
-          "tarih": "2026-12-28",
-          "konum": "İngiltere yolu"
-        },
-        {
-          "tarih": "2026-12-29",
-          "konum": "İngiltere yolu"
-        },
-        {
-          "tarih": "2026-12-30",
-          "konum": "İngiltere yolu"
+          "tarih": "2026-12-31",
+          "konum": "Wigtown"
         }
       ],
       "durum": ""
@@ -707,6 +879,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Glasgow"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Glasgow"
         }
       ],
@@ -738,6 +914,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "İnzivada"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "İnzivada"
         }
       ],
       "durum": "İnzivada"
@@ -767,6 +947,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Wigtown"
         }
       ],
@@ -798,6 +982,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Wigtown"
         }
       ],
       "durum": ""
@@ -827,6 +1015,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Girvan"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Girvan"
         }
       ],
@@ -858,6 +1050,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Ardencaple"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Ardencaple"
         }
       ],
       "durum": ""
@@ -887,6 +1083,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Kirkcudbright"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Kirkcudbright"
         }
       ],
@@ -918,6 +1118,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Girvan"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Girvan"
         }
       ],
       "durum": ""
@@ -947,6 +1151,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Girvan"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Girvan"
         }
       ],
@@ -978,6 +1186,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Stirling"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Stirling"
         }
       ],
       "durum": ""
@@ -1007,6 +1219,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Ardencaple"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Ardencaple"
         }
       ],
@@ -1038,6 +1254,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Ardencaple"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Ardencaple"
         }
       ],
       "durum": ""
@@ -1067,6 +1287,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Glasgow"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Glasgow"
         }
       ],
@@ -1098,6 +1322,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Wigtown"
         }
       ],
       "durum": ""
@@ -1128,6 +1356,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Wigtown"
         }
       ],
       "durum": ""
@@ -1138,7 +1370,7 @@
       "rota": [
         {
           "konum": "Ardencaple",
-          "tarih": "2026-12-25"
+          "tarih": "2026-12-26"
         },
         {
           "konum": "İnzivada",
@@ -1147,10 +1379,6 @@
       ],
       "hareket_sayisi": 1,
       "gunluk": [
-        {
-          "tarih": "2026-12-25",
-          "konum": "Ardencaple"
-        },
         {
           "tarih": "2026-12-26",
           "konum": "Ardencaple"
@@ -1170,6 +1398,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "İnzivada"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "İnzivada"
         }
       ],
       "durum": "İnzivada"
@@ -1180,7 +1412,7 @@
       "rota": [
         {
           "konum": "Kirkcudbright",
-          "tarih": "2026-12-25"
+          "tarih": "2026-12-26"
         },
         {
           "konum": "Wigtown",
@@ -1189,10 +1421,6 @@
       ],
       "hareket_sayisi": 1,
       "gunluk": [
-        {
-          "tarih": "2026-12-25",
-          "konum": "Kirkcudbright"
-        },
         {
           "tarih": "2026-12-26",
           "konum": "Kirkcudbright"
@@ -1211,6 +1439,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Wigtown"
         }
       ],
@@ -1242,6 +1474,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Wigtown"
         }
       ],
       "durum": ""
@@ -1272,6 +1508,52 @@
         {
           "tarih": "2026-12-30",
           "konum": "Stirling"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Stirling"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "lewist",
+      "su_anki_konum": "Whithorn",
+      "rota": [
+        {
+          "konum": "Wigtown",
+          "tarih": "2026-12-26"
+        },
+        {
+          "konum": "Whithorn",
+          "tarih": "2026-12-31"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-26",
+          "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-27",
+          "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-28",
+          "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-30",
+          "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Whithorn"
         }
       ],
       "durum": ""
@@ -1302,36 +1584,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Whithorn"
-        }
-      ],
-      "durum": ""
-    },
-    {
-      "karakter": "lumberjack",
-      "su_anki_konum": "Wigtown",
-      "rota": [
-        {
-          "konum": "Kirkcudbright",
-          "tarih": "2026-12-28"
         },
         {
-          "konum": "Wigtown",
-          "tarih": "2026-12-29"
-        }
-      ],
-      "hareket_sayisi": 1,
-      "gunluk": [
-        {
-          "tarih": "2026-12-28",
-          "konum": "Kirkcudbright"
-        },
-        {
-          "tarih": "2026-12-29",
-          "konum": "Wigtown"
-        },
-        {
-          "tarih": "2026-12-30",
-          "konum": "Wigtown"
+          "tarih": "2026-12-31",
+          "konum": "Whithorn"
         }
       ],
       "durum": ""
@@ -1362,43 +1618,13 @@
         {
           "tarih": "2026-12-30",
           "konum": "İnzivada"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "İnzivada"
         }
       ],
       "durum": "İnzivada"
-    },
-    {
-      "karakter": "mariceleste",
-      "su_anki_konum": "İngiltere yolu",
-      "rota": [
-        {
-          "konum": "Kirkcudbright",
-          "tarih": "2026-12-25"
-        },
-        {
-          "konum": "İngiltere yolu",
-          "tarih": "2026-12-28"
-        }
-      ],
-      "hareket_sayisi": 1,
-      "gunluk": [
-        {
-          "tarih": "2026-12-25",
-          "konum": "Kirkcudbright"
-        },
-        {
-          "tarih": "2026-12-28",
-          "konum": "İngiltere yolu"
-        },
-        {
-          "tarih": "2026-12-29",
-          "konum": "İngiltere yolu"
-        },
-        {
-          "tarih": "2026-12-30",
-          "konum": "İngiltere yolu"
-        }
-      ],
-      "durum": ""
     },
     {
       "karakter": "mendor",
@@ -1425,6 +1651,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Whithorn"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Whithorn"
         }
       ],
@@ -1456,6 +1686,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Whithorn"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Whithorn"
         }
       ],
       "durum": ""
@@ -1485,6 +1719,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Ardencaple"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Ardencaple"
         }
       ],
@@ -1516,6 +1754,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Wigtown"
         }
       ],
       "durum": ""
@@ -1545,6 +1787,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Whithorn"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Whithorn"
         }
       ],
@@ -1576,40 +1822,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Ardencaple"
-        }
-      ],
-      "durum": ""
-    },
-    {
-      "karakter": "partal",
-      "su_anki_konum": "Glasgow",
-      "rota": [
-        {
-          "konum": "Ardencaple",
-          "tarih": "2026-12-26"
         },
         {
-          "konum": "Glasgow",
-          "tarih": "2026-12-28"
-        }
-      ],
-      "hareket_sayisi": 1,
-      "gunluk": [
-        {
-          "tarih": "2026-12-26",
+          "tarih": "2026-12-31",
           "konum": "Ardencaple"
-        },
-        {
-          "tarih": "2026-12-28",
-          "konum": "Glasgow"
-        },
-        {
-          "tarih": "2026-12-29",
-          "konum": "Glasgow"
-        },
-        {
-          "tarih": "2026-12-30",
-          "konum": "Glasgow"
         }
       ],
       "durum": ""
@@ -1639,6 +1855,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Whithorn"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Whithorn"
         }
       ],
@@ -1670,6 +1890,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Whithorn"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Whithorn"
         }
       ],
       "durum": ""
@@ -1700,40 +1924,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Girvan"
-        }
-      ],
-      "durum": ""
-    },
-    {
-      "karakter": "propatrick",
-      "su_anki_konum": "İngiltere yolu",
-      "rota": [
-        {
-          "konum": "Kirkcudbright",
-          "tarih": "2026-12-25"
         },
         {
-          "konum": "İngiltere yolu",
-          "tarih": "2026-12-28"
-        }
-      ],
-      "hareket_sayisi": 1,
-      "gunluk": [
-        {
-          "tarih": "2026-12-25",
-          "konum": "Kirkcudbright"
-        },
-        {
-          "tarih": "2026-12-28",
-          "konum": "İngiltere yolu"
-        },
-        {
-          "tarih": "2026-12-29",
-          "konum": "İngiltere yolu"
-        },
-        {
-          "tarih": "2026-12-30",
-          "konum": "İngiltere yolu"
+          "tarih": "2026-12-31",
+          "konum": "Girvan"
         }
       ],
       "durum": ""
@@ -1763,6 +1957,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Glasgow"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Glasgow"
         }
       ],
@@ -1794,6 +1992,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Wigtown"
         }
       ],
       "durum": ""
@@ -1824,6 +2026,44 @@
         {
           "tarih": "2026-12-30",
           "konum": "Glasgow"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Glasgow"
+        }
+      ],
+      "durum": ""
+    },
+    {
+      "karakter": "rhyse",
+      "su_anki_konum": "Ardencaple",
+      "rota": [
+        {
+          "konum": "Şehir Dışı",
+          "tarih": "2026-12-28"
+        },
+        {
+          "konum": "Ardencaple",
+          "tarih": "2026-12-30"
+        }
+      ],
+      "hareket_sayisi": 1,
+      "gunluk": [
+        {
+          "tarih": "2026-12-28",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-29",
+          "konum": "Şehir Dışı"
+        },
+        {
+          "tarih": "2026-12-30",
+          "konum": "Ardencaple"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Ardencaple"
         }
       ],
       "durum": ""
@@ -1853,6 +2093,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Ardencaple"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Ardencaple"
         }
       ],
@@ -1884,51 +2128,13 @@
         {
           "tarih": "2026-12-30",
           "konum": "Ardencaple"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Ardencaple"
         }
       ],
       "durum": ""
-    },
-    {
-      "karakter": "rondrian",
-      "su_anki_konum": "Arafta",
-      "rota": [
-        {
-          "konum": "Kirkcudbright",
-          "tarih": "2026-12-25"
-        },
-        {
-          "konum": "Arafta",
-          "tarih": "2026-12-29"
-        }
-      ],
-      "hareket_sayisi": 1,
-      "gunluk": [
-        {
-          "tarih": "2026-12-25",
-          "konum": "Kirkcudbright"
-        },
-        {
-          "tarih": "2026-12-26",
-          "konum": "Kirkcudbright"
-        },
-        {
-          "tarih": "2026-12-27",
-          "konum": "Kirkcudbright"
-        },
-        {
-          "tarih": "2026-12-28",
-          "konum": "Kirkcudbright"
-        },
-        {
-          "tarih": "2026-12-29",
-          "konum": "Arafta"
-        },
-        {
-          "tarih": "2026-12-30",
-          "konum": "Arafta"
-        }
-      ],
-      "durum": "Arafta"
     },
     {
       "karakter": "sanctus.",
@@ -1964,6 +2170,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "İnzivada"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "İnzivada"
         }
       ],
       "durum": "İnzivada"
@@ -1993,6 +2203,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Girvan"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Girvan"
         }
       ],
@@ -2024,6 +2238,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Ardencaple"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Ardencaple"
         }
       ],
       "durum": ""
@@ -2034,7 +2252,7 @@
       "rota": [
         {
           "konum": "Ardencaple",
-          "tarih": "2026-12-25"
+          "tarih": "2026-12-28"
         },
         {
           "konum": "Stirling",
@@ -2043,10 +2261,6 @@
       ],
       "hareket_sayisi": 1,
       "gunluk": [
-        {
-          "tarih": "2026-12-25",
-          "konum": "Ardencaple"
-        },
         {
           "tarih": "2026-12-28",
           "konum": "Ardencaple"
@@ -2057,6 +2271,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Stirling"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Stirling"
         }
       ],
@@ -2088,35 +2306,9 @@
         {
           "tarih": "2026-12-30",
           "konum": "Wigtown"
-        }
-      ],
-      "durum": ""
-    },
-    {
-      "karakter": "sywardus",
-      "su_anki_konum": "Wigtown",
-      "rota": [
-        {
-          "konum": "Girvan",
-          "tarih": "2026-12-28"
         },
         {
-          "konum": "Wigtown",
-          "tarih": "2026-12-30"
-        }
-      ],
-      "hareket_sayisi": 1,
-      "gunluk": [
-        {
-          "tarih": "2026-12-28",
-          "konum": "Girvan"
-        },
-        {
-          "tarih": "2026-12-29",
-          "konum": "Girvan"
-        },
-        {
-          "tarih": "2026-12-30",
+          "tarih": "2026-12-31",
           "konum": "Wigtown"
         }
       ],
@@ -2148,6 +2340,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Wigtown"
         }
       ],
       "durum": ""
@@ -2177,6 +2373,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Arafta"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Arafta"
         }
       ],
@@ -2208,6 +2408,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Wigtown"
         }
       ],
       "durum": ""
@@ -2237,6 +2441,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Wigtown"
         }
       ],
@@ -2268,6 +2476,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Wigtown"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Wigtown"
         }
       ],
       "durum": ""
@@ -2298,6 +2510,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Stirling"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Stirling"
         }
       ],
       "durum": ""
@@ -2308,7 +2524,7 @@
       "rota": [
         {
           "konum": "Ardencaple",
-          "tarih": "2026-12-25"
+          "tarih": "2026-12-26"
         },
         {
           "konum": "İnzivada",
@@ -2317,10 +2533,6 @@
       ],
       "hareket_sayisi": 1,
       "gunluk": [
-        {
-          "tarih": "2026-12-25",
-          "konum": "Ardencaple"
-        },
         {
           "tarih": "2026-12-26",
           "konum": "Ardencaple"
@@ -2339,6 +2551,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "İnzivada"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "İnzivada"
         }
       ],
@@ -2370,6 +2586,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Girvan"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Girvan"
         }
       ],
       "durum": ""
@@ -2399,6 +2619,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Whithorn"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Whithorn"
         }
       ],
@@ -2430,6 +2654,10 @@
         {
           "tarih": "2026-12-30",
           "konum": "Glasgow"
+        },
+        {
+          "tarih": "2026-12-31",
+          "konum": "Glasgow"
         }
       ],
       "durum": ""
@@ -2459,6 +2687,10 @@
         },
         {
           "tarih": "2026-12-30",
+          "konum": "Glasgow"
+        },
+        {
+          "tarih": "2026-12-31",
           "konum": "Glasgow"
         }
       ],
@@ -2498,17 +2730,6 @@
       "aile": "",
       "kayit_tarihi": "14 Ekim 2014",
       "kayit_donemi": "2014-10"
-    },
-    {
-      "karakter": "rondrian",
-      "durum": "Arafta",
-      "giris_tarihi": "2026-12-29",
-      "son_kasaba": "Kirkcudbright",
-      "profil_konum": "Kirkcudbright",
-      "son_giris": "14 Aralık 2026",
-      "aile": "",
-      "kayit_tarihi": "07 Temmuz 2013",
-      "kayit_donemi": "2013-07"
     },
     {
       "karakter": "bankys",
@@ -2564,7 +2785,9 @@
       "aile": "",
       "kayit_tarihi": "29 Ocak 2021",
       "kayit_donemi": "2021-01"
-    },
+    }
+  ],
+  "donusler": [
     {
       "karakter": "william_turner",
       "durum": "İngiltere'de (Lewes, Sussex)",
@@ -2574,10 +2797,25 @@
       "son_giris": "30 Aralık 2026",
       "aile": "(beer) ale hop association",
       "kayit_tarihi": "24 Aralık 2025",
-      "kayit_donemi": "2025-12"
-    }
-  ],
-  "donusler": [
+      "kayit_donemi": "2025-12",
+      "cikis_tarihi": "2026-12-31",
+      "donus_kasaba": "Glasgow",
+      "kalinan_gun": 1
+    },
+    {
+      "karakter": "rondrian",
+      "durum": "Arafta",
+      "giris_tarihi": "2026-12-29",
+      "son_kasaba": "Kirkcudbright",
+      "profil_konum": "Kirkcudbright",
+      "son_giris": "14 Aralık 2026",
+      "aile": "",
+      "kayit_tarihi": "07 Temmuz 2013",
+      "kayit_donemi": "2013-07",
+      "cikis_tarihi": "2026-12-31",
+      "donus_kasaba": "Kirkcudbright",
+      "kalinan_gun": 2
+    },
     {
       "karakter": "scipio_aemilianus",
       "durum": "İnzivadan dönmüş (tahmini)",
@@ -5745,7 +5983,7 @@
       "kisi2": "lannnister",
       "eslesme_sayisi": 0,
       "tam_eslesme": 0,
-      "skor": 54,
+      "skor": 58,
       "degerlendirme": "Orta",
       "ortak_donemler": [],
       "aile1": "",
@@ -5755,12 +5993,12 @@
       "ayni_aile": false,
       "ayni_kayit_donemi": false,
       "kayit_fark_gun": null,
-      "grup_bagi": "AYNI GRUPTA yer aldılar (Silahlı Grup (lider: gumus)); 3 ayrı gün aynı grupta görüldüler",
+      "grup_bagi": "AYNI GRUPTA yer aldılar (Silahlı Grup (lider: gumus)); 4 ayrı gün aynı grupta görüldüler",
       "gerekceler": [
         "aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini)",
-        "AYNI GRUPTA yer aldılar (Silahlı Grup (lider: gumus)); 3 ayrı gün aynı grupta görüldüler"
+        "AYNI GRUPTA yer aldılar (Silahlı Grup (lider: gumus)); 4 ayrı gün aynı grupta görüldüler"
       ],
-      "aciklama": "gumus ile lannnister: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini); AYNI GRUPTA yer aldılar (Silahlı Grup (lider: gumus)); 3 ayrı gün aynı grupta görüldüler. İnziva dönemleri: ."
+      "aciklama": "gumus ile lannnister: aynı gün (2026-12-28) inzivadan dönmüş görünüyorlar (tahmini); AYNI GRUPTA yer aldılar (Silahlı Grup (lider: gumus)); 4 ayrı gün aynı grupta görüldüler. İnziva dönemleri: ."
     },
     {
       "kisi1": "elhy.jane",
@@ -16573,7 +16811,7 @@
       ],
       "kisi_sayisi": 2,
       "cift_sayisi": 1,
-      "en_yuksek_skor": 54,
+      "en_yuksek_skor": 58,
       "tarihler": [],
       "aciklama": "2 hesap birlikte İNZİVAYA giriyor: gumus, lannnister."
     }
@@ -16597,7 +16835,7 @@
     {
       "karakter": "bainhalt",
       "kasaba": "Ardencaple",
-      "pr": 18
+      "pr": 19
     },
     {
       "karakter": "betmen",
@@ -16607,7 +16845,7 @@
     {
       "karakter": "blayre",
       "kasaba": "Ardencaple",
-      "pr": 205
+      "pr": 206
     },
     {
       "karakter": "braveman",
@@ -16712,12 +16950,17 @@
     {
       "karakter": "nihilant",
       "kasaba": "Ardencaple",
-      "pr": 59
+      "pr": 61
     },
     {
       "karakter": "olivery",
       "kasaba": "Ardencaple",
-      "pr": 49
+      "pr": 50
+    },
+    {
+      "karakter": "partal",
+      "kasaba": "Ardencaple",
+      "pr": 255
     },
     {
       "karakter": "rhyse",
@@ -16797,7 +17040,7 @@
     {
       "karakter": "casedy",
       "kasaba": "Girvan",
-      "pr": 45
+      "pr": 48
     },
     {
       "karakter": "causantin_men3es",
@@ -16822,7 +17065,7 @@
     {
       "karakter": "eden_martin",
       "kasaba": "Girvan",
-      "pr": 48
+      "pr": 51
     },
     {
       "karakter": "finrohir",
@@ -16890,6 +17133,11 @@
       "pr": 255
     },
     {
+      "karakter": "lumberjack",
+      "kasaba": "Girvan",
+      "pr": 4
+    },
+    {
       "karakter": "maeva_emj",
       "kasaba": "Girvan",
       "pr": 255
@@ -16952,7 +17200,7 @@
     {
       "karakter": "tugrul_",
       "kasaba": "Girvan",
-      "pr": 44
+      "pr": 47
     },
     {
       "karakter": "unipeg",
@@ -16997,7 +17245,7 @@
     {
       "karakter": "captain_scotland",
       "kasaba": "Glasgow",
-      "pr": 45
+      "pr": 48
     },
     {
       "karakter": "catot",
@@ -17047,7 +17295,7 @@
     {
       "karakter": "fredyy",
       "kasaba": "Glasgow",
-      "pr": 131
+      "pr": 132
     },
     {
       "karakter": "gumus",
@@ -17102,15 +17350,10 @@
     {
       "karakter": "mohikan01",
       "kasaba": "Glasgow",
-      "pr": 37
+      "pr": 40
     },
     {
       "karakter": "odigan",
-      "kasaba": "Glasgow",
-      "pr": 255
-    },
-    {
-      "karakter": "partal",
       "kasaba": "Glasgow",
       "pr": 255
     },
@@ -17162,7 +17405,7 @@
     {
       "karakter": "thehumanist",
       "kasaba": "Glasgow",
-      "pr": 67
+      "pr": 70
     },
     {
       "karakter": "tilimsan",
@@ -17183,6 +17426,11 @@
       "karakter": "vehimicelebi",
       "kasaba": "Glasgow",
       "pr": 255
+    },
+    {
+      "karakter": "william_turner",
+      "kasaba": "Glasgow",
+      "pr": 49
     },
     {
       "karakter": "xxavierr",
@@ -17232,7 +17480,7 @@
     {
       "karakter": "causal",
       "kasaba": "Kirkcudbright",
-      "pr": 68
+      "pr": 71
     },
     {
       "karakter": "cinead",
@@ -17252,7 +17500,7 @@
     {
       "karakter": "favore",
       "kasaba": "Kirkcudbright",
-      "pr": 21
+      "pr": 23
     },
     {
       "karakter": "gabriel.john",
@@ -17267,7 +17515,7 @@
     {
       "karakter": "greatmin",
       "kasaba": "Kirkcudbright",
-      "pr": 35
+      "pr": 38
     },
     {
       "karakter": "halual",
@@ -17282,7 +17530,7 @@
     {
       "karakter": "imref",
       "kasaba": "Kirkcudbright",
-      "pr": 63
+      "pr": 66
     },
     {
       "karakter": "kenshinx2",
@@ -17297,7 +17545,7 @@
     {
       "karakter": "pespaye",
       "kasaba": "Kirkcudbright",
-      "pr": 34
+      "pr": 37
     },
     {
       "karakter": "pimento",
@@ -17313,6 +17561,11 @@
       "karakter": "rendavar",
       "kasaba": "Kirkcudbright",
       "pr": 0
+    },
+    {
+      "karakter": "rondrian",
+      "kasaba": "Kirkcudbright",
+      "pr": 255
     },
     {
       "karakter": "seamus.dunbar",
@@ -17332,7 +17585,7 @@
     {
       "karakter": "watkins",
       "kasaba": "Kirkcudbright",
-      "pr": 41
+      "pr": 44
     },
     {
       "karakter": "aife",
@@ -17342,7 +17595,7 @@
     {
       "karakter": "alex_albion",
       "kasaba": "Stirling",
-      "pr": 84
+      "pr": 86
     },
     {
       "karakter": "arawn",
@@ -17382,12 +17635,12 @@
     {
       "karakter": "gorgoyle",
       "kasaba": "Stirling",
-      "pr": 70
+      "pr": 73
     },
     {
       "karakter": "helleen",
       "kasaba": "Stirling",
-      "pr": 56
+      "pr": 57
     },
     {
       "karakter": "helsinkii",
@@ -17402,7 +17655,7 @@
     {
       "karakter": "jimgim",
       "kasaba": "Stirling",
-      "pr": 117
+      "pr": 118
     },
     {
       "karakter": "jock.jamieson",
@@ -17422,7 +17675,7 @@
     {
       "karakter": "koonrad",
       "kasaba": "Stirling",
-      "pr": 32
+      "pr": 35
     },
     {
       "karakter": "lalenia",
@@ -17432,7 +17685,7 @@
     {
       "karakter": "latmila",
       "kasaba": "Stirling",
-      "pr": 62
+      "pr": 64
     },
     {
       "karakter": "ldogg63",
@@ -17487,7 +17740,7 @@
     {
       "karakter": "shayle",
       "kasaba": "Stirling",
-      "pr": 91
+      "pr": 94
     },
     {
       "karakter": "tzef",
@@ -17497,7 +17750,7 @@
     {
       "karakter": "unus",
       "kasaba": "Stirling",
-      "pr": 100
+      "pr": 103
     },
     {
       "karakter": "vyhaan",
@@ -17507,7 +17760,7 @@
     {
       "karakter": "warda",
       "kasaba": "Stirling",
-      "pr": 57
+      "pr": 58
     },
     {
       "karakter": "adonias",
@@ -17532,7 +17785,7 @@
     {
       "karakter": "alramis",
       "kasaba": "Whithorn",
-      "pr": 64
+      "pr": 65
     },
     {
       "karakter": "anann",
@@ -17545,14 +17798,9 @@
       "pr": 108
     },
     {
-      "karakter": "andrea_zen",
-      "kasaba": "Whithorn",
-      "pr": 51
-    },
-    {
       "karakter": "angnes",
       "kasaba": "Whithorn",
-      "pr": 93
+      "pr": 94
     },
     {
       "karakter": "anne_v",
@@ -17612,12 +17860,12 @@
     {
       "karakter": "chihla",
       "kasaba": "Whithorn",
-      "pr": 60
+      "pr": 62
     },
     {
       "karakter": "dalaras",
       "kasaba": "Whithorn",
-      "pr": 99
+      "pr": 100
     },
     {
       "karakter": "davelish",
@@ -17627,17 +17875,17 @@
     {
       "karakter": "deli_as",
       "kasaba": "Whithorn",
-      "pr": 74
+      "pr": 83
     },
     {
       "karakter": "diadoxos",
       "kasaba": "Whithorn",
-      "pr": 70
+      "pr": 76
     },
     {
       "karakter": "dimitrios_megas",
       "kasaba": "Whithorn",
-      "pr": 91
+      "pr": 92
     },
     {
       "karakter": "drdeath",
@@ -17672,7 +17920,7 @@
     {
       "karakter": "helen.t",
       "kasaba": "Whithorn",
-      "pr": 150
+      "pr": 151
     },
     {
       "karakter": "irppu",
@@ -17707,7 +17955,12 @@
     {
       "karakter": "lengo",
       "kasaba": "Whithorn",
-      "pr": 73
+      "pr": 80
+    },
+    {
+      "karakter": "lewist",
+      "kasaba": "Whithorn",
+      "pr": 160
     },
     {
       "karakter": "lilolily",
@@ -17717,7 +17970,7 @@
     {
       "karakter": "liontas",
       "kasaba": "Whithorn",
-      "pr": 70
+      "pr": 73
     },
     {
       "karakter": "manto",
@@ -17727,7 +17980,7 @@
     {
       "karakter": "marie_c",
       "kasaba": "Whithorn",
-      "pr": 85
+      "pr": 86
     },
     {
       "karakter": "matori",
@@ -17747,7 +18000,7 @@
     {
       "karakter": "mendor",
       "kasaba": "Whithorn",
-      "pr": 64
+      "pr": 66
     },
     {
       "karakter": "mirsine",
@@ -17807,17 +18060,17 @@
     {
       "karakter": "partofus",
       "kasaba": "Whithorn",
-      "pr": 76
+      "pr": 77
     },
     {
       "karakter": "philippos.b",
       "kasaba": "Whithorn",
-      "pr": 67
+      "pr": 74
     },
     {
       "karakter": "pict",
       "kasaba": "Whithorn",
-      "pr": 24
+      "pr": 25
     },
     {
       "karakter": "pietro_d_abano",
@@ -17827,7 +18080,7 @@
     {
       "karakter": "regan",
       "kasaba": "Whithorn",
-      "pr": 54
+      "pr": 55
     },
     {
       "karakter": "ricordo",
@@ -17837,17 +18090,22 @@
     {
       "karakter": "salomie",
       "kasaba": "Whithorn",
-      "pr": 81
+      "pr": 89
     },
     {
       "karakter": "smithh",
       "kasaba": "Whithorn",
-      "pr": 43
+      "pr": 46
+    },
+    {
+      "karakter": "sywardus",
+      "kasaba": "Whithorn",
+      "pr": 255
     },
     {
       "karakter": "vei",
       "kasaba": "Whithorn",
-      "pr": 70
+      "pr": 75
     },
     {
       "karakter": "william_sinclair",
@@ -17857,7 +18115,7 @@
     {
       "karakter": "wolfgangg",
       "kasaba": "Whithorn",
-      "pr": 32
+      "pr": 33
     },
     {
       "karakter": "adrah",
@@ -17878,6 +18136,11 @@
       "karakter": "ana_isabel",
       "kasaba": "Wigtown",
       "pr": 255
+    },
+    {
+      "karakter": "andrea_zen",
+      "kasaba": "Wigtown",
+      "pr": 51
     },
     {
       "karakter": "antonio_condulmer",
@@ -17917,7 +18180,7 @@
     {
       "karakter": "deus_wult",
       "kasaba": "Wigtown",
-      "pr": 38
+      "pr": 41
     },
     {
       "karakter": "duncan_little",
@@ -17947,7 +18210,7 @@
     {
       "karakter": "istila",
       "kasaba": "Wigtown",
-      "pr": 37
+      "pr": 40
     },
     {
       "karakter": "jamiefraser",
@@ -17995,24 +18258,14 @@
       "pr": 255
     },
     {
-      "karakter": "lewist",
-      "kasaba": "Wigtown",
-      "pr": 160
-    },
-    {
       "karakter": "lorelei",
       "kasaba": "Wigtown",
       "pr": 255
     },
     {
-      "karakter": "lumberjack",
-      "kasaba": "Wigtown",
-      "pr": 4
-    },
-    {
       "karakter": "morgainne",
       "kasaba": "Wigtown",
-      "pr": 117
+      "pr": 119
     },
     {
       "karakter": "nojiko",
@@ -18022,7 +18275,7 @@
     {
       "karakter": "opus5.5",
       "kasaba": "Wigtown",
-      "pr": 34
+      "pr": 37
     },
     {
       "karakter": "pille",
@@ -18065,11 +18318,6 @@
       "pr": 255
     },
     {
-      "karakter": "sywardus",
-      "kasaba": "Wigtown",
-      "pr": 255
-    },
-    {
       "karakter": "tantalos",
       "kasaba": "Wigtown",
       "pr": 91
@@ -18105,12 +18353,12 @@
     "Ardencaple": 53,
     "Girvan": 48,
     "Glasgow": 56,
-    "Kirkcudbright": 39,
+    "Kirkcudbright": 41,
     "Stirling": 51,
     "Whithorn": 82,
     "Wigtown": 54
   },
-  "sakin_tarihi": "2026-12-30",
+  "sakin_tarihi": "2026-12-31",
   "yeni_hesaplar": [
     {
       "ad": "brannoch",
@@ -18119,7 +18367,7 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Stirling",
       "kasaba": "Stirling",
-      "gun_yasi": 2,
+      "gun_yasi": 3,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -18130,7 +18378,7 @@
       "ilk_gorulme": "2026-12-29",
       "ilk_kasaba": "Ardencaple",
       "kasaba": "Ardencaple",
-      "gun_yasi": 1,
+      "gun_yasi": 2,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -18141,7 +18389,7 @@
       "ilk_gorulme": "2026-12-22",
       "ilk_kasaba": "Kirkcudbright",
       "kasaba": "Kirkcudbright",
-      "gun_yasi": 8,
+      "gun_yasi": 9,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -18152,7 +18400,7 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Girvan",
       "kasaba": "Girvan",
-      "gun_yasi": 2,
+      "gun_yasi": 3,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -18163,7 +18411,7 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Glasgow",
       "kasaba": "Glasgow",
-      "gun_yasi": 2,
+      "gun_yasi": 3,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -18174,7 +18422,7 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Girvan",
       "kasaba": "Girvan",
-      "gun_yasi": 2,
+      "gun_yasi": 3,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -18185,7 +18433,7 @@
       "ilk_gorulme": "2026-12-29",
       "ilk_kasaba": "Wigtown",
       "kasaba": "Wigtown",
-      "gun_yasi": 1,
+      "gun_yasi": 2,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -18196,7 +18444,7 @@
       "ilk_gorulme": "2026-12-29",
       "ilk_kasaba": "Kirkcudbright",
       "kasaba": "Kirkcudbright",
-      "gun_yasi": 1,
+      "gun_yasi": 2,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -18207,7 +18455,7 @@
       "ilk_gorulme": "2026-12-14",
       "ilk_kasaba": "Wigtown",
       "kasaba": "Wigtown",
-      "gun_yasi": 16,
+      "gun_yasi": 17,
       "taze": false,
       "yer_degistirdi": false
     },
@@ -18218,7 +18466,7 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Kirkcudbright",
       "kasaba": "Kirkcudbright",
-      "gun_yasi": 2,
+      "gun_yasi": 3,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -18229,7 +18477,7 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Whithorn",
       "kasaba": "Whithorn",
-      "gun_yasi": 2,
+      "gun_yasi": 3,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -18240,7 +18488,7 @@
       "ilk_gorulme": "2026-12-15",
       "ilk_kasaba": "Ardencaple",
       "kasaba": "Ardencaple",
-      "gun_yasi": 15,
+      "gun_yasi": 16,
       "taze": false,
       "yer_degistirdi": false
     },
@@ -18251,7 +18499,7 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Glasgow",
       "kasaba": "Glasgow",
-      "gun_yasi": 2,
+      "gun_yasi": 3,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -18262,7 +18510,7 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Glasgow",
       "kasaba": "Glasgow",
-      "gun_yasi": 2,
+      "gun_yasi": 3,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -18273,7 +18521,7 @@
       "ilk_gorulme": "2026-12-01",
       "ilk_kasaba": "Ardencaple",
       "kasaba": "Ardencaple",
-      "gun_yasi": 29,
+      "gun_yasi": 30,
       "taze": false,
       "yer_degistirdi": false
     },
@@ -18284,7 +18532,7 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Girvan",
       "kasaba": "Girvan",
-      "gun_yasi": 2,
+      "gun_yasi": 3,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -18295,7 +18543,7 @@
       "ilk_gorulme": "2026-12-28",
       "ilk_kasaba": "Glasgow",
       "kasaba": "Glasgow",
-      "gun_yasi": 2,
+      "gun_yasi": 3,
       "taze": true,
       "yer_degistirdi": false
     },
@@ -18306,7 +18554,7 @@
       "ilk_gorulme": "2026-12-29",
       "ilk_kasaba": "Glasgow",
       "kasaba": "Glasgow",
-      "gun_yasi": 1,
+      "gun_yasi": 2,
       "taze": true,
       "yer_degistirdi": false
     }
@@ -18381,7 +18629,7 @@
     "Wigtown": 21
   },
   "bizim_toplam": 94,
-  "dilekce": "==============================================================================\nMULTI-ACCOUNT OBSERVATION REPORT / RAPPORT D'OBSERVATION DE MULTI-COMPTES\nDate / Date : 2026-12-30\n==============================================================================\n\n----------------------------- ENGLISH -----------------------------\n\nDear Administrators,\n\nI would like to submit for your review a number of accounts that entered\nseclusion on exactly the same day, and in several cases came back on\nexactly the same day as well.\n\nThese observations come from the publicly visible town resident lists,\nwhich I record once per day, together with the character pages, which I\nconsult to confirm that the character is indeed in seclusion. Accounts\nthat merely travelled to another town are NOT included here.\n\nI am not in a position to determine whether these accounts belong to the\nsame person, and I make no accusation. I am only providing the observed\ndates so that you can compare them with the data available to you.\n\n----------------------------- FRANÇAIS ----------------------------\n\nChers Administrateurs,\n\nJe souhaite soumettre à votre examen plusieurs comptes qui sont entrés\nen retraite exactement le même jour et qui, dans plusieurs cas, en sont\nrevenus exactement le même jour également.\n\nCes observations proviennent des listes publiques des habitants des\nvilles, que je relève une fois par jour, ainsi que des fiches de\npersonnage, que je consulte pour confirmer que le personnage est bien\nen retraite. Les comptes qui se sont simplement déplacés vers une autre\nville ne figurent PAS ici.\n\nIl ne m'appartient pas de déterminer si ces comptes appartiennent à la\nmême personne, et je ne porte aucune accusation. Je vous transmets\nuniquement les dates observées afin que vous puissiez les comparer aux\ndonnées dont vous disposez.\n\n==============================================================================\nOBSERVED DATA / DONNÉES OBSERVÉES\n==============================================================================\n\nCASE 1 / CAS 1 :  jewely   &   sanctus.\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 26 Mart 2026   |   05 Ekim 2024\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 2 / CAS 2 :  gumus   &   lannnister\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 3 / CAS 3 :  elhy.jane   &   lysanthra\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 29 Haziran 2019   |   14 Ekim 2014\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 4 / CAS 4 :  jewely   &   webber\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 26 Mart 2026   |   29 Ocak 2021\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 5 / CAS 5 :  sanctus.   &   webber\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 05 Ekim 2024   |   29 Ocak 2021\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 6 / CAS 6 :  devon.   &   jewely\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 25 Mart 2026   |   26 Mart 2026\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-28 & 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 7 / CAS 7 :  bankys   &   jewely\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 14 Aralık 2026   |   26 Mart 2026\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 8 / CAS 8 :  bankys   &   sanctus.\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 14 Aralık 2026   |   05 Ekim 2024\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 9 / CAS 9 :  bankys   &   webber\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 14 Aralık 2026   |   29 Ocak 2021\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 10 / CAS 10 :  bankys   &   elhy.jane\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 14 Aralık 2026   |   29 Haziran 2019\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30 & 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 11 / CAS 11 :  bankys   &   lysanthra\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 14 Aralık 2026   |   14 Ekim 2014\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30 & 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 12 / CAS 12 :  devon.   &   elhy.jane\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 25 Mart 2026   |   29 Haziran 2019\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-28 & 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 13 / CAS 13 :  devon.   &   lysanthra\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 25 Mart 2026   |   14 Ekim 2014\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-28 & 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 14 / CAS 14 :  elhy.jane   &   jewely\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 29 Haziran 2019   |   26 Mart 2026\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-29 & 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 15 / CAS 15 :  elhy.jane   &   sanctus.\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 29 Haziran 2019   |   05 Ekim 2024\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-29 & 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 16 / CAS 16 :  elhy.jane   &   webber\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 29 Haziran 2019   |   29 Ocak 2021\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-29 & 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 17 / CAS 17 :  jewely   &   lysanthra\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 26 Mart 2026   |   14 Ekim 2014\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30 & 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 18 / CAS 18 :  lysanthra   &   sanctus.\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 14 Ekim 2014   |   05 Ekim 2024\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-29 & 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 19 / CAS 19 :  lysanthra   &   webber\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 14 Ekim 2014   |   29 Ocak 2021\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-29 & 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 20 / CAS 20 :  bankys   &   devon.\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 14 Aralık 2026   |   25 Mart 2026\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30 & 2026-12-28   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 21 / CAS 21 :  devon.   &   sanctus.\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 25 Mart 2026   |   05 Ekim 2024\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-28 & 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 22 / CAS 22 :  devon.   &   webber\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 25 Mart 2026   |   29 Ocak 2021\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-28 & 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 23 / CAS 23 :  .lilith   &   adonias\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 24 / CAS 24 :  .lilith   &   adria_m\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 25 / CAS 25 :  .lilith   &   aife\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\n(+ 15516 further pairs observed; available on request. /\n   + 15516 autres paires observées ; disponibles sur demande.)\n\n==============================================================================\n\nThank you for your time and for looking into this matter.\n\nRespectfully yours,\n[YOUR CHARACTER NAME]\n\nJe vous remercie du temps que vous consacrerez à l'examen de ce rapport.\n\nRespectueusement,\n[NOM DE VOTRE PERSONNAGE]\n",
+  "dilekce": "==============================================================================\nMULTI-ACCOUNT OBSERVATION REPORT / RAPPORT D'OBSERVATION DE MULTI-COMPTES\nDate / Date : 2026-12-31\n==============================================================================\n\n----------------------------- ENGLISH -----------------------------\n\nDear Administrators,\n\nI would like to submit for your review a number of accounts that entered\nseclusion on exactly the same day, and in several cases came back on\nexactly the same day as well.\n\nThese observations come from the publicly visible town resident lists,\nwhich I record once per day, together with the character pages, which I\nconsult to confirm that the character is indeed in seclusion. Accounts\nthat merely travelled to another town are NOT included here.\n\nI am not in a position to determine whether these accounts belong to the\nsame person, and I make no accusation. I am only providing the observed\ndates so that you can compare them with the data available to you.\n\n----------------------------- FRANÇAIS ----------------------------\n\nChers Administrateurs,\n\nJe souhaite soumettre à votre examen plusieurs comptes qui sont entrés\nen retraite exactement le même jour et qui, dans plusieurs cas, en sont\nrevenus exactement le même jour également.\n\nCes observations proviennent des listes publiques des habitants des\nvilles, que je relève une fois par jour, ainsi que des fiches de\npersonnage, que je consulte pour confirmer que le personnage est bien\nen retraite. Les comptes qui se sont simplement déplacés vers une autre\nville ne figurent PAS ici.\n\nIl ne m'appartient pas de déterminer si ces comptes appartiennent à la\nmême personne, et je ne porte aucune accusation. Je vous transmets\nuniquement les dates observées afin que vous puissiez les comparer aux\ndonnées dont vous disposez.\n\n==============================================================================\nOBSERVED DATA / DONNÉES OBSERVÉES\n==============================================================================\n\nCASE 1 / CAS 1 :  jewely   &   sanctus.\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 26 Mart 2026   |   05 Ekim 2024\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 2 / CAS 2 :  gumus   &   lannnister\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 3 / CAS 3 :  elhy.jane   &   lysanthra\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 29 Haziran 2019   |   14 Ekim 2014\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 4 / CAS 4 :  jewely   &   webber\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 26 Mart 2026   |   29 Ocak 2021\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 5 / CAS 5 :  sanctus.   &   webber\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 05 Ekim 2024   |   29 Ocak 2021\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 6 / CAS 6 :  devon.   &   jewely\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 25 Mart 2026   |   26 Mart 2026\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-28 & 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 7 / CAS 7 :  bankys   &   jewely\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 14 Aralık 2026   |   26 Mart 2026\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 8 / CAS 8 :  bankys   &   sanctus.\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 14 Aralık 2026   |   05 Ekim 2024\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 9 / CAS 9 :  bankys   &   webber\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 14 Aralık 2026   |   29 Ocak 2021\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 10 / CAS 10 :  bankys   &   elhy.jane\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 14 Aralık 2026   |   29 Haziran 2019\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30 & 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 11 / CAS 11 :  bankys   &   lysanthra\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 14 Aralık 2026   |   14 Ekim 2014\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30 & 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 12 / CAS 12 :  devon.   &   elhy.jane\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 25 Mart 2026   |   29 Haziran 2019\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-28 & 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 13 / CAS 13 :  devon.   &   lysanthra\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 25 Mart 2026   |   14 Ekim 2014\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-28 & 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 14 / CAS 14 :  elhy.jane   &   jewely\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 29 Haziran 2019   |   26 Mart 2026\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-29 & 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 15 / CAS 15 :  elhy.jane   &   sanctus.\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 29 Haziran 2019   |   05 Ekim 2024\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-29 & 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 16 / CAS 16 :  elhy.jane   &   webber\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 29 Haziran 2019   |   29 Ocak 2021\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-29 & 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 17 / CAS 17 :  jewely   &   lysanthra\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 26 Mart 2026   |   14 Ekim 2014\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30 & 2026-12-29   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 18 / CAS 18 :  lysanthra   &   sanctus.\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 14 Ekim 2014   |   05 Ekim 2024\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-29 & 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 19 / CAS 19 :  lysanthra   &   webber\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 14 Ekim 2014   |   29 Ocak 2021\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-29 & 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 20 / CAS 20 :  bankys   &   devon.\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 14 Aralık 2026   |   25 Mart 2026\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-30 & 2026-12-28   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 21 / CAS 21 :  devon.   &   sanctus.\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 25 Mart 2026   |   05 Ekim 2024\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-28 & 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 22 / CAS 22 :  devon.   &   webber\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : 25 Mart 2026   |   29 Ocak 2021\n   Seclusion periods / Périodes de retraite :\n      - Entered / Entrés : 2026-12-28 & 2026-12-30   ->   still in seclusion or different return date / toujours en retraite ou retour à une date différente\n   Total: 1 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 23 / CAS 23 :  .lilith   &   adonias\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 24 / CAS 24 :  .lilith   &   adria_m\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\nCASE 25 / CAS 25 :  .lilith   &   aife\n   Family / Famille        : -   |   -\n   Registered / Inscrit le : -   |   -\n   Seclusion periods / Périodes de retraite :\n   Total: 0 shared seclusion period(s) / période(s) de retraite commune(s)  |  0 with identical return date(s) / avec date de retour identique\n\n(+ 15516 further pairs observed; available on request. /\n   + 15516 autres paires observées ; disponibles sur demande.)\n\n==============================================================================\n\nThank you for your time and for looking into this matter.\n\nRespectfully yours,\n[YOUR CHARACTER NAME]\n\nJe vous remercie du temps que vous consacrerez à l'examen de ce rapport.\n\nRespectueusement,\n[NOM DE VOTRE PERSONNAGE]\n",
   "dilekce_parcalari": {
     "giris": "2026-12-28 & 2026-12-30",
     "vakalar": [
