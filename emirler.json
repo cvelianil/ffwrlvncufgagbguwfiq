@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-31 05:09",
+  "son_guncelleme": "2026-12-31 18:09",
   "azami_gun": 14,
   "azami_deneme": 7,
   "bekleyen": [],
@@ -17,8 +17,8 @@
       "serbest": false,
       "yazan": "VCkn1907",
       "eklenme": "2026-12-05 14:08",
-      "gecen_gun": 25,
-      "kalan_gun": -11,
+      "gecen_gun": 26,
+      "kalan_gun": -12,
       "deneme": 0,
       "azami_deneme": 7,
       "sonuc": "✅ SEÇİM BİTTİ · 4 hesap oy verdi",
@@ -27,16 +27,6 @@
       "satilanlar": ""
     }
   ],
-  "ayarlar": [
-    {
-      "hesap": "zehneya",
-      "alanlar": [
-        {
-          "ad": "oy_hazirla",
-          "deger": "kapalı"
-        }
-      ]
-    }
-  ],
-  "ayar_guncelleme": "2026-12-30"
+  "ayarlar": [],
+  "ayar_guncelleme": "2026-12-31"
 }
