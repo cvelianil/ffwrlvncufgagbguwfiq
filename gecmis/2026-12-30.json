@@ -1641,6 +1641,40 @@
    ],
    "saat": "02:54",
    "saat_tam": "2026-12-31T02:54:12"
+  },
+  {
+   "farklar": [],
+   "gruplar": [
+    {
+     "id": "6348653",
+     "katilim": "Serbest Katılım",
+     "lider": "gumus",
+     "tur": "Silahlı Grup",
+     "uyeler": [
+      "lannnister"
+     ]
+    },
+    {
+     "id": "6048704",
+     "katilim": "Serbest Katılım",
+     "lider": "izaskun",
+     "tur": "Silahlı Grup",
+     "uyeler": []
+    }
+   ],
+   "kasaba": "Glasgow",
+   "ordu_okundu": true,
+   "ordular": [
+    {
+     "ad": "The Excelsior",
+     "durum": "Şehir Dışında",
+     "ham_durum": "Ordu, Şehir kapılarına dayandı.",
+     "kasaba": "Glasgow",
+     "komutan": "Kazasker: Emmalogan"
+    }
+   ],
+   "saat": "03:12",
+   "saat_tam": "2026-12-31T03:12:40"
   }
  ],
  "onceki_taranmayan": [],
