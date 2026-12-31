@@ -1,15 +1,15 @@
 {
-  "son_guncelleme": "2026-12-31 05:09",
+  "son_guncelleme": "2026-12-31 18:39",
   "urunler": [
     {
       "isim": "Meyve",
-      "adet": 12,
+      "adet": 11,
       "fiyat": 10.5,
       "kasaba": "Glasgow"
     },
     {
       "isim": "Çuval Mısır",
-      "adet": 321,
+      "adet": 316,
       "fiyat": 2.5,
       "kasaba": "Glasgow"
     },
@@ -29,6 +29,12 @@
       "isim": "Et",
       "adet": 65,
       "fiyat": 28.0,
+      "kasaba": "Glasgow"
+    },
+    {
+      "isim": "Çuval Buğday",
+      "adet": 8,
+      "fiyat": 11.3,
       "kasaba": "Glasgow"
     },
     {
@@ -57,19 +63,19 @@
     },
     {
       "isim": "Sığır Eti ()",
-      "adet": 46,
+      "adet": 45,
       "fiyat": 25.0,
       "kasaba": "Glasgow"
     },
     {
-      "isim": "Sebze",
-      "adet": 7,
-      "fiyat": 10.0,
+      "isim": "Kısa Merdiven",
+      "adet": 1,
+      "fiyat": 20.0,
       "kasaba": "Glasgow"
     },
     {
       "isim": "Kayık Küreği",
-      "adet": 1,
+      "adet": 2,
       "fiyat": 20.0,
       "kasaba": "Glasgow"
     },
@@ -100,12 +106,6 @@
     {
       "isim": "Çubuk Kil",
       "adet": 1,
-      "fiyat": 1.0,
-      "kasaba": "Glasgow"
-    },
-    {
-      "isim": "Çubuk Kil",
-      "adet": 1,
       "fiyat": 5.0,
       "kasaba": "Glasgow"
     },
@@ -113,6 +113,12 @@
       "isim": "Çubuk Kil",
       "adet": 1,
       "fiyat": 7.0,
+      "kasaba": "Glasgow"
+    },
+    {
+      "isim": "Çubuk Kil",
+      "adet": 1,
+      "fiyat": 7.8,
       "kasaba": "Glasgow"
     },
     {
@@ -231,32 +237,14 @@
     },
     {
       "isim": "Sahte Cadı Burnu",
-      "adet": 1,
+      "adet": 2,
       "fiyat": 999.0,
-      "kasaba": "Glasgow"
-    },
-    {
-      "isim": "Şeytani Badem Şekeri",
-      "adet": 1,
-      "fiyat": 10.0,
-      "kasaba": "Glasgow"
-    },
-    {
-      "isim": "Tekirdağ Rakısı",
-      "adet": 1,
-      "fiyat": 20.0,
       "kasaba": "Glasgow"
     },
     {
       "isim": "Lüks Küre",
       "adet": 1,
       "fiyat": 999.0,
-      "kasaba": "Glasgow"
-    },
-    {
-      "isim": "Yılbaşı Şarap Şişesi",
-      "adet": 1,
-      "fiyat": 228.0,
       "kasaba": "Glasgow"
     },
     {
@@ -380,12 +368,6 @@
       "kasaba": "Glasgow"
     },
     {
-      "isim": "Nasıl Yapılır? ''Kaymak Birası'' (Değirmenci)",
-      "adet": 1,
-      "fiyat": 1000.0,
-      "kasaba": "Glasgow"
-    },
-    {
       "isim": "Nasıl Yapılır? ''Azazil'in Pasta Tarifleri'' (Fırıncı)",
       "adet": 1,
       "fiyat": 1000.0,
@@ -393,6 +375,12 @@
     },
     {
       "isim": "Nasıl Yapılır? ''Baharatlı Bira'' (Değirmenci)",
+      "adet": 1,
+      "fiyat": 1000.0,
+      "kasaba": "Glasgow"
+    },
+    {
+      "isim": "Nasıl Yapılır? ''Kaymak Birası'' (Değirmenci)",
       "adet": 1,
       "fiyat": 1000.0,
       "kasaba": "Glasgow"
@@ -428,12 +416,6 @@
       "kasaba": "Glasgow"
     },
     {
-      "isim": "Tuzlu Yılbaşı Turtası",
-      "adet": 1,
-      "fiyat": 120.0,
-      "kasaba": "Glasgow"
-    },
-    {
       "isim": "Bozkır Kemeri",
       "adet": 1,
       "fiyat": 200.0,
@@ -448,11 +430,11 @@
     {
       "isim": "Yeşim Boncuklu Kolye",
       "adet": 1,
-      "fiyat": 300.0,
+      "fiyat": 350.0,
       "kasaba": "Glasgow"
     },
     {
-      "isim": "Yılbaşı Donu",
+      "isim": "Belschnickel'in Sakalı",
       "adet": 1,
       "fiyat": 50.0,
       "kasaba": "Glasgow"
@@ -471,7 +453,7 @@
     },
     {
       "isim": "Çuval Mısır",
-      "adet": 284,
+      "adet": 264,
       "fiyat": 2.9,
       "kasaba": "Ardencaple"
     },
@@ -1148,6 +1130,12 @@
       "kasaba": "Stirling"
     },
     {
+      "isim": "Çuval Un",
+      "adet": 50,
+      "fiyat": 14.6,
+      "kasaba": "Stirling"
+    },
+    {
       "isim": "Manda Eti ()",
       "adet": 18,
       "fiyat": 43.65,
@@ -1179,14 +1167,8 @@
     },
     {
       "isim": "Tomruk Odun",
-      "adet": 120,
+      "adet": 7,
       "fiyat": 4.85,
-      "kasaba": "Stirling"
-    },
-    {
-      "isim": "Tomruk Odun",
-      "adet": 30,
-      "fiyat": 5.0,
       "kasaba": "Stirling"
     },
     {
@@ -1280,12 +1262,6 @@
       "kasaba": "Stirling"
     },
     {
-      "isim": "Balta",
-      "adet": 1,
-      "fiyat": 239.85,
-      "kasaba": "Stirling"
-    },
-    {
       "isim": "Kova",
       "adet": 1,
       "fiyat": 50.0,
@@ -1299,7 +1275,7 @@
     },
     {
       "isim": "Takke",
-      "adet": 1,
+      "adet": 3,
       "fiyat": 74.85,
       "kasaba": "Stirling"
     },
@@ -1364,12 +1340,6 @@
       "kasaba": "Stirling"
     },
     {
-      "isim": "Kalkan",
-      "adet": 1,
-      "fiyat": 79.85,
-      "kasaba": "Stirling"
-    },
-    {
       "isim": "Etek",
       "adet": 1,
       "fiyat": 169.85,
@@ -1415,12 +1385,6 @@
       "isim": "El Arabası",
       "adet": 1,
       "fiyat": 160.0,
-      "kasaba": "Stirling"
-    },
-    {
-      "isim": "Hurma",
-      "adet": 1,
-      "fiyat": 8.0,
       "kasaba": "Stirling"
     },
     {
@@ -1712,12 +1676,6 @@
       "kasaba": "Stirling"
     },
     {
-      "isim": "Sütlü Çörek",
-      "adet": 1,
-      "fiyat": 34.85,
-      "kasaba": "Stirling"
-    },
-    {
       "isim": "Sebzeli Turta",
       "adet": 1,
       "fiyat": 32.85,
@@ -1941,1068 +1899,6 @@
     },
     {
       "isim": "Zencefilli Kurabiye",
-      "adet": 88,
-      "fiyat": 5.8,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Zencefilli Kurabiye",
-      "adet": 303,
-      "fiyat": 5.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Çuval Mısır",
-      "adet": 141,
-      "fiyat": 2.8,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Çuval Mısır",
-      "adet": 785,
-      "fiyat": 2.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Çuval Mısır",
-      "adet": 36,
-      "fiyat": 2.95,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Balık",
-      "adet": 92,
-      "fiyat": 17.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Et",
-      "adet": 277,
-      "fiyat": 17.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Et",
-      "adet": 3,
-      "fiyat": 18.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Çuval Un",
-      "adet": 120,
-      "fiyat": 12.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Sığır Eti ()",
-      "adet": 1,
-      "fiyat": 19.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Yumak Yün",
-      "adet": 14,
-      "fiyat": 12.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Sebze",
-      "adet": 206,
-      "fiyat": 7.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Tomruk Odun",
-      "adet": 16,
-      "fiyat": 5.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Tomruk Odun",
-      "adet": 1,
-      "fiyat": 11.25,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kısa Merdiven",
-      "adet": 8,
-      "fiyat": 20.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kısa Merdiven",
-      "adet": 1,
-      "fiyat": 25.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Uzun Merdiven",
-      "adet": 31,
-      "fiyat": 79.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Uzun Merdiven",
-      "adet": 2,
-      "fiyat": 85.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kayık Küreği",
-      "adet": 11,
-      "fiyat": 20.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Balta Sapı (Sopa)",
-      "adet": 1,
-      "fiyat": 11.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Balta Sapı (Sopa)",
-      "adet": 27,
-      "fiyat": 12.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Balta Sapı (Sopa)",
-      "adet": 3,
-      "fiyat": 13.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kayık",
-      "adet": 2,
-      "fiyat": 129.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Taş",
-      "adet": 101,
-      "fiyat": 1.95,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Taş",
-      "adet": 7,
-      "fiyat": 10.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Taş",
-      "adet": 138,
-      "fiyat": 39.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Taş",
-      "adet": 14,
-      "fiyat": 100.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Taş",
-      "adet": 10,
-      "fiyat": 150.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Taş",
-      "adet": 10,
-      "fiyat": 200.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Balta",
-      "adet": 4,
-      "fiyat": 239.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kova",
-      "adet": 4,
-      "fiyat": 50.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kova",
-      "adet": 6,
-      "fiyat": 59.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Bıçak",
-      "adet": 6,
-      "fiyat": 25.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Bıçak",
-      "adet": 5,
-      "fiyat": 30.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Takke",
-      "adet": 2,
-      "fiyat": 74.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Erkek Gömleği",
-      "adet": 2,
-      "fiyat": 149.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kadın Gömleği",
-      "adet": 2,
-      "fiyat": 149.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Yelek",
-      "adet": 1,
-      "fiyat": 169.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Şalvar",
-      "adet": 2,
-      "fiyat": 94.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kaftan",
-      "adet": 2,
-      "fiyat": 349.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kadın Elbisesi",
-      "adet": 3,
-      "fiyat": 349.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Erkek Çorabı",
-      "adet": 2,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kadın Çorabı",
-      "adet": 2,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Ayakkabı",
-      "adet": 4,
-      "fiyat": 39.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Çizme",
-      "adet": 2,
-      "fiyat": 119.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kuşak",
-      "adet": 2,
-      "fiyat": 49.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kalkan",
-      "adet": 2,
-      "fiyat": 79.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Pelerin",
-      "adet": 1,
-      "fiyat": 229.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Yaka",
-      "adet": 1,
-      "fiyat": 94.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Etek",
-      "adet": 1,
-      "fiyat": 101.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Etek",
-      "adet": 2,
-      "fiyat": 169.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Erkek Cübbesi",
-      "adet": 2,
-      "fiyat": 349.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Önlük",
-      "adet": 1,
-      "fiyat": 149.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Korse",
-      "adet": 1,
-      "fiyat": 169.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Halat Kemer",
-      "adet": 2,
-      "fiyat": 74.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Bandana",
-      "adet": 1,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Erkek Beresi",
-      "adet": 1,
-      "fiyat": 79.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Hotoz",
-      "adet": 1,
-      "fiyat": 109.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Fıçı İskoç Viskisi",
-      "adet": 4,
-      "fiyat": 95.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Fıçı İskoç Viskisi",
-      "adet": 7,
-      "fiyat": 97.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Küçük Yelken",
-      "adet": 1,
-      "fiyat": 388.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Küçük Yelken",
-      "adet": 1,
-      "fiyat": 399.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Büyük Yelken",
-      "adet": 1,
-      "fiyat": 1799.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "El Arabası",
-      "adet": 4,
-      "fiyat": 159.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "El Arabası",
-      "adet": 1,
-      "fiyat": 160.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kürek",
-      "adet": 2,
-      "fiyat": 249.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Hurma",
-      "adet": 14,
-      "fiyat": 8.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kırsal Masa",
-      "adet": 1,
-      "fiyat": 24.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kırsal Tabure",
-      "adet": 2,
-      "fiyat": 9.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kırsal Tabure",
-      "adet": 4,
-      "fiyat": 15.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kırsal Kanepe",
-      "adet": 1,
-      "fiyat": 24.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Toprak Yer Kaplaması",
-      "adet": 1,
-      "fiyat": 15.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Mercanköşk Filizi",
-      "adet": 21,
-      "fiyat": 4.8,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Gümüşdüğme Çiçeği",
-      "adet": 40,
-      "fiyat": 2.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Gümüşdüğme Çiçeği",
-      "adet": 1,
-      "fiyat": 3.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Gümüşdüğme Çiçeği",
-      "adet": 1,
-      "fiyat": 5.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Misket Limonu Yaprağı",
-      "adet": 30,
-      "fiyat": 2.5,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Misket Limonu Yaprağı",
-      "adet": 5,
-      "fiyat": 3.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Misket Limonu Yaprağı",
-      "adet": 1,
-      "fiyat": 5.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Misket Limonu Yaprağı",
-      "adet": 4,
-      "fiyat": 5.35,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Misket Limonu Yaprağı",
-      "adet": 1,
-      "fiyat": 5.95,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kereviz Sapı",
-      "adet": 20,
-      "fiyat": 3.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Lavanta Filizi",
-      "adet": 20,
-      "fiyat": 4.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Anason Çiçeği",
-      "adet": 28,
-      "fiyat": 4.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Melekotu Filizi",
-      "adet": 5,
-      "fiyat": 4.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Melekotu Filizi",
-      "adet": 1,
-      "fiyat": 8.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Melekotu Filizi",
-      "adet": 1,
-      "fiyat": 10.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Hodan Çiçeği",
-      "adet": 1,
-      "fiyat": 4.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Hodan Çiçeği",
-      "adet": 1,
-      "fiyat": 9.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kırsal Kitaplık",
-      "adet": 1,
-      "fiyat": 79.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kırsal Sandık",
-      "adet": 3,
-      "fiyat": 39.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Döşek",
-      "adet": 1,
-      "fiyat": 89.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kont Raymond Portresi",
-      "adet": 3,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Saman Döşek",
-      "adet": 1,
-      "fiyat": 19.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Harita Parçası (Epsilon)",
-      "adet": 1,
-      "fiyat": 500.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Harita Parçası (Pi)",
-      "adet": 9,
-      "fiyat": 1500.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Harita Parçası (Ağartılmış)",
-      "adet": 1,
-      "fiyat": 500.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kilit",
-      "adet": 1,
-      "fiyat": 59.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Yatak Çarşafı",
-      "adet": 1,
-      "fiyat": 29.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Yatak Çarşafı",
-      "adet": 1,
-      "fiyat": 39.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Demir Köşelik",
-      "adet": 5,
-      "fiyat": 39.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Şık Gardırop",
-      "adet": 1,
-      "fiyat": 95.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Bilgenin Kütüphanesi",
-      "adet": 1,
-      "fiyat": 98.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Küçük Çeşme",
-      "adet": 1,
-      "fiyat": 479.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kılıçlı Duvar Panosu",
-      "adet": 11,
-      "fiyat": 59.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kırsal Bahçe Masası",
-      "adet": 1,
-      "fiyat": 24.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Yılbaşı Çelenki",
-      "adet": 10,
-      "fiyat": 249.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Sıcak Şarap Kadehi",
-      "adet": 1,
-      "fiyat": 6.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Sıcak Şarap Kadehi",
-      "adet": 1,
-      "fiyat": 8.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Sorianne'in Sapancısı",
-      "adet": 1,
-      "fiyat": 999.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Ayı Postu Halı",
-      "adet": 1,
-      "fiyat": 149.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Aliii'nin Bebek Taşıyıcısı",
-      "adet": 1,
-      "fiyat": 999.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kantonka'nın Seyahat Kemeri",
-      "adet": 1,
-      "fiyat": 999.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Anaon'nun Hırsız Ayakkabıları",
-      "adet": 1,
-      "fiyat": 1000.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Likörlü Yılbaşı Çikolatası",
-      "adet": 10,
-      "fiyat": 3.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Siyah Boya",
-      "adet": 3,
-      "fiyat": 59.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Mavi Boya",
-      "adet": 3,
-      "fiyat": 59.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Sarı Boya",
-      "adet": 7,
-      "fiyat": 59.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Gri Boya",
-      "adet": 3,
-      "fiyat": 59.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Sahte Cadı Burnu",
-      "adet": 1,
-      "fiyat": 999.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Sahte Cadı Burnu",
-      "adet": 2,
-      "fiyat": 999.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "İblis Satan'ın Badem Şekeri",
-      "adet": 2,
-      "fiyat": 4.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kraliyet Muhafızlarının Miğferi",
-      "adet": 3,
-      "fiyat": 189.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Yaban Çileği Likörü",
-      "adet": 5,
-      "fiyat": 8.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Tekirdağ Rakısı",
-      "adet": 1,
-      "fiyat": 20.75,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Yılbaşı Şarap Şişesi",
-      "adet": 1,
-      "fiyat": 100.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Yılbaşı Şarap Şişesi",
-      "adet": 11,
-      "fiyat": 499.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kilim",
-      "adet": 2,
-      "fiyat": 29.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kırsal Küvet",
-      "adet": 1,
-      "fiyat": 19.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Klasik Türk Halısı",
-      "adet": 1,
-      "fiyat": 31.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Klasik Türk Halısı",
-      "adet": 1,
-      "fiyat": 49.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Duvar Halısı",
-      "adet": 1,
-      "fiyat": 21.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Sebzeli Turta",
-      "adet": 20,
-      "fiyat": 25.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Şatobiryan",
-      "adet": 5,
-      "fiyat": 39.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "İlkbahar Çiçek Tacı",
-      "adet": 3,
-      "fiyat": 130.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "İlkbahar Çiçek Tacı",
-      "adet": 2,
-      "fiyat": 179.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Abanoz Ağacı Odunu",
-      "adet": 15,
-      "fiyat": 189.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Yeşim Taşı",
-      "adet": 25,
-      "fiyat": 99.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Ham Apatit",
-      "adet": 20,
-      "fiyat": 89.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Ham Peridot",
-      "adet": 7,
-      "fiyat": 99.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "İpek Elbise",
-      "adet": 1,
-      "fiyat": 603.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "İpek Elbise",
-      "adet": 1,
-      "fiyat": 783.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "İpek Gömlek",
-      "adet": 1,
-      "fiyat": 599.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "İpek Kemer",
-      "adet": 1,
-      "fiyat": 530.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Abanoz Sandalye",
-      "adet": 1,
-      "fiyat": 985.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "İpek Halı",
-      "adet": 1,
-      "fiyat": 333.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kara Sakal'ın Özel İçkisi",
-      "adet": 1,
-      "fiyat": 111.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Nasıl Yapılır? ''Tarçınlı Elmalı Turta'' (Fırıncı)",
-      "adet": 1,
-      "fiyat": 350.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Nasıl Yapılır? ''Atlı Mızrak Dövüşü Asilzâde Şapkası'' (Terzi)",
-      "adet": 11,
-      "fiyat": 439.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Nasıl Yapılır? ''Atlı Mızrak Dövüşü Asilzâde Kemeri'' (Terzi)",
-      "adet": 6,
-      "fiyat": 439.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Nasıl Yapılır? ''Atlı Mızrak Dövüşü Asilzâde Kıyafeti'' (Terzi)",
-      "adet": 5,
-      "fiyat": 439.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Atlı Mızrak Dövüşü Asilzâde Şapkası",
-      "adet": 1,
-      "fiyat": 394.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Atlı Mızrak Dövüşü Asilzâde Kıyafeti",
-      "adet": 1,
-      "fiyat": 799.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Atlı Mızrak Dövüşü Asilzâde Kemeri",
-      "adet": 1,
-      "fiyat": 439.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Oyuncak Ayı",
-      "adet": 1,
-      "fiyat": 500.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kırmızı Taş",
-      "adet": 1,
-      "fiyat": 59.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Yeşil Taş",
-      "adet": 2,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Madenci Montu",
-      "adet": 1,
-      "fiyat": 900.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kelebek Kanadı",
-      "adet": 13,
-      "fiyat": 19.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Işıldayan Yağ",
-      "adet": 1,
-      "fiyat": 99.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Saç Boyası (Açık Sarı)",
-      "adet": 2,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Saç Boyası (Bal Sarısı)",
-      "adet": 1,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Saç Boyası (Kömür Karası)",
-      "adet": 2,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Saç Boyası (Koyu Kestane)",
-      "adet": 1,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Saç Boyası (Bakır Kızılı)",
-      "adet": 1,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Saç Boyası (Altın Sarısı)",
-      "adet": 1,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Sakal & Kaş Boyası (Koyu Kestane)",
-      "adet": 1,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Sakal & Kaş Boyası (Bal Sarısı)",
-      "adet": 2,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Sakal & Kaş Boyası (Buz Beyazı)",
-      "adet": 2,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Sakal & Kaş Boyası (Gümüş Gri)",
-      "adet": 1,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Sakal & Kaş Boyası (Kömür Karası)",
-      "adet": 3,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Sakal & Kaş Boyası (Bakır Kızılı)",
-      "adet": 1,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Duman Körüğü",
-      "adet": 6,
-      "fiyat": 74.95,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kırık Kılıç",
-      "adet": 1,
-      "fiyat": 681.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Kırık Kılıç",
-      "adet": 1,
-      "fiyat": 949.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Belschnickel'in Sakalı",
-      "adet": 1,
-      "fiyat": 50.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Belschnickel'in Sakalı",
-      "adet": 1,
-      "fiyat": 150.0,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Zencefilli Kurabiye",
       "adet": 33,
       "fiyat": 5.0,
       "kasaba": "Kirkcudbright"
@@ -3021,7 +1917,7 @@
     },
     {
       "isim": "Balık",
-      "adet": 3,
+      "adet": 4,
       "fiyat": 18.0,
       "kasaba": "Kirkcudbright"
     },
@@ -3657,6 +2553,12 @@
     },
     {
       "isim": "Zencefilli Kurabiye",
+      "adet": 11,
+      "fiyat": 4.8,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Zencefilli Kurabiye",
       "adet": 16,
       "fiyat": 4.9,
       "kasaba": "Wigtown"
@@ -3675,8 +2577,14 @@
     },
     {
       "isim": "Çuval Mısır",
-      "adet": 59,
+      "adet": 79,
       "fiyat": 2.45,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Çuval Mısır",
+      "adet": 50,
+      "fiyat": 2.5,
       "kasaba": "Wigtown"
     },
     {
@@ -3687,20 +2595,8 @@
     },
     {
       "isim": "Balık",
-      "adet": 18,
+      "adet": 17,
       "fiyat": 18.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Et",
-      "adet": 5,
-      "fiyat": 17.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Çuval Buğday",
-      "adet": 15,
-      "fiyat": 10.0,
       "kasaba": "Wigtown"
     },
     {
@@ -3741,7 +2637,7 @@
     },
     {
       "isim": "Sebze",
-      "adet": 9,
+      "adet": 6,
       "fiyat": 8.0,
       "kasaba": "Wigtown"
     },
@@ -3796,12 +2692,6 @@
     {
       "isim": "Tomruk Odun",
       "adet": 1,
-      "fiyat": 10.55,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Tomruk Odun",
-      "adet": 1,
       "fiyat": 10.65,
       "kasaba": "Wigtown"
     },
@@ -3845,6 +2735,12 @@
       "isim": "Uzun Merdiven",
       "adet": 2,
       "fiyat": 85.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Balta",
+      "adet": 1,
+      "fiyat": 140.0,
       "kasaba": "Wigtown"
     },
     {
@@ -3903,7 +2799,7 @@
     },
     {
       "isim": "Bıçak",
-      "adet": 29,
+      "adet": 27,
       "fiyat": 30.0,
       "kasaba": "Wigtown"
     },
@@ -4070,8 +2966,8 @@
       "kasaba": "Wigtown"
     },
     {
-      "isim": "İnegöl Köfte",
-      "adet": 3,
+      "isim": "Hasır Şapka",
+      "adet": 1,
       "fiyat": 25.0,
       "kasaba": "Wigtown"
     },
@@ -4173,7 +3069,1069 @@
     },
     {
       "isim": "Zencefilli Kurabiye",
-      "adet": 47,
+      "adet": 74,
+      "fiyat": 5.8,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Zencefilli Kurabiye",
+      "adet": 303,
+      "fiyat": 5.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Çuval Mısır",
+      "adet": 130,
+      "fiyat": 2.8,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Çuval Mısır",
+      "adet": 785,
+      "fiyat": 2.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Çuval Mısır",
+      "adet": 36,
+      "fiyat": 2.95,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Balık",
+      "adet": 83,
+      "fiyat": 17.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Et",
+      "adet": 284,
+      "fiyat": 17.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Et",
+      "adet": 3,
+      "fiyat": 18.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Çuval Un",
+      "adet": 120,
+      "fiyat": 12.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Sığır Eti ()",
+      "adet": 1,
+      "fiyat": 19.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Yumak Yün",
+      "adet": 14,
+      "fiyat": 12.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Sebze",
+      "adet": 166,
+      "fiyat": 7.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Tomruk Odun",
+      "adet": 1,
+      "fiyat": 4.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Tomruk Odun",
+      "adet": 45,
+      "fiyat": 5.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Tomruk Odun",
+      "adet": 1,
+      "fiyat": 11.25,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kısa Merdiven",
+      "adet": 8,
+      "fiyat": 20.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kısa Merdiven",
+      "adet": 1,
+      "fiyat": 25.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Uzun Merdiven",
+      "adet": 31,
+      "fiyat": 79.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Uzun Merdiven",
+      "adet": 2,
+      "fiyat": 85.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kayık Küreği",
+      "adet": 11,
+      "fiyat": 20.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Balta Sapı (Sopa)",
+      "adet": 1,
+      "fiyat": 11.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Balta Sapı (Sopa)",
+      "adet": 27,
+      "fiyat": 12.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Balta Sapı (Sopa)",
+      "adet": 3,
+      "fiyat": 13.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kayık",
+      "adet": 2,
+      "fiyat": 129.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Taş",
+      "adet": 101,
+      "fiyat": 1.95,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Taş",
+      "adet": 7,
+      "fiyat": 10.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Taş",
+      "adet": 138,
+      "fiyat": 39.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Taş",
+      "adet": 14,
+      "fiyat": 100.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Taş",
+      "adet": 10,
+      "fiyat": 150.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Taş",
+      "adet": 10,
+      "fiyat": 200.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Balta",
+      "adet": 4,
+      "fiyat": 239.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kova",
+      "adet": 4,
+      "fiyat": 50.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kova",
+      "adet": 6,
+      "fiyat": 59.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Bıçak",
+      "adet": 6,
+      "fiyat": 25.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Bıçak",
+      "adet": 5,
+      "fiyat": 30.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Takke",
+      "adet": 2,
+      "fiyat": 74.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Erkek Gömleği",
+      "adet": 2,
+      "fiyat": 149.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kadın Gömleği",
+      "adet": 2,
+      "fiyat": 149.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Yelek",
+      "adet": 1,
+      "fiyat": 169.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Şalvar",
+      "adet": 2,
+      "fiyat": 94.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kaftan",
+      "adet": 2,
+      "fiyat": 349.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kadın Elbisesi",
+      "adet": 3,
+      "fiyat": 349.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Erkek Çorabı",
+      "adet": 2,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kadın Çorabı",
+      "adet": 2,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Ayakkabı",
+      "adet": 4,
+      "fiyat": 39.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Çizme",
+      "adet": 2,
+      "fiyat": 119.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kuşak",
+      "adet": 2,
+      "fiyat": 49.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kalkan",
+      "adet": 2,
+      "fiyat": 79.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Pelerin",
+      "adet": 1,
+      "fiyat": 229.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Yaka",
+      "adet": 1,
+      "fiyat": 94.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Etek",
+      "adet": 1,
+      "fiyat": 101.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Etek",
+      "adet": 2,
+      "fiyat": 169.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Erkek Cübbesi",
+      "adet": 2,
+      "fiyat": 349.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Önlük",
+      "adet": 1,
+      "fiyat": 149.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Korse",
+      "adet": 1,
+      "fiyat": 169.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Halat Kemer",
+      "adet": 2,
+      "fiyat": 74.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Bandana",
+      "adet": 1,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Erkek Beresi",
+      "adet": 1,
+      "fiyat": 79.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Hotoz",
+      "adet": 1,
+      "fiyat": 109.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Fıçı İskoç Viskisi",
+      "adet": 4,
+      "fiyat": 95.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Fıçı İskoç Viskisi",
+      "adet": 7,
+      "fiyat": 97.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Küçük Yelken",
+      "adet": 1,
+      "fiyat": 388.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Küçük Yelken",
+      "adet": 1,
+      "fiyat": 399.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Büyük Yelken",
+      "adet": 1,
+      "fiyat": 1799.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "El Arabası",
+      "adet": 4,
+      "fiyat": 159.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "El Arabası",
+      "adet": 1,
+      "fiyat": 160.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kürek",
+      "adet": 2,
+      "fiyat": 249.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Hurma",
+      "adet": 14,
+      "fiyat": 8.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kırsal Masa",
+      "adet": 1,
+      "fiyat": 24.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kırsal Tabure",
+      "adet": 2,
+      "fiyat": 9.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kırsal Tabure",
+      "adet": 4,
+      "fiyat": 15.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kırsal Kanepe",
+      "adet": 1,
+      "fiyat": 24.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Toprak Yer Kaplaması",
+      "adet": 1,
+      "fiyat": 15.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Mercanköşk Filizi",
+      "adet": 21,
+      "fiyat": 4.8,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Gümüşdüğme Çiçeği",
+      "adet": 40,
+      "fiyat": 2.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Gümüşdüğme Çiçeği",
+      "adet": 1,
+      "fiyat": 3.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Gümüşdüğme Çiçeği",
+      "adet": 1,
+      "fiyat": 5.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Misket Limonu Yaprağı",
+      "adet": 30,
+      "fiyat": 2.5,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Misket Limonu Yaprağı",
+      "adet": 5,
+      "fiyat": 3.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Misket Limonu Yaprağı",
+      "adet": 1,
+      "fiyat": 5.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Misket Limonu Yaprağı",
+      "adet": 4,
+      "fiyat": 5.35,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Misket Limonu Yaprağı",
+      "adet": 1,
+      "fiyat": 5.95,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kereviz Sapı",
+      "adet": 20,
+      "fiyat": 3.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Lavanta Filizi",
+      "adet": 20,
+      "fiyat": 4.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Anason Çiçeği",
+      "adet": 28,
+      "fiyat": 4.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Melekotu Filizi",
+      "adet": 5,
+      "fiyat": 4.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Melekotu Filizi",
+      "adet": 1,
+      "fiyat": 8.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Melekotu Filizi",
+      "adet": 1,
+      "fiyat": 10.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Hodan Çiçeği",
+      "adet": 1,
+      "fiyat": 4.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Hodan Çiçeği",
+      "adet": 1,
+      "fiyat": 9.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kırsal Kitaplık",
+      "adet": 1,
+      "fiyat": 79.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kırsal Sandık",
+      "adet": 3,
+      "fiyat": 39.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Döşek",
+      "adet": 1,
+      "fiyat": 89.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kont Raymond Portresi",
+      "adet": 3,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Saman Döşek",
+      "adet": 1,
+      "fiyat": 19.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Harita Parçası (Epsilon)",
+      "adet": 1,
+      "fiyat": 500.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Harita Parçası (Pi)",
+      "adet": 9,
+      "fiyat": 1500.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Harita Parçası (Ağartılmış)",
+      "adet": 1,
+      "fiyat": 500.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kilit",
+      "adet": 1,
+      "fiyat": 59.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Yatak Çarşafı",
+      "adet": 1,
+      "fiyat": 29.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Yatak Çarşafı",
+      "adet": 1,
+      "fiyat": 39.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Demir Köşelik",
+      "adet": 5,
+      "fiyat": 39.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Şık Gardırop",
+      "adet": 1,
+      "fiyat": 95.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Bilgenin Kütüphanesi",
+      "adet": 1,
+      "fiyat": 98.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Küçük Çeşme",
+      "adet": 1,
+      "fiyat": 479.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kılıçlı Duvar Panosu",
+      "adet": 11,
+      "fiyat": 59.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kırsal Bahçe Masası",
+      "adet": 1,
+      "fiyat": 24.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Yılbaşı Çelenki",
+      "adet": 10,
+      "fiyat": 249.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Sıcak Şarap Kadehi",
+      "adet": 1,
+      "fiyat": 8.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Sorianne'in Sapancısı",
+      "adet": 1,
+      "fiyat": 999.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Ayı Postu Halı",
+      "adet": 1,
+      "fiyat": 149.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Aliii'nin Bebek Taşıyıcısı",
+      "adet": 1,
+      "fiyat": 999.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kantonka'nın Seyahat Kemeri",
+      "adet": 1,
+      "fiyat": 999.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Anaon'nun Hırsız Ayakkabıları",
+      "adet": 1,
+      "fiyat": 1000.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Likörlü Yılbaşı Çikolatası",
+      "adet": 10,
+      "fiyat": 3.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Siyah Boya",
+      "adet": 3,
+      "fiyat": 59.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Mavi Boya",
+      "adet": 3,
+      "fiyat": 59.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Sarı Boya",
+      "adet": 7,
+      "fiyat": 59.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Gri Boya",
+      "adet": 3,
+      "fiyat": 59.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Sahte Cadı Burnu",
+      "adet": 1,
+      "fiyat": 999.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Sahte Cadı Burnu",
+      "adet": 2,
+      "fiyat": 999.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "İblis Satan'ın Badem Şekeri",
+      "adet": 2,
+      "fiyat": 4.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kraliyet Muhafızlarının Miğferi",
+      "adet": 3,
+      "fiyat": 189.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Yaban Çileği Likörü",
+      "adet": 5,
+      "fiyat": 8.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Tekirdağ Rakısı",
+      "adet": 1,
+      "fiyat": 20.75,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Yılbaşı Şarap Şişesi",
+      "adet": 1,
+      "fiyat": 100.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Yılbaşı Şarap Şişesi",
+      "adet": 11,
+      "fiyat": 499.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kilim",
+      "adet": 2,
+      "fiyat": 29.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kırsal Küvet",
+      "adet": 1,
+      "fiyat": 19.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Klasik Türk Halısı",
+      "adet": 1,
+      "fiyat": 31.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Klasik Türk Halısı",
+      "adet": 1,
+      "fiyat": 49.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Duvar Halısı",
+      "adet": 1,
+      "fiyat": 21.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Sebzeli Turta",
+      "adet": 20,
+      "fiyat": 25.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Şatobiryan",
+      "adet": 7,
+      "fiyat": 39.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "İlkbahar Çiçek Tacı",
+      "adet": 3,
+      "fiyat": 130.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "İlkbahar Çiçek Tacı",
+      "adet": 2,
+      "fiyat": 179.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Abanoz Ağacı Odunu",
+      "adet": 15,
+      "fiyat": 189.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Yeşim Taşı",
+      "adet": 25,
+      "fiyat": 99.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Ham Apatit",
+      "adet": 20,
+      "fiyat": 89.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Ham Peridot",
+      "adet": 7,
+      "fiyat": 99.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "İpek Elbise",
+      "adet": 1,
+      "fiyat": 603.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "İpek Elbise",
+      "adet": 1,
+      "fiyat": 783.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "İpek Gömlek",
+      "adet": 1,
+      "fiyat": 599.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "İpek Kemer",
+      "adet": 1,
+      "fiyat": 530.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Abanoz Sandalye",
+      "adet": 1,
+      "fiyat": 985.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "İpek Halı",
+      "adet": 1,
+      "fiyat": 333.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kara Sakal'ın Özel İçkisi",
+      "adet": 1,
+      "fiyat": 111.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Nasıl Yapılır? ''Tarçınlı Elmalı Turta'' (Fırıncı)",
+      "adet": 1,
+      "fiyat": 350.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Nasıl Yapılır? ''Atlı Mızrak Dövüşü Asilzâde Şapkası'' (Terzi)",
+      "adet": 11,
+      "fiyat": 439.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Nasıl Yapılır? ''Atlı Mızrak Dövüşü Asilzâde Kemeri'' (Terzi)",
+      "adet": 6,
+      "fiyat": 439.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Nasıl Yapılır? ''Atlı Mızrak Dövüşü Asilzâde Kıyafeti'' (Terzi)",
+      "adet": 5,
+      "fiyat": 439.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Atlı Mızrak Dövüşü Asilzâde Şapkası",
+      "adet": 1,
+      "fiyat": 394.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Atlı Mızrak Dövüşü Asilzâde Kıyafeti",
+      "adet": 1,
+      "fiyat": 799.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Atlı Mızrak Dövüşü Asilzâde Kemeri",
+      "adet": 1,
+      "fiyat": 439.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Oyuncak Ayı",
+      "adet": 1,
+      "fiyat": 500.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kırmızı Taş",
+      "adet": 1,
+      "fiyat": 59.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Yeşil Taş",
+      "adet": 2,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Madenci Montu",
+      "adet": 1,
+      "fiyat": 900.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kelebek Kanadı",
+      "adet": 13,
+      "fiyat": 19.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Işıldayan Yağ",
+      "adet": 1,
+      "fiyat": 99.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Saç Boyası (Açık Sarı)",
+      "adet": 2,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Saç Boyası (Bakır Kızılı)",
+      "adet": 1,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Saç Boyası (Kömür Karası)",
+      "adet": 2,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Saç Boyası (Bal Sarısı)",
+      "adet": 1,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Saç Boyası (Altın Sarısı)",
+      "adet": 1,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Saç Boyası (Koyu Kestane)",
+      "adet": 1,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Sakal & Kaş Boyası (Kömür Karası)",
+      "adet": 3,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Sakal & Kaş Boyası (Buz Beyazı)",
+      "adet": 2,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Sakal & Kaş Boyası (Gümüş Gri)",
+      "adet": 1,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Sakal & Kaş Boyası (Bal Sarısı)",
+      "adet": 2,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Sakal & Kaş Boyası (Bakır Kızılı)",
+      "adet": 1,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Sakal & Kaş Boyası (Koyu Kestane)",
+      "adet": 1,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Duman Körüğü",
+      "adet": 6,
+      "fiyat": 74.95,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kırık Kılıç",
+      "adet": 1,
+      "fiyat": 681.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kırık Kılıç",
+      "adet": 1,
+      "fiyat": 949.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Belschnickel'in Sakalı",
+      "adet": 1,
+      "fiyat": 50.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Belschnickel'in Sakalı",
+      "adet": 1,
+      "fiyat": 150.0,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Zencefilli Kurabiye",
+      "adet": 50,
       "fiyat": 5.4,
       "kasaba": "Girvan"
     },
@@ -4191,19 +4149,19 @@
     },
     {
       "isim": "Balık",
-      "adet": 14,
+      "adet": 9,
       "fiyat": 17.5,
       "kasaba": "Girvan"
     },
     {
       "isim": "Et",
-      "adet": 10,
+      "adet": 4,
       "fiyat": 17.5,
       "kasaba": "Girvan"
     },
     {
       "isim": "Çuval Buğday",
-      "adet": 39,
+      "adet": 29,
       "fiyat": 10.0,
       "kasaba": "Girvan"
     },
@@ -4233,7 +4191,7 @@
     },
     {
       "isim": "Kısa Merdiven",
-      "adet": 2,
+      "adet": 1,
       "fiyat": 20.0,
       "kasaba": "Girvan"
     },
@@ -4281,7 +4239,7 @@
     },
     {
       "isim": "Bıçak",
-      "adet": 4,
+      "adet": 2,
       "fiyat": 30.0,
       "kasaba": "Girvan"
     },
@@ -4496,12 +4454,6 @@
       "kasaba": "Girvan"
     },
     {
-      "isim": "Şatobiryan",
-      "adet": 2,
-      "fiyat": 24.0,
-      "kasaba": "Girvan"
-    },
-    {
       "isim": "İlkbahar Çiçek Tacı",
       "adet": 1,
       "fiyat": 220.0,
@@ -4582,7 +4534,7 @@
     {
       "isim": "Yılbaşı Donu",
       "adet": 1,
-      "fiyat": 50.0,
+      "fiyat": 80.0,
       "kasaba": "Girvan"
     }
   ]
