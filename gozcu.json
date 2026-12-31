@@ -1,17 +1,17 @@
 {
-  "son_guncelleme": "2026-12-31 05:09",
-  "gun": "2026-12-30",
+  "son_guncelleme": "2026-12-31 18:39",
+  "gun": "2026-12-31",
   "gozculer": [
     {
       "hesap": "Fioreth",
-      "saat": "01:16",
+      "saat": "18:25",
       "yer_no": 836,
       "yer": "Girvan",
       "yer_adi": "Girvan",
       "kanonik": "Girvan",
       "ara_nokta": false,
       "etiket": "📍 Girvan",
-      "olu_giris": false,
+      "olu_giris": true,
       "gorus_bugun": 0,
       "gorus_dun": 0,
       "gruplar_okundu": true,
@@ -122,14 +122,14 @@
     },
     {
       "hesap": "Flantastic",
-      "saat": "01:16",
+      "saat": "18:22",
       "yer_no": 760,
       "yer": "Wigtown",
       "yer_adi": "Wigtown",
       "kanonik": "Wigtown",
       "ara_nokta": false,
       "etiket": "📍 Wigtown",
-      "olu_giris": false,
+      "olu_giris": true,
       "gorus_bugun": 0,
       "gorus_dun": 0,
       "gruplar_okundu": true,
@@ -184,14 +184,14 @@
     },
     {
       "hesap": "Rendavar",
-      "saat": "01:15",
+      "saat": "18:24",
       "yer_no": 758,
       "yer": "Kirkcudbright",
       "yer_adi": "Kirkcudbright",
       "kanonik": "Kirkcudbright",
       "ara_nokta": false,
       "etiket": "📍 Kirkcudbright",
-      "olu_giris": false,
+      "olu_giris": true,
       "gorus_bugun": 0,
       "gorus_dun": 0,
       "gruplar_okundu": true,
@@ -209,14 +209,14 @@
     },
     {
       "hesap": "Zehneya",
-      "saat": "01:13",
+      "saat": "18:23",
       "yer_no": 1045,
       "yer": "Glasgow",
       "yer_adi": "Glasgow",
       "kanonik": "Glasgow",
       "ara_nokta": false,
       "etiket": "📍 Glasgow",
-      "olu_giris": false,
+      "olu_giris": true,
       "gorus_bugun": 0,
       "gorus_dun": 0,
       "gruplar_okundu": true,
@@ -337,6 +337,34 @@
       "gun": "2026-12-30",
       "hesap": "Zehneya",
       "olu_giris": false,
+      "gorus_bugun": 0,
+      "yer": "📍 Glasgow"
+    },
+    {
+      "gun": "2026-12-31",
+      "hesap": "Fioreth",
+      "olu_giris": true,
+      "gorus_bugun": 0,
+      "yer": "📍 Girvan"
+    },
+    {
+      "gun": "2026-12-31",
+      "hesap": "Flantastic",
+      "olu_giris": true,
+      "gorus_bugun": 0,
+      "yer": "📍 Wigtown"
+    },
+    {
+      "gun": "2026-12-31",
+      "hesap": "Rendavar",
+      "olu_giris": true,
+      "gorus_bugun": 0,
+      "yer": "📍 Kirkcudbright"
+    },
+    {
+      "gun": "2026-12-31",
+      "hesap": "Zehneya",
+      "olu_giris": true,
       "gorus_bugun": 0,
       "yer": "📍 Glasgow"
     }
