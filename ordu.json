@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-31 03:40",
+  "son_guncelleme": "2026-12-31 04:22",
   "rapor_tarihi": "2026-12-30",
   "onceki_tarih": "2026-12-29",
   "ordular": [
@@ -75,7 +75,7 @@
       "onceki_durum": "Şehir İçinde",
       "birlesme": false,
       "birlesme_gorus": "2026-12-31 02:22",
-      "anlik_saat": "02:54",
+      "anlik_saat": "04:20",
       "sabah_kasaba": "Wigtown",
       "sabah_durum": "Şehir İçinde"
     }
@@ -87,6 +87,6 @@
     "Girvan": "03:32",
     "Glasgow": "03:12",
     "Stirling": "03:38",
-    "Wigtown": "02:54"
+    "Wigtown": "04:20"
   }
 }
