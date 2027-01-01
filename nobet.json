@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2027-01-01 17:53",
+  "son_guncelleme": "2027-01-01 18:53",
   "tarih": "2027-01-01",
   "aralik_dk": 150,
   "kontroller": [
@@ -77,6 +77,40 @@
         }
       ],
       "farklar": []
+    },
+    {
+      "kasaba": "Glasgow",
+      "saat": "18:51",
+      "saat_tam": "2027-01-01T18:51:27",
+      "ordu_okundu": true,
+      "ordular": [
+        {
+          "ad": "The Excelsior",
+          "kasaba": "Glasgow",
+          "komutan": "Kazasker: Emmalogan",
+          "durum": "Şehir Dışında",
+          "ham_durum": "Ordu, Şehir kapılarına dayandı."
+        }
+      ],
+      "gruplar": [
+        {
+          "id": "6348653",
+          "tur": "Silahlı Grup",
+          "lider": "gumus",
+          "uyeler": [
+            "lannnister"
+          ],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6048704",
+          "tur": "Silahlı Grup",
+          "lider": "izaskun",
+          "uyeler": [],
+          "katilim": "Serbest Katılım"
+        }
+      ],
+      "farklar": []
     }
   ],
   "son_durum": {
@@ -147,6 +181,38 @@
           "uyeler": [
             "gracelynn"
           ],
+          "katilim": "Serbest Katılım"
+        }
+      ]
+    },
+    "Glasgow": {
+      "saat": "18:51",
+      "saat_tam": "2027-01-01T18:51:27",
+      "ordu_okundu": true,
+      "ordular": [
+        {
+          "ad": "The Excelsior",
+          "kasaba": "Glasgow",
+          "komutan": "Kazasker: Emmalogan",
+          "durum": "Şehir Dışında",
+          "ham_durum": "Ordu, Şehir kapılarına dayandı."
+        }
+      ],
+      "gruplar": [
+        {
+          "id": "6348653",
+          "tur": "Silahlı Grup",
+          "lider": "gumus",
+          "uyeler": [
+            "lannnister"
+          ],
+          "katilim": "Serbest Katılım"
+        },
+        {
+          "id": "6048704",
+          "tur": "Silahlı Grup",
+          "lider": "izaskun",
+          "uyeler": [],
           "katilim": "Serbest Katılım"
         }
       ]
