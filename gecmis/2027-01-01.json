@@ -1558,7 +1558,35 @@
    "sayi": 44
   }
  },
- "nobet": [],
+ "nobet": [
+  {
+   "farklar": [],
+   "gruplar": [
+    {
+     "id": "6368252",
+     "katilim": "Serbest Katılım",
+     "lider": "seldomseen",
+     "tur": "Sıradan Grup",
+     "uyeler": [
+      "lalenia"
+     ]
+    }
+   ],
+   "kasaba": "Stirling",
+   "ordu_okundu": true,
+   "ordular": [
+    {
+     "ad": "Glasgow",
+     "durum": "Şehir Dışında",
+     "ham_durum": "Ordu, Şehir kapılarına dayandı.",
+     "kasaba": "Stirling",
+     "komutan": "Kazasker: Mavisari"
+    }
+   ],
+   "saat": "17:36",
+   "saat_tam": "2027-01-01T17:36:29"
+  }
+ ],
  "onceki_taranmayan": [],
  "onceki_tarih": "2026-12-31",
  "ordular": [
