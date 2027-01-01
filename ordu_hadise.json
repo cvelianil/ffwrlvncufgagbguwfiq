@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-31 21:50",
+  "son_guncelleme": "2027-01-01 19:29",
   "gun_sayisi": 30,
   "ozet": {
     "toplam": 66,
@@ -18,20 +18,20 @@
       "komutan": "Emmalogan",
       "ucret": "22,00",
       "katilma_gunu": "",
-      "son_gorulme": "2026-12-31 18:08",
+      "son_gorulme": "2027-01-01 16:01",
       "mufreze_komutani": false,
       "mufreze_kisi": null,
       "takip": {
-        "gun": "2026-12-31",
+        "gun": "2027-01-01",
         "sonuc": "verildi",
         "aciklama": "Bu grubun liderini takip ediyorsun. Bugün ayrılamazsın. Peki",
         "lider": "Emmalogan"
       },
       "enerji": {
-        "gun": "2026-12-31",
+        "gun": "2027-01-01",
         "pa": 65,
         "max_pa": 65,
-        "sonuc": "boya: 4 üretim (en fazla 4) + maden: 60 dk"
+        "sonuc": "boya: 0 üretim (en fazla 4) + maden: 720 dk + 60 dk"
       }
     },
     {
@@ -41,17 +41,17 @@
       "komutan": "Emmalogan",
       "ucret": "22,00",
       "katilma_gunu": "",
-      "son_gorulme": "2026-12-31 18:20",
+      "son_gorulme": "2027-01-01 16:13",
       "mufreze_komutani": false,
       "mufreze_kisi": null,
       "takip": {
-        "gun": "2026-12-31",
+        "gun": "2027-01-01",
         "sonuc": "verildi",
         "aciklama": "Bu grubun liderini takip ediyorsun. Bugün ayrılamazsın. Peki",
         "lider": "Emmalogan"
       },
       "enerji": {
-        "gun": "2026-12-31",
+        "gun": "2027-01-01",
         "pa": 65,
         "max_pa": 65,
         "sonuc": "boya: 4 üretim (en fazla 4) + maden: 60 dk"
@@ -59,6 +59,65 @@
     }
   ],
   "gunler": [
+    {
+      "tarih": "2027-01-01",
+      "oyun_tarihi": "01-01-1475",
+      "kavga": 0,
+      "hadiseler": [
+        {
+          "id": "271694010",
+          "hesap": "Zaniolo",
+          "tarih": "2027-01-01",
+          "oyun_tarihi": "01-01-1475",
+          "saat": "",
+          "etiket": "gorus",
+          "tur": "gorus",
+          "metin": "Bugün, yolda karşılaştığın kişi Glasgow adlı kasabayı savunanlar:.",
+          "kisiler": [],
+          "kaynak": "ordu",
+          "yer": ""
+        },
+        {
+          "id": "271694009",
+          "hesap": "Fredyy",
+          "tarih": "2027-01-01",
+          "oyun_tarihi": "01-01-1475",
+          "saat": "",
+          "etiket": "gorus",
+          "tur": "gorus",
+          "metin": "Bugün, yolda karşılaştığın kişi Glasgow adlı kasabayı savunanlar:.",
+          "kisiler": [],
+          "kaynak": "ordu",
+          "yer": ""
+        },
+        {
+          "id": "271692365",
+          "hesap": "Zaniolo",
+          "tarih": "2027-01-01",
+          "oyun_tarihi": "01-01-1475",
+          "saat": "",
+          "etiket": "gorus",
+          "tur": "gorus",
+          "metin": "Bugün, yolda karşılaştığın kişi Glasgow adlı kasabayı savunanlar:.",
+          "kisiler": [],
+          "kaynak": "ordu",
+          "yer": ""
+        },
+        {
+          "id": "271692364",
+          "hesap": "Fredyy",
+          "tarih": "2027-01-01",
+          "oyun_tarihi": "01-01-1475",
+          "saat": "",
+          "etiket": "gorus",
+          "tur": "gorus",
+          "metin": "Bugün, yolda karşılaştığın kişi Glasgow adlı kasabayı savunanlar:.",
+          "kisiler": [],
+          "kaynak": "ordu",
+          "yer": ""
+        }
+      ]
+    },
     {
       "tarih": "2026-12-31",
       "oyun_tarihi": "31-12-1474",
@@ -1043,65 +1102,6 @@
           "hesap": "Fredyy",
           "tarih": "2026-12-03",
           "oyun_tarihi": "03-12-1474",
-          "saat": "",
-          "etiket": "gorus",
-          "tur": "gorus",
-          "metin": "Bugün, yolda karşılaştığın kişi Glasgow adlı kasabayı savunanlar:.",
-          "kisiler": [],
-          "kaynak": "ordu",
-          "yer": ""
-        }
-      ]
-    },
-    {
-      "tarih": "2026-12-01",
-      "oyun_tarihi": "01-12-1474",
-      "kavga": 0,
-      "hadiseler": [
-        {
-          "id": "266833916",
-          "hesap": "Zaniolo",
-          "tarih": "2026-12-01",
-          "oyun_tarihi": "01-12-1474",
-          "saat": "",
-          "etiket": "gorus",
-          "tur": "gorus",
-          "metin": "Bugün, yolda karşılaştığın kişi Glasgow adlı kasabayı savunanlar:.",
-          "kisiler": [],
-          "kaynak": "ordu",
-          "yer": ""
-        },
-        {
-          "id": "266833915",
-          "hesap": "Fredyy",
-          "tarih": "2026-12-01",
-          "oyun_tarihi": "01-12-1474",
-          "saat": "",
-          "etiket": "gorus",
-          "tur": "gorus",
-          "metin": "Bugün, yolda karşılaştığın kişi Glasgow adlı kasabayı savunanlar:.",
-          "kisiler": [],
-          "kaynak": "ordu",
-          "yer": ""
-        },
-        {
-          "id": "266832142",
-          "hesap": "Zaniolo",
-          "tarih": "2026-12-01",
-          "oyun_tarihi": "01-12-1474",
-          "saat": "",
-          "etiket": "gorus",
-          "tur": "gorus",
-          "metin": "Bugün, yolda karşılaştığın kişi Glasgow adlı kasabayı savunanlar:.",
-          "kisiler": [],
-          "kaynak": "ordu",
-          "yer": ""
-        },
-        {
-          "id": "266832141",
-          "hesap": "Fredyy",
-          "tarih": "2026-12-01",
-          "oyun_tarihi": "01-12-1474",
           "saat": "",
           "etiket": "gorus",
           "tur": "gorus",
