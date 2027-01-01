@@ -1,7 +1,7 @@
 {
-  "son_guncelleme": "2026-12-31 21:50",
-  "rapor_tarihi": "2026-12-31",
-  "onceki_tarih": "2026-12-30",
+  "son_guncelleme": "2027-01-01 19:29",
+  "rapor_tarihi": "2027-01-01",
+  "onceki_tarih": "2026-12-31",
   "taranan_kasabalar": [
     "Ardencaple",
     "Girvan",
@@ -23,7 +23,7 @@
       "kisi": 1,
       "katilim": "Kapatıldı",
       "yeni": false,
-      "ilk_gorulme": "2026-12-01",
+      "ilk_gorulme": "2026-12-02",
       "gun": 31,
       "degisim": ""
     },
@@ -39,7 +39,7 @@
       "kisi": 2,
       "katilim": "Serbest Katılım",
       "yeni": false,
-      "ilk_gorulme": "2026-12-01",
+      "ilk_gorulme": "2026-12-02",
       "gun": 31,
       "degisim": ""
     },
@@ -55,7 +55,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -70,7 +70,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -85,7 +85,7 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -100,7 +100,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -115,7 +115,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -130,7 +130,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -145,7 +145,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -160,7 +160,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -175,7 +175,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -191,7 +191,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -206,7 +206,7 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-12-29",
-      "gun": 3,
+      "gun": 4,
       "degisim": ""
     },
     {
@@ -222,7 +222,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -237,7 +237,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -251,8 +251,24 @@
       "kisi": 1,
       "katilim": "Yetki Dahilinde",
       "yeni": false,
-      "ilk_gorulme": "2026-12-01",
+      "ilk_gorulme": "2026-12-02",
       "gun": 31,
+      "degisim": ""
+    },
+    {
+      "id": "6368252",
+      "tur": "Sıradan Grup",
+      "kasaba": "Stirling",
+      "lider": "seldomseen",
+      "uyeler": [
+        "seldomseen",
+        "lalenia"
+      ],
+      "kisi": 2,
+      "katilim": "Serbest Katılım",
+      "yeni": true,
+      "ilk_gorulme": "",
+      "gun": 1,
       "degisim": ""
     },
     {
@@ -267,7 +283,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -282,7 +298,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -297,7 +313,7 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -312,7 +328,7 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -327,7 +343,7 @@
       "katilim": "Yetki Dahilinde",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -342,7 +358,7 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-28",
-      "gun": 4,
+      "gun": 5,
       "degisim": ""
     },
     {
@@ -356,7 +372,7 @@
       "kisi": 1,
       "katilim": "Serbest Katılım",
       "yeni": false,
-      "ilk_gorulme": "2026-12-01",
+      "ilk_gorulme": "2026-12-02",
       "gun": 31,
       "degisim": ""
     },
@@ -371,7 +387,7 @@
       "kisi": 1,
       "katilim": "Serbest Katılım",
       "yeni": false,
-      "ilk_gorulme": "2026-12-01",
+      "ilk_gorulme": "2026-12-02",
       "gun": 30,
       "degisim": ""
     },
@@ -386,7 +402,7 @@
       "kisi": 1,
       "katilim": "Yetki Dahilinde",
       "yeni": false,
-      "ilk_gorulme": "2026-12-01",
+      "ilk_gorulme": "2026-12-02",
       "gun": 31,
       "degisim": ""
     },
@@ -403,10 +419,10 @@
       "katilim": "Serbest Katılım",
       "yeni": false,
       "ilk_gorulme": "2026-12-22",
-      "gun": 10,
+      "gun": 11,
       "degisim": ""
     }
   ],
   "ayrilanlar": [],
-  "yeni_sayisi": 0
+  "yeni_sayisi": 1
 }
