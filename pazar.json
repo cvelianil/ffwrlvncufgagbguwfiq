@@ -1,22 +1,22 @@
 {
-  "son_guncelleme": "2027-01-01 19:29",
+  "son_guncelleme": "2027-01-02 17:28",
   "urunler": [
     {
+      "isim": "Meyve",
+      "adet": 7,
+      "fiyat": 10.5,
+      "kasaba": "Glasgow"
+    },
+    {
       "isim": "Çuval Mısır",
-      "adet": 114,
+      "adet": 105,
       "fiyat": 2.5,
       "kasaba": "Glasgow"
     },
     {
       "isim": "Çuval Mısır",
-      "adet": 72,
+      "adet": 42,
       "fiyat": 3.0,
-      "kasaba": "Glasgow"
-    },
-    {
-      "isim": "Et",
-      "adet": 6,
-      "fiyat": 22.5,
       "kasaba": "Glasgow"
     },
     {
@@ -62,8 +62,14 @@
       "kasaba": "Glasgow"
     },
     {
+      "isim": "Çuval Buğday",
+      "adet": 6,
+      "fiyat": 12.75,
+      "kasaba": "Glasgow"
+    },
+    {
       "isim": "Sığır Eti ()",
-      "adet": 45,
+      "adet": 40,
       "fiyat": 25.0,
       "kasaba": "Glasgow"
     },
@@ -89,6 +95,12 @@
       "isim": "Kayık",
       "adet": 1,
       "fiyat": 200.0,
+      "kasaba": "Glasgow"
+    },
+    {
+      "isim": "Bıçak",
+      "adet": 3,
+      "fiyat": 26.55,
       "kasaba": "Glasgow"
     },
     {
@@ -233,12 +245,6 @@
       "isim": "Lüks Küre",
       "adet": 1,
       "fiyat": 999.0,
-      "kasaba": "Glasgow"
-    },
-    {
-      "isim": "Şatobiryan",
-      "adet": 1,
-      "fiyat": 31.75,
       "kasaba": "Glasgow"
     },
     {
@@ -429,7 +435,7 @@
     },
     {
       "isim": "Zencefilli Kurabiye",
-      "adet": 9,
+      "adet": 7,
       "fiyat": 5.9,
       "kasaba": "Ardencaple"
     },
@@ -441,7 +447,7 @@
     },
     {
       "isim": "Çuval Mısır",
-      "adet": 255,
+      "adet": 245,
       "fiyat": 2.9,
       "kasaba": "Ardencaple"
     },
@@ -512,6 +518,12 @@
       "kasaba": "Ardencaple"
     },
     {
+      "isim": "Kasnaksız Kova",
+      "adet": 5,
+      "fiyat": 28.35,
+      "kasaba": "Ardencaple"
+    },
+    {
       "isim": "Kova",
       "adet": 2,
       "fiyat": 43.95,
@@ -563,6 +575,12 @@
       "isim": "Bıçak",
       "adet": 5,
       "fiyat": 30.0,
+      "kasaba": "Ardencaple"
+    },
+    {
+      "isim": "Ayakkabı",
+      "adet": 3,
+      "fiyat": 32.95,
       "kasaba": "Ardencaple"
     },
     {
@@ -1071,7 +1089,7 @@
     },
     {
       "isim": "Zencefilli Kurabiye",
-      "adet": 29,
+      "adet": 23,
       "fiyat": 5.6,
       "kasaba": "Stirling"
     },
@@ -1083,7 +1101,7 @@
     },
     {
       "isim": "Çuval Mısır",
-      "adet": 1059,
+      "adet": 1000,
       "fiyat": 2.7,
       "kasaba": "Stirling"
     },
@@ -1095,7 +1113,7 @@
     },
     {
       "isim": "Et",
-      "adet": 7,
+      "adet": 4,
       "fiyat": 17.0,
       "kasaba": "Stirling"
     },
@@ -1113,8 +1131,26 @@
     },
     {
       "isim": "Et",
+      "adet": 27,
+      "fiyat": 20.95,
+      "kasaba": "Stirling"
+    },
+    {
+      "isim": "Et",
       "adet": 31,
       "fiyat": 21.05,
+      "kasaba": "Stirling"
+    },
+    {
+      "isim": "Çuval Buğday",
+      "adet": 32,
+      "fiyat": 12.7,
+      "kasaba": "Stirling"
+    },
+    {
+      "isim": "Çuval Un",
+      "adet": 6,
+      "fiyat": 13.15,
       "kasaba": "Stirling"
     },
     {
@@ -1131,20 +1167,32 @@
     },
     {
       "isim": "Manda Eti ()",
-      "adet": 12,
+      "adet": 2,
       "fiyat": 43.65,
       "kasaba": "Stirling"
     },
     {
       "isim": "Sebze",
-      "adet": 30,
-      "fiyat": 7.8,
+      "adet": 12,
+      "fiyat": 9.85,
       "kasaba": "Stirling"
     },
     {
       "isim": "Sebze",
       "adet": 124,
       "fiyat": 11.85,
+      "kasaba": "Stirling"
+    },
+    {
+      "isim": "Tomruk Odun",
+      "adet": 24,
+      "fiyat": 4.85,
+      "kasaba": "Stirling"
+    },
+    {
+      "isim": "Tomruk Odun",
+      "adet": 30,
+      "fiyat": 5.0,
       "kasaba": "Stirling"
     },
     {
@@ -1185,7 +1233,7 @@
     },
     {
       "isim": "Kayık Küreği",
-      "adet": 12,
+      "adet": 13,
       "fiyat": 20.0,
       "kasaba": "Stirling"
     },
@@ -1232,6 +1280,12 @@
       "kasaba": "Stirling"
     },
     {
+      "isim": "Balta",
+      "adet": 1,
+      "fiyat": 239.85,
+      "kasaba": "Stirling"
+    },
+    {
       "isim": "Kova",
       "adet": 1,
       "fiyat": 50.0,
@@ -1271,12 +1325,6 @@
       "isim": "Kadın Elbisesi",
       "adet": 1,
       "fiyat": 349.85,
-      "kasaba": "Stirling"
-    },
-    {
-      "isim": "Erkek Çorabı",
-      "adet": 1,
-      "fiyat": 69.85,
       "kasaba": "Stirling"
     },
     {
@@ -1323,14 +1371,8 @@
     },
     {
       "isim": "Çuval Arpa",
-      "adet": 166,
+      "adet": 164,
       "fiyat": 20.0,
-      "kasaba": "Stirling"
-    },
-    {
-      "isim": "Şişe Keçi Sütü",
-      "adet": 1,
-      "fiyat": 8.0,
       "kasaba": "Stirling"
     },
     {
@@ -1349,12 +1391,6 @@
       "isim": "Gemi Direği",
       "adet": 1,
       "fiyat": 600.0,
-      "kasaba": "Stirling"
-    },
-    {
-      "isim": "El Arabası",
-      "adet": 1,
-      "fiyat": 135.0,
       "kasaba": "Stirling"
     },
     {
@@ -1653,19 +1689,13 @@
     },
     {
       "isim": "Sütlü Çörek",
-      "adet": 4,
+      "adet": 6,
       "fiyat": 35.85,
       "kasaba": "Stirling"
     },
     {
       "isim": "Sebzeli Turta",
-      "adet": 1,
-      "fiyat": 32.85,
-      "kasaba": "Stirling"
-    },
-    {
-      "isim": "Sebzeli Turta",
-      "adet": 13,
+      "adet": 3,
       "fiyat": 34.85,
       "kasaba": "Stirling"
     },
@@ -1887,13 +1917,475 @@
     },
     {
       "isim": "Zencefilli Kurabiye",
-      "adet": 25,
+      "adet": 12,
+      "fiyat": 4.95,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Zencefilli Kurabiye",
+      "adet": 49,
+      "fiyat": 5.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Çuval Mısır",
+      "adet": 20,
+      "fiyat": 2.45,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Çuval Mısır",
+      "adet": 50,
+      "fiyat": 2.5,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Balık",
+      "adet": 17,
+      "fiyat": 17.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Çuval Buğday",
+      "adet": 6,
+      "fiyat": 12.05,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Çuval Buğday",
+      "adet": 8,
+      "fiyat": 12.7,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Manda Eti ()",
+      "adet": 2,
+      "fiyat": 42.9,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Sığır Eti ()",
+      "adet": 1,
+      "fiyat": 15.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Sığır Eti ()",
+      "adet": 1,
+      "fiyat": 28.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Yumak Yün",
+      "adet": 50,
+      "fiyat": 11.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Sebze",
+      "adet": 6,
+      "fiyat": 8.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Sebze",
+      "adet": 4,
+      "fiyat": 8.5,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Sebze",
+      "adet": 7,
+      "fiyat": 8.75,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Sebze",
+      "adet": 9,
+      "fiyat": 9.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Tomruk Odun",
+      "adet": 39,
+      "fiyat": 4.8,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Tomruk Odun",
+      "adet": 1,
+      "fiyat": 10.25,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Tomruk Odun",
+      "adet": 1,
+      "fiyat": 10.4,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Tomruk Odun",
+      "adet": 1,
+      "fiyat": 10.55,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Tomruk Odun",
+      "adet": 1,
+      "fiyat": 10.65,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Tomruk Odun",
+      "adet": 1,
+      "fiyat": 11.25,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Tomruk Odun",
+      "adet": 1,
+      "fiyat": 11.6,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Tomruk Odun",
+      "adet": 1,
+      "fiyat": 11.85,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Tomruk Odun",
+      "adet": 1,
+      "fiyat": 11.95,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Tomruk Odun",
+      "adet": 14,
+      "fiyat": 12.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Kısa Merdiven",
+      "adet": 2,
+      "fiyat": 20.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Uzun Merdiven",
+      "adet": 1,
+      "fiyat": 60.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Uzun Merdiven",
+      "adet": 2,
+      "fiyat": 85.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Kayık Küreği",
+      "adet": 1,
+      "fiyat": 20.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Balta",
+      "adet": 1,
+      "fiyat": 140.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Kova",
+      "adet": 2,
+      "fiyat": 45.55,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Kova",
+      "adet": 2,
+      "fiyat": 46.2,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Kova",
+      "adet": 2,
+      "fiyat": 49.6,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Kova",
+      "adet": 8,
+      "fiyat": 50.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Bıçak",
+      "adet": 2,
+      "fiyat": 27.95,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Bıçak",
+      "adet": 1,
+      "fiyat": 28.4,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Bıçak",
+      "adet": 2,
+      "fiyat": 28.75,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Bıçak",
+      "adet": 2,
+      "fiyat": 29.55,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Bıçak",
+      "adet": 29,
+      "fiyat": 30.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Çubuk Kil",
+      "adet": 1,
+      "fiyat": 4.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Erimiş Kartopu",
+      "adet": 15,
+      "fiyat": 2.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Kırsal Tabure",
+      "adet": 2,
+      "fiyat": 10.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Gümüşdüğme Çiçeği",
+      "adet": 1,
+      "fiyat": 3.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Misket Limonu Yaprağı",
+      "adet": 8,
+      "fiyat": 2.5,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Lavanta Filizi",
+      "adet": 8,
+      "fiyat": 5.5,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Anason Çiçeği",
+      "adet": 3,
+      "fiyat": 0.05,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Anason Çiçeği",
+      "adet": 7,
+      "fiyat": 2.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Anason Çiçeği",
+      "adet": 2,
+      "fiyat": 3.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Anason Çiçeği",
+      "adet": 1,
+      "fiyat": 3.5,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Anason Çiçeği",
+      "adet": 10,
+      "fiyat": 4.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Anason Çiçeği",
+      "adet": 1,
+      "fiyat": 5.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Anason Çiçeği",
+      "adet": 1,
+      "fiyat": 5.5,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Biberiye Filizi",
+      "adet": 1,
+      "fiyat": 10.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Kekik Dalı",
+      "adet": 1,
+      "fiyat": 5.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Kekik Dalı",
+      "adet": 1,
+      "fiyat": 10.5,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Melekotu Filizi",
+      "adet": 1,
+      "fiyat": 0.15,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Melekotu Filizi",
+      "adet": 1,
+      "fiyat": 12.05,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Hodan Çiçeği",
+      "adet": 2,
+      "fiyat": 0.15,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Hodan Çiçeği",
+      "adet": 2,
+      "fiyat": 12.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Kırsal Kitaplık",
+      "adet": 1,
+      "fiyat": 70.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Kırsal Sandık",
+      "adet": 1,
+      "fiyat": 30.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Harita Parçası (Ağartılmış)",
+      "adet": 1,
+      "fiyat": 500.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Bellacamy'nin El Yazması Kitabı",
+      "adet": 2,
+      "fiyat": 999.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Minah'ın Zincirli Topuzu",
+      "adet": 1,
+      "fiyat": 999.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "İlkbahar Çiçek Tacı",
+      "adet": 1,
+      "fiyat": 130.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "İlkbahar Çiçek Tacı",
+      "adet": 1,
+      "fiyat": 131.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Arabesk Çerçeve",
+      "adet": 2,
+      "fiyat": 999.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Nasıl Yapılır? ''Baharatlı Şıra'' (Değirmenci)",
+      "adet": 1,
+      "fiyat": 700.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Küçük Likör Kutusu",
+      "adet": 2,
+      "fiyat": 100.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Demirci Çekici",
+      "adet": 1,
+      "fiyat": 200.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Yılbaşı Keçisi",
+      "adet": 1,
+      "fiyat": 500.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Şarkıcı Şapkası",
+      "adet": 1,
+      "fiyat": 500.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Köstebek",
+      "adet": 1,
+      "fiyat": 100.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Duman Körüğü",
+      "adet": 4,
+      "fiyat": 35.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Belschnickel'in Sakalı",
+      "adet": 1,
+      "fiyat": 50.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Yılbaşı Donu",
+      "adet": 1,
+      "fiyat": 50.0,
+      "kasaba": "Wigtown"
+    },
+    {
+      "isim": "Zencefilli Kurabiye",
+      "adet": 37,
       "fiyat": 5.4,
       "kasaba": "Girvan"
     },
     {
       "isim": "Çuval Mısır",
-      "adet": 39,
+      "adet": 36,
+      "fiyat": 2.35,
+      "kasaba": "Girvan"
+    },
+    {
+      "isim": "Çuval Mısır",
+      "adet": 36,
       "fiyat": 2.7,
       "kasaba": "Girvan"
     },
@@ -1901,12 +2393,6 @@
       "isim": "Çuval Mısır",
       "adet": 26,
       "fiyat": 2.85,
-      "kasaba": "Girvan"
-    },
-    {
-      "isim": "Balık",
-      "adet": 8,
-      "fiyat": 17.5,
       "kasaba": "Girvan"
     },
     {
@@ -1922,14 +2408,26 @@
       "kasaba": "Girvan"
     },
     {
+      "isim": "Çuval Un",
+      "adet": 28,
+      "fiyat": 11.75,
+      "kasaba": "Girvan"
+    },
+    {
+      "isim": "Çuval Un",
+      "adet": 1,
+      "fiyat": 15.0,
+      "kasaba": "Girvan"
+    },
+    {
       "isim": "Sebze",
-      "adet": 11,
+      "adet": 2,
       "fiyat": 9.0,
       "kasaba": "Girvan"
     },
     {
       "isim": "Tomruk Odun",
-      "adet": 68,
+      "adet": 69,
       "fiyat": 4.5,
       "kasaba": "Girvan"
     },
@@ -1971,8 +2469,14 @@
     },
     {
       "isim": "Balta",
-      "adet": 3,
+      "adet": 2,
       "fiyat": 160.0,
+      "kasaba": "Girvan"
+    },
+    {
+      "isim": "Külçe Demir",
+      "adet": 1,
+      "fiyat": 4.0,
       "kasaba": "Girvan"
     },
     {
@@ -1989,14 +2493,32 @@
     },
     {
       "isim": "Bıçak",
-      "adet": 2,
+      "adet": 4,
       "fiyat": 30.0,
+      "kasaba": "Girvan"
+    },
+    {
+      "isim": "Çubuk Kil",
+      "adet": 1,
+      "fiyat": 1.0,
       "kasaba": "Girvan"
     },
     {
       "isim": "Muhafız Eldiveni",
       "adet": 1,
       "fiyat": 100.0,
+      "kasaba": "Girvan"
+    },
+    {
+      "isim": "DragothAr'ın Tüccar Tasarımı",
+      "adet": 1,
+      "fiyat": 999.0,
+      "kasaba": "Girvan"
+    },
+    {
+      "isim": "Hurma",
+      "adet": 1,
+      "fiyat": 5.0,
       "kasaba": "Girvan"
     },
     {
@@ -2204,6 +2726,12 @@
       "kasaba": "Girvan"
     },
     {
+      "isim": "Şifacı Kemeri",
+      "adet": 1,
+      "fiyat": 100.0,
+      "kasaba": "Girvan"
+    },
+    {
       "isim": "Nasıl Yapılır? ''Atlı Mızrak Dövüşü Asilzâde Şapkası'' (Terzi)",
       "adet": 1,
       "fiyat": 410.0,
@@ -2228,6 +2756,12 @@
       "kasaba": "Girvan"
     },
     {
+      "isim": "Tork",
+      "adet": 1,
+      "fiyat": 50.0,
+      "kasaba": "Girvan"
+    },
+    {
       "isim": "Kuş Falı Botu",
       "adet": 1,
       "fiyat": 100.0,
@@ -2237,6 +2771,12 @@
       "isim": "Parfümlü Dört Hane Eldivenleri",
       "adet": 1,
       "fiyat": 100.0,
+      "kasaba": "Girvan"
+    },
+    {
+      "isim": "Anzer Balı",
+      "adet": 1,
+      "fiyat": 5.0,
       "kasaba": "Girvan"
     },
     {
@@ -2271,7 +2811,7 @@
     },
     {
       "isim": "Yılbaşı Donu",
-      "adet": 1,
+      "adet": 2,
       "fiyat": 50.0,
       "kasaba": "Girvan"
     },
@@ -2283,13 +2823,13 @@
     },
     {
       "isim": "Zencefilli Kurabiye",
-      "adet": 30,
+      "adet": 28,
       "fiyat": 5.0,
       "kasaba": "Kirkcudbright"
     },
     {
       "isim": "Çuval Mısır",
-      "adet": 107,
+      "adet": 105,
       "fiyat": 2.8,
       "kasaba": "Kirkcudbright"
     },
@@ -2301,13 +2841,7 @@
     },
     {
       "isim": "Balık",
-      "adet": 1,
-      "fiyat": 17.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
-      "isim": "Balık",
-      "adet": 3,
+      "adet": 5,
       "fiyat": 18.0,
       "kasaba": "Kirkcudbright"
     },
@@ -2337,7 +2871,7 @@
     },
     {
       "isim": "Sığır Eti ()",
-      "adet": 3,
+      "adet": 2,
       "fiyat": 15.0,
       "kasaba": "Kirkcudbright"
     },
@@ -2367,13 +2901,13 @@
     },
     {
       "isim": "Uzun Merdiven",
-      "adet": 56,
+      "adet": 55,
       "fiyat": 60.0,
       "kasaba": "Kirkcudbright"
     },
     {
       "isim": "Kayık Küreği",
-      "adet": 29,
+      "adet": 28,
       "fiyat": 20.0,
       "kasaba": "Kirkcudbright"
     },
@@ -2900,12 +3434,6 @@
       "kasaba": "Kirkcudbright"
     },
     {
-      "isim": "Sahte Beyaz Sakal",
-      "adet": 1,
-      "fiyat": 50.0,
-      "kasaba": "Kirkcudbright"
-    },
-    {
       "isim": "Kısa Yay",
       "adet": 3,
       "fiyat": 128.0,
@@ -2925,7 +3453,7 @@
     },
     {
       "isim": "Zencefilli Kurabiye",
-      "adet": 68,
+      "adet": 100,
       "fiyat": 5.8,
       "kasaba": "Whithorn"
     },
@@ -2937,7 +3465,7 @@
     },
     {
       "isim": "Çuval Mısır",
-      "adet": 126,
+      "adet": 143,
       "fiyat": 2.8,
       "kasaba": "Whithorn"
     },
@@ -2955,13 +3483,13 @@
     },
     {
       "isim": "Balık",
-      "adet": 95,
+      "adet": 96,
       "fiyat": 17.0,
       "kasaba": "Whithorn"
     },
     {
       "isim": "Et",
-      "adet": 289,
+      "adet": 335,
       "fiyat": 17.0,
       "kasaba": "Whithorn"
     },
@@ -2973,7 +3501,7 @@
     },
     {
       "isim": "Çuval Un",
-      "adet": 96,
+      "adet": 113,
       "fiyat": 12.0,
       "kasaba": "Whithorn"
     },
@@ -2985,13 +3513,13 @@
     },
     {
       "isim": "Sebze",
-      "adet": 142,
+      "adet": 112,
       "fiyat": 7.85,
       "kasaba": "Whithorn"
     },
     {
       "isim": "Tomruk Odun",
-      "adet": 77,
+      "adet": 47,
       "fiyat": 5.85,
       "kasaba": "Whithorn"
     },
@@ -3003,7 +3531,7 @@
     },
     {
       "isim": "Kısa Merdiven",
-      "adet": 8,
+      "adet": 9,
       "fiyat": 20.0,
       "kasaba": "Whithorn"
     },
@@ -3015,7 +3543,7 @@
     },
     {
       "isim": "Uzun Merdiven",
-      "adet": 31,
+      "adet": 32,
       "fiyat": 79.85,
       "kasaba": "Whithorn"
     },
@@ -3027,7 +3555,7 @@
     },
     {
       "isim": "Kayık Küreği",
-      "adet": 11,
+      "adet": 12,
       "fiyat": 20.0,
       "kasaba": "Whithorn"
     },
@@ -3051,7 +3579,7 @@
     },
     {
       "isim": "Kayık",
-      "adet": 2,
+      "adet": 6,
       "fiyat": 119.85,
       "kasaba": "Whithorn"
     },
@@ -3059,6 +3587,12 @@
       "isim": "Kayık",
       "adet": 2,
       "fiyat": 129.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Kayık",
+      "adet": 1,
+      "fiyat": 119.85,
       "kasaba": "Whithorn"
     },
     {
@@ -3717,7 +4251,7 @@
     },
     {
       "isim": "Sebzeli Turta",
-      "adet": 51,
+      "adet": 30,
       "fiyat": 25.85,
       "kasaba": "Whithorn"
     },
@@ -3884,14 +4418,14 @@
       "kasaba": "Whithorn"
     },
     {
-      "isim": "Saç Boyası (Açık Sarı)",
+      "isim": "Saç Boyası (Kömür Karası)",
       "adet": 2,
       "fiyat": 69.85,
       "kasaba": "Whithorn"
     },
     {
-      "isim": "Saç Boyası (Altın Sarısı)",
-      "adet": 1,
+      "isim": "Saç Boyası (Açık Sarı)",
+      "adet": 2,
       "fiyat": 69.85,
       "kasaba": "Whithorn"
     },
@@ -3902,13 +4436,13 @@
       "kasaba": "Whithorn"
     },
     {
-      "isim": "Saç Boyası (Kömür Karası)",
-      "adet": 2,
+      "isim": "Saç Boyası (Bakır Kızılı)",
+      "adet": 1,
       "fiyat": 69.85,
       "kasaba": "Whithorn"
     },
     {
-      "isim": "Saç Boyası (Bakır Kızılı)",
+      "isim": "Saç Boyası (Altın Sarısı)",
       "adet": 1,
       "fiyat": 69.85,
       "kasaba": "Whithorn"
@@ -3916,12 +4450,6 @@
     {
       "isim": "Saç Boyası (Bal Sarısı)",
       "adet": 1,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Sakal & Kaş Boyası (Kömür Karası)",
-      "adet": 3,
       "fiyat": 69.85,
       "kasaba": "Whithorn"
     },
@@ -3938,12 +4466,6 @@
       "kasaba": "Whithorn"
     },
     {
-      "isim": "Sakal & Kaş Boyası (Bakır Kızılı)",
-      "adet": 1,
-      "fiyat": 69.85,
-      "kasaba": "Whithorn"
-    },
-    {
       "isim": "Sakal & Kaş Boyası (Koyu Kestane)",
       "adet": 1,
       "fiyat": 69.85,
@@ -3952,6 +4474,18 @@
     {
       "isim": "Sakal & Kaş Boyası (Gümüş Gri)",
       "adet": 1,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Sakal & Kaş Boyası (Bakır Kızılı)",
+      "adet": 1,
+      "fiyat": 69.85,
+      "kasaba": "Whithorn"
+    },
+    {
+      "isim": "Sakal & Kaş Boyası (Kömür Karası)",
+      "adet": 3,
       "fiyat": 69.85,
       "kasaba": "Whithorn"
     },
@@ -3984,492 +4518,6 @@
       "adet": 1,
       "fiyat": 150.0,
       "kasaba": "Whithorn"
-    },
-    {
-      "isim": "Zencefilli Kurabiye",
-      "adet": 4,
-      "fiyat": 4.65,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Zencefilli Kurabiye",
-      "adet": 28,
-      "fiyat": 4.75,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Zencefilli Kurabiye",
-      "adet": 16,
-      "fiyat": 4.9,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Zencefilli Kurabiye",
-      "adet": 49,
-      "fiyat": 5.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Meyve",
-      "adet": 14,
-      "fiyat": 8.25,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Çuval Mısır",
-      "adet": 79,
-      "fiyat": 2.45,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Çuval Mısır",
-      "adet": 50,
-      "fiyat": 2.5,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Balık",
-      "adet": 17,
-      "fiyat": 18.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Çuval Buğday",
-      "adet": 6,
-      "fiyat": 12.05,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Çuval Buğday",
-      "adet": 8,
-      "fiyat": 12.7,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Manda Eti ()",
-      "adet": 2,
-      "fiyat": 42.9,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Sığır Eti ()",
-      "adet": 1,
-      "fiyat": 28.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Yumak Yün",
-      "adet": 50,
-      "fiyat": 11.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Sebze",
-      "adet": 6,
-      "fiyat": 8.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Sebze",
-      "adet": 4,
-      "fiyat": 8.5,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Sebze",
-      "adet": 7,
-      "fiyat": 8.75,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Sebze",
-      "adet": 9,
-      "fiyat": 9.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Sebze",
-      "adet": 15,
-      "fiyat": 12.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Tomruk Odun",
-      "adet": 39,
-      "fiyat": 4.8,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Tomruk Odun",
-      "adet": 1,
-      "fiyat": 10.4,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Tomruk Odun",
-      "adet": 1,
-      "fiyat": 10.55,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Tomruk Odun",
-      "adet": 1,
-      "fiyat": 10.65,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Tomruk Odun",
-      "adet": 1,
-      "fiyat": 11.25,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Tomruk Odun",
-      "adet": 1,
-      "fiyat": 11.6,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Tomruk Odun",
-      "adet": 1,
-      "fiyat": 11.85,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Tomruk Odun",
-      "adet": 1,
-      "fiyat": 11.95,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Tomruk Odun",
-      "adet": 15,
-      "fiyat": 12.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Kısa Merdiven",
-      "adet": 2,
-      "fiyat": 20.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Uzun Merdiven",
-      "adet": 2,
-      "fiyat": 85.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Balta",
-      "adet": 1,
-      "fiyat": 140.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Kova",
-      "adet": 2,
-      "fiyat": 45.55,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Kova",
-      "adet": 2,
-      "fiyat": 46.2,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Kova",
-      "adet": 2,
-      "fiyat": 49.6,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Kova",
-      "adet": 8,
-      "fiyat": 50.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Bıçak",
-      "adet": 9,
-      "fiyat": 15.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Bıçak",
-      "adet": 2,
-      "fiyat": 27.95,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Bıçak",
-      "adet": 2,
-      "fiyat": 28.75,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Bıçak",
-      "adet": 2,
-      "fiyat": 29.55,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Bıçak",
-      "adet": 31,
-      "fiyat": 30.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Çubuk Kil",
-      "adet": 1,
-      "fiyat": 4.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Erimiş Kartopu",
-      "adet": 15,
-      "fiyat": 2.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Hurma",
-      "adet": 1,
-      "fiyat": 8.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Kırsal Tabure",
-      "adet": 2,
-      "fiyat": 10.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Gümüşdüğme Çiçeği",
-      "adet": 1,
-      "fiyat": 3.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Misket Limonu Yaprağı",
-      "adet": 8,
-      "fiyat": 2.5,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Lavanta Filizi",
-      "adet": 8,
-      "fiyat": 5.5,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Anason Çiçeği",
-      "adet": 3,
-      "fiyat": 0.05,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Anason Çiçeği",
-      "adet": 7,
-      "fiyat": 2.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Anason Çiçeği",
-      "adet": 2,
-      "fiyat": 3.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Anason Çiçeği",
-      "adet": 1,
-      "fiyat": 3.5,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Anason Çiçeği",
-      "adet": 10,
-      "fiyat": 4.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Anason Çiçeği",
-      "adet": 1,
-      "fiyat": 5.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Anason Çiçeği",
-      "adet": 1,
-      "fiyat": 5.5,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Biberiye Filizi",
-      "adet": 1,
-      "fiyat": 10.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Kekik Dalı",
-      "adet": 1,
-      "fiyat": 5.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Kekik Dalı",
-      "adet": 1,
-      "fiyat": 10.5,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Melekotu Filizi",
-      "adet": 1,
-      "fiyat": 0.15,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Melekotu Filizi",
-      "adet": 1,
-      "fiyat": 12.05,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Hodan Çiçeği",
-      "adet": 2,
-      "fiyat": 0.15,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Hodan Çiçeği",
-      "adet": 2,
-      "fiyat": 12.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Kırsal Kitaplık",
-      "adet": 1,
-      "fiyat": 70.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Kırsal Sandık",
-      "adet": 1,
-      "fiyat": 30.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Harita Parçası (Ağartılmış)",
-      "adet": 1,
-      "fiyat": 500.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Bellacamy'nin El Yazması Kitabı",
-      "adet": 2,
-      "fiyat": 999.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Minah'ın Zincirli Topuzu",
-      "adet": 1,
-      "fiyat": 999.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Sütlü Çörek",
-      "adet": 24,
-      "fiyat": 25.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Sebzeli Turta",
-      "adet": 13,
-      "fiyat": 25.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "İlkbahar Çiçek Tacı",
-      "adet": 1,
-      "fiyat": 130.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "İlkbahar Çiçek Tacı",
-      "adet": 1,
-      "fiyat": 131.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Arabesk Çerçeve",
-      "adet": 3,
-      "fiyat": 999.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Nasıl Yapılır? ''Baharatlı Şıra'' (Değirmenci)",
-      "adet": 1,
-      "fiyat": 700.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Küçük Likör Kutusu",
-      "adet": 2,
-      "fiyat": 100.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Demirci Çekici",
-      "adet": 1,
-      "fiyat": 200.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Yılbaşı Keçisi",
-      "adet": 1,
-      "fiyat": 500.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Simyacı Kemeri (Botanik)",
-      "adet": 1,
-      "fiyat": 150.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Simyacı Çantası (Botanik)",
-      "adet": 1,
-      "fiyat": 250.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Şarkıcı Şapkası",
-      "adet": 1,
-      "fiyat": 500.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Köstebek",
-      "adet": 1,
-      "fiyat": 100.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Duman Körüğü",
-      "adet": 4,
-      "fiyat": 35.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Belschnickel'in Sakalı",
-      "adet": 2,
-      "fiyat": 50.0,
-      "kasaba": "Wigtown"
-    },
-    {
-      "isim": "Yılbaşı Donu",
-      "adet": 3,
-      "fiyat": 50.0,
-      "kasaba": "Wigtown"
     }
   ]
 }
