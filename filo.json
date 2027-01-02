@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2027-01-01 19:29",
-  "rapor_tarihi": "2027-01-01",
+  "son_guncelleme": "2027-01-02 17:28",
+  "rapor_tarihi": "2027-01-02",
   "limanlar": [
     {
       "liman": "Ardencaple",
@@ -107,13 +107,6 @@
           "durum": ""
         },
         {
-          "armator": "kravenmidnahaed",
-          "gemi": "La Filigrana",
-          "tur": "Ceneviz Gemisi",
-          "taraf": "yabanci",
-          "durum": ""
-        },
-        {
           "armator": "maeva_emj",
           "gemi": "Moonflower",
           "tur": "Ceneviz Gemisi",
@@ -124,7 +117,7 @@
       "sayim": {
         "bizim": 0,
         "dost": 0,
-        "yabanci": 5
+        "yabanci": 4
       }
     },
     {
